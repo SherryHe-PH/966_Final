@@ -6,8 +6,7 @@ game_02_public = {
 }
 data/answer_keys/train/game_02.py
 python
-# Ground truth for training/scoring only.
-# Never pass this object to the inference function.
+
 
 game_02_answer_key = {
     "schema_version": 1,
@@ -60,6 +59,19 @@ game_02_answer_key = {
                 "player": 7,
                 "target": 9,
             },
+            "librarian": {
+                "player": 9,
+                "poisoned": True,
+                "information_given": {
+                    "players": [4, 7],
+                    "outsider_character": "Saint",
+                    "note": "False information due to poisoning.",
+                },}，
+            "drunk_chef": {
+                "player": 10,
+                "believed_character": "Chef",
+                "information_given": {"evil_neighbor_pairs": 0},
+            },
             "empath": {
                 "player": 6,
                 "checked_players": [5, 7],
@@ -69,31 +81,21 @@ game_02_answer_key = {
                 "player": 2,
                 "checked_players": [4, 10],
                 "information_given": {"demon_detected": False},
-            },
-            "drunk_chef": {
-                "player": 10,
-                "believed_character": "Chef",
-                "information_given": {"evil_neighbor_pairs": 0},
-            },
-            "librarian": {
-                "player": 9,
-                "poisoned": True,
-                "information_given": {
-                    "players": [4, 7],
-                    "outsider_character": "Saint",
-                    "note": "False information due to poisoning.",
-                },
-            },
+            }
+            
+            
+            
         },
         2: {
-            "poisoner": {
-                "player": 7,
-                "target": 11,
-            },
             "monk": {
                 "player": 3,
                 "protected_player": 1,
             },
+            "poisoner": {
+                "player": 7,
+                "target": 11,
+            },
+            
             "imp": {
                 "player": 4,
                 "killed_player": 10,
@@ -199,9 +201,4 @@ game_02_answer_key = {
 
     "winner": "evil",
 
-    "validation_notes": [
-        
-        
-        "The public Day 1 Librarian report is attributed to player 9, who was poisoned according to the hidden notes.",
-    ],
 }
