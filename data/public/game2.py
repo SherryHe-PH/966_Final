@@ -38,7 +38,7 @@ def add(round_number, phase, kind, actor=None, target=None, **data):
 add(1, "day", "claim", actor=1, character="Fortune Teller")
 
 add(
-    1, "day", "information_claim", actor=7,
+    1, "day", "information_claim", actor=1,
     ability="Fortune Teller",
     reported_result={
         "players": [4, 5],
