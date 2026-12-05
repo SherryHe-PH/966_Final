@@ -53,38 +53,46 @@ game_02_answer_key = {
         },
     },
 
+    # First-night information is stored separately from later night actions.
+    "first_night_information": {
+        "librarian": {
+            "player": 9,
+            "poisoned": True,
+            "information_given": {
+                "players": [4, 7],
+                "outsider_character": "Saint",
+                "note": "False information due to poisoning.",
+            },
+        },
+        "drunk_chef": {
+            "player": 10,
+            "believed_character": "Chef",
+            "information_given": {
+                "evil_neighbor_pairs": 0,
+            },
+        },
+        "empath": {
+            "player": 6,
+            "players_checked": [5, 7],
+            "information_given": {
+                "evil_neighbors": 1,
+            },
+        },
+        "fortune_teller": {
+            "player": 2,
+            "players_checked": [4, 10],
+            "information_given": {
+                "demon_detected": False,
+            },
+        },
+    },
+
     "night_actions": {
         1: {
             "poisoner": {
                 "player": 7,
                 "target": 9,
             },
-            "librarian": {
-                "player": 9,
-                "poisoned": True,
-                "information_given": {
-                    "players": [4, 7],
-                    "outsider_character": "Saint",
-                    "note": "False information due to poisoning.",
-                },}，
-            "drunk_chef": {
-                "player": 10,
-                "believed_character": "Chef",
-                "information_given": {"evil_neighbor_pairs": 0},
-            },
-            "empath": {
-                "player": 6,
-                "checked_players": [5, 7],
-                "information_given": {"evil_neighbors": 1},
-            },
-            "fortune_teller": {
-                "player": 2,
-                "checked_players": [4, 10],
-                "information_given": {"demon_detected": False},
-            }
-            
-            
-            
         },
         2: {
             "monk": {
@@ -95,7 +103,6 @@ game_02_answer_key = {
                 "player": 7,
                 "target": 11,
             },
-            
             "imp": {
                 "player": 4,
                 "killed_player": 10,
@@ -103,12 +110,16 @@ game_02_answer_key = {
             "empath": {
                 "player": 6,
                 "checked_players": [5, 7],
-                "information_given": {"evil_neighbors": 1},
+                "information_given": {
+                    "evil_neighbors": 1,
+                },
             },
             "fortune_teller": {
                 "player": 2,
                 "checked_players": [6, 11],
-                "information_given": {"demon_detected": False},
+                "information_given": {
+                    "demon_detected": False,
+                },
             },
             "undertaker": {
                 "player": 11,
@@ -161,7 +172,9 @@ game_02_answer_key = {
             "fortune_teller": {
                 "player": 2,
                 "checked_players": [1, 12],
-                "information_given": {"demon_detected": False},
+                "information_given": {
+                    "demon_detected": False,
+                },
             },
             "undertaker": {
                 "player": 11,
@@ -179,7 +192,9 @@ game_02_answer_key = {
             "fortune_teller": {
                 "player": 2,
                 "checked_players": [2, 11],
-                "information_given": {"demon_detected": False},
+                "information_given": {
+                    "demon_detected": False,
+                },
             },
         },
     },
@@ -200,5 +215,4 @@ game_02_answer_key = {
     },
 
     "winner": "evil",
-
 }
