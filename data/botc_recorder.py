@@ -10,7 +10,7 @@ CHARACTERS = [
     "Washerwoman", "Librarian", "Investigator", "Chef", "Empath",
     "Fortune Teller", "Undertaker", "Monk", "Ravenkeeper", "Virgin",
     "Slayer", "Soldier", "Mayor", "Butler", "Drunk", "Recluse",
-    "Saint", "Poisoner", "Spy", "Baron", "Scarlet Woman", "Imp",
+    "Saint", "Poisoner", "Spy", "Baron", "Scarlet Woman", "Imp","Townsfolk","Outsider","Minion"
 ]
 
 EVENT_TYPES = [
@@ -161,6 +161,12 @@ FIRST_NIGHT_FIELDS = {
         ("information_given.demon_detected",
          "Did the result indicate a Demon?", "bool", "data"),
     ],
+    "Poisoner": [
+        ("target", "Player reportedly poisoned", "player", "data"),
+    ],
+    "Butler": [
+            ("master", "Master chosen (seat number)", "player", "result"),
+        ]
 }
 
 
@@ -886,11 +892,11 @@ class BotcRecorder(tk.Tk):
                 self.event_fields_frame,
                 text="Marked for execution after vote?",
             ).grid(row=row, column=0, sticky="w", pady=3)
-            self.marker_var = tk.StringVar(value="Unknown")
+            self.marker_var = tk.StringVar(value="No")
             ttk.Combobox(
                 self.event_fields_frame,
                 textvariable=self.marker_var,
-                values=["Unknown", "Yes", "No"],
+                values=["Yes", "No"],
                 state="readonly",
             ).grid(row=row, column=1, sticky="ew", pady=3)
             return
