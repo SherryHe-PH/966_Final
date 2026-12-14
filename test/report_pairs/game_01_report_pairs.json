@@ -1,0 +1,1531 @@
+{
+  "schema_version": 1,
+  "game_id": "game_01",
+  "source": "training/scoring only; contains answer-key information",
+  "counts": {
+    "public_report_items": 24,
+    "matched": 3,
+    "ambiguous": 5,
+    "unmatched": 16
+  },
+  "matched": [
+    {
+      "event_id": 54,
+      "round_number": 4,
+      "phase": "day",
+      "event_kind": "information_claim",
+      "actor": 7,
+      "source_player": null,
+      "ability": "Washerwoman",
+      "report_index": null,
+      "explicit_night_number": null,
+      "reported_result": {
+        "statement": "Player 6 is good."
+      },
+      "subject_player": 7,
+      "status": "matched",
+      "matched_night": 1,
+      "hidden_record_source": "first_night_information",
+      "hidden_record_key": "washerwoman",
+      "received_result": {
+        "character_shown": "Mayor"
+      },
+      "received_result_poisoned": false,
+      "comparison": {
+        "status": "not_comparable",
+        "reason": "No comparable information fields overlap.",
+        "matching_fields": [],
+        "conflicting_fields": [],
+        "reported_fields_missing_from_answer_key": [
+          "statement"
+        ],
+        "answer_key_fields_not_reported": [
+          "character_shown"
+        ]
+      },
+      "diagnostics": {
+        "reporter_actual_role_at_event": "Washerwoman",
+        "reporter_believed_character": null,
+        "claimed_ability": "Washerwoman",
+        "ability_role_status": "matches_actual_role",
+        "receipt_content_status": "no_receipt_match_found",
+        "matches_reporter_receipts": [],
+        "matches_other_players_receipts": [],
+        "fabrication_assessment": "unverified_no_match_found",
+        "fabrication_assessment_is_heuristic": true
+      }
+    },
+    {
+      "event_id": 70,
+      "round_number": 5,
+      "phase": "day",
+      "event_kind": "reported_information",
+      "actor": 6,
+      "source_player": 7,
+      "ability": "Washerwoman",
+      "report_index": null,
+      "explicit_night_number": null,
+      "reported_result": {
+        "character": "Mayor",
+        "player": 6
+      },
+      "subject_player": 7,
+      "status": "matched",
+      "matched_night": 1,
+      "hidden_record_source": "first_night_information",
+      "hidden_record_key": "washerwoman",
+      "received_result": {
+        "character_shown": "Mayor"
+      },
+      "received_result_poisoned": false,
+      "comparison": {
+        "status": "not_comparable",
+        "reason": "No comparable information fields overlap.",
+        "matching_fields": [],
+        "conflicting_fields": [],
+        "reported_fields_missing_from_answer_key": [
+          "character",
+          "player"
+        ],
+        "answer_key_fields_not_reported": [
+          "character_shown"
+        ]
+      },
+      "diagnostics": {
+        "reporter_actual_role_at_event": "Mayor",
+        "reporter_believed_character": null,
+        "claimed_ability": "Washerwoman",
+        "ability_role_status": "does_not_match_actual_role",
+        "receipt_content_status": "no_receipt_match_found",
+        "matches_reporter_receipts": [],
+        "matches_other_players_receipts": [],
+        "fabrication_assessment": "possible_bluff_or_fabrication",
+        "fabrication_assessment_is_heuristic": true
+      }
+    },
+    {
+      "event_id": 74,
+      "round_number": 6,
+      "phase": "day",
+      "event_kind": "information_claim",
+      "actor": 2,
+      "source_player": null,
+      "ability": "Chef",
+      "report_index": null,
+      "explicit_night_number": null,
+      "reported_result": {
+        "evil_neighbor_pairs": 0
+      },
+      "subject_player": 2,
+      "status": "matched",
+      "matched_night": 1,
+      "hidden_record_source": "first_night_information",
+      "hidden_record_key": "chef",
+      "received_result": {
+        "evil_neighbor_pairs": 0
+      },
+      "received_result_poisoned": false,
+      "comparison": {
+        "status": "match",
+        "reason": "All reported fields found in the answer key match.",
+        "matching_fields": [
+          "evil_neighbor_pairs"
+        ],
+        "conflicting_fields": [],
+        "reported_fields_missing_from_answer_key": [],
+        "answer_key_fields_not_reported": []
+      },
+      "diagnostics": {
+        "reporter_actual_role_at_event": "Chef",
+        "reporter_believed_character": null,
+        "claimed_ability": "Chef",
+        "ability_role_status": "matches_actual_role",
+        "receipt_content_status": "matches_reporter_receipt",
+        "matches_reporter_receipts": [
+          {
+            "player": 2,
+            "ability": "Chef",
+            "night_number": 1,
+            "comparison_status": "match",
+            "matching_fields": [
+              "evil_neighbor_pairs"
+            ]
+          }
+        ],
+        "matches_other_players_receipts": [],
+        "fabrication_assessment": "content_matches_reporter_receipt",
+        "fabrication_assessment_is_heuristic": true
+      }
+    }
+  ],
+  "ambiguous": [
+    {
+      "event_id": 28,
+      "round_number": 2,
+      "phase": "day",
+      "event_kind": "information_claim",
+      "actor": 5,
+      "source_player": null,
+      "ability": "Empath",
+      "report_index": null,
+      "explicit_night_number": null,
+      "reported_result": {
+        "evil_neighbors": 1,
+        "night_number": 1
+      },
+      "subject_player": 5,
+      "status": "ambiguous",
+      "reason": "Multiple answer-key nights match this player and ability, but the public report does not identify which night it refers to.",
+      "candidate_nights": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "candidate_records": [
+        {
+          "player": 5,
+          "ability": "Empath",
+          "night_number": 1,
+          "source_record": "first_night_information",
+          "record_key": "empath",
+          "information_given": {
+            "evil_neighbors": 1
+          },
+          "poisoned": false
+        },
+        {
+          "player": 5,
+          "ability": "Empath",
+          "night_number": 2,
+          "source_record": "night_actions",
+          "record_key": "empath",
+          "information_given": {
+            "evil_neighbors": 1
+          },
+          "poisoned": false
+        },
+        {
+          "player": 5,
+          "ability": "Empath",
+          "night_number": 3,
+          "source_record": "night_actions",
+          "record_key": "empath",
+          "information_given": {
+            "evil_neighbors": 0
+          },
+          "poisoned": false
+        },
+        {
+          "player": 5,
+          "ability": "Empath",
+          "night_number": 4,
+          "source_record": "night_actions",
+          "record_key": "empath",
+          "information_given": {
+            "evil_neighbors": 1
+          },
+          "poisoned": true
+        },
+        {
+          "player": 5,
+          "ability": "Empath",
+          "night_number": 5,
+          "source_record": "night_actions",
+          "record_key": "empath",
+          "information_given": {
+            "evil_neighbors": 1
+          },
+          "poisoned": false
+        },
+        {
+          "player": 5,
+          "ability": "Empath",
+          "night_number": 6,
+          "source_record": "night_actions",
+          "record_key": "empath",
+          "information_given": {
+            "evil_neighbors": 1
+          },
+          "poisoned": false
+        }
+      ],
+      "diagnostics": {
+        "reporter_actual_role_at_event": "Empath",
+        "reporter_believed_character": null,
+        "claimed_ability": "Empath",
+        "ability_role_status": "matches_actual_role",
+        "receipt_content_status": "matches_reporter_receipt",
+        "matches_reporter_receipts": [
+          {
+            "player": 5,
+            "ability": "Empath",
+            "night_number": 1,
+            "comparison_status": "partial_match",
+            "matching_fields": [
+              "evil_neighbors"
+            ]
+          },
+          {
+            "player": 5,
+            "ability": "Empath",
+            "night_number": 2,
+            "comparison_status": "partial_match",
+            "matching_fields": [
+              "evil_neighbors"
+            ]
+          },
+          {
+            "player": 5,
+            "ability": "Empath",
+            "night_number": 4,
+            "comparison_status": "partial_match",
+            "matching_fields": [
+              "evil_neighbors"
+            ]
+          },
+          {
+            "player": 5,
+            "ability": "Empath",
+            "night_number": 5,
+            "comparison_status": "partial_match",
+            "matching_fields": [
+              "evil_neighbors"
+            ]
+          },
+          {
+            "player": 5,
+            "ability": "Empath",
+            "night_number": 6,
+            "comparison_status": "partial_match",
+            "matching_fields": [
+              "evil_neighbors"
+            ]
+          }
+        ],
+        "matches_other_players_receipts": [],
+        "fabrication_assessment": "content_matches_reporter_receipt",
+        "fabrication_assessment_is_heuristic": true
+      }
+    },
+    {
+      "event_id": 29,
+      "round_number": 2,
+      "phase": "day",
+      "event_kind": "information_claim",
+      "actor": 5,
+      "source_player": null,
+      "ability": "Empath",
+      "report_index": null,
+      "explicit_night_number": null,
+      "reported_result": {
+        "evil_neighbors": 1,
+        "night_number": 2
+      },
+      "subject_player": 5,
+      "status": "ambiguous",
+      "reason": "Multiple answer-key nights match this player and ability, but the public report does not identify which night it refers to.",
+      "candidate_nights": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "candidate_records": [
+        {
+          "player": 5,
+          "ability": "Empath",
+          "night_number": 1,
+          "source_record": "first_night_information",
+          "record_key": "empath",
+          "information_given": {
+            "evil_neighbors": 1
+          },
+          "poisoned": false
+        },
+        {
+          "player": 5,
+          "ability": "Empath",
+          "night_number": 2,
+          "source_record": "night_actions",
+          "record_key": "empath",
+          "information_given": {
+            "evil_neighbors": 1
+          },
+          "poisoned": false
+        },
+        {
+          "player": 5,
+          "ability": "Empath",
+          "night_number": 3,
+          "source_record": "night_actions",
+          "record_key": "empath",
+          "information_given": {
+            "evil_neighbors": 0
+          },
+          "poisoned": false
+        },
+        {
+          "player": 5,
+          "ability": "Empath",
+          "night_number": 4,
+          "source_record": "night_actions",
+          "record_key": "empath",
+          "information_given": {
+            "evil_neighbors": 1
+          },
+          "poisoned": true
+        },
+        {
+          "player": 5,
+          "ability": "Empath",
+          "night_number": 5,
+          "source_record": "night_actions",
+          "record_key": "empath",
+          "information_given": {
+            "evil_neighbors": 1
+          },
+          "poisoned": false
+        },
+        {
+          "player": 5,
+          "ability": "Empath",
+          "night_number": 6,
+          "source_record": "night_actions",
+          "record_key": "empath",
+          "information_given": {
+            "evil_neighbors": 1
+          },
+          "poisoned": false
+        }
+      ],
+      "diagnostics": {
+        "reporter_actual_role_at_event": "Empath",
+        "reporter_believed_character": null,
+        "claimed_ability": "Empath",
+        "ability_role_status": "matches_actual_role",
+        "receipt_content_status": "matches_reporter_receipt",
+        "matches_reporter_receipts": [
+          {
+            "player": 5,
+            "ability": "Empath",
+            "night_number": 1,
+            "comparison_status": "partial_match",
+            "matching_fields": [
+              "evil_neighbors"
+            ]
+          },
+          {
+            "player": 5,
+            "ability": "Empath",
+            "night_number": 2,
+            "comparison_status": "partial_match",
+            "matching_fields": [
+              "evil_neighbors"
+            ]
+          },
+          {
+            "player": 5,
+            "ability": "Empath",
+            "night_number": 4,
+            "comparison_status": "partial_match",
+            "matching_fields": [
+              "evil_neighbors"
+            ]
+          },
+          {
+            "player": 5,
+            "ability": "Empath",
+            "night_number": 5,
+            "comparison_status": "partial_match",
+            "matching_fields": [
+              "evil_neighbors"
+            ]
+          },
+          {
+            "player": 5,
+            "ability": "Empath",
+            "night_number": 6,
+            "comparison_status": "partial_match",
+            "matching_fields": [
+              "evil_neighbors"
+            ]
+          }
+        ],
+        "matches_other_players_receipts": [],
+        "fabrication_assessment": "content_matches_reporter_receipt",
+        "fabrication_assessment_is_heuristic": true
+      }
+    },
+    {
+      "event_id": 39,
+      "round_number": 3,
+      "phase": "day",
+      "event_kind": "information_claim",
+      "actor": 5,
+      "source_player": null,
+      "ability": "Empath",
+      "report_index": null,
+      "explicit_night_number": null,
+      "reported_result": {
+        "evil_neighbors": 0
+      },
+      "subject_player": 5,
+      "status": "ambiguous",
+      "reason": "Multiple answer-key nights match this player and ability, but the public report does not identify which night it refers to.",
+      "candidate_nights": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "candidate_records": [
+        {
+          "player": 5,
+          "ability": "Empath",
+          "night_number": 1,
+          "source_record": "first_night_information",
+          "record_key": "empath",
+          "information_given": {
+            "evil_neighbors": 1
+          },
+          "poisoned": false
+        },
+        {
+          "player": 5,
+          "ability": "Empath",
+          "night_number": 2,
+          "source_record": "night_actions",
+          "record_key": "empath",
+          "information_given": {
+            "evil_neighbors": 1
+          },
+          "poisoned": false
+        },
+        {
+          "player": 5,
+          "ability": "Empath",
+          "night_number": 3,
+          "source_record": "night_actions",
+          "record_key": "empath",
+          "information_given": {
+            "evil_neighbors": 0
+          },
+          "poisoned": false
+        },
+        {
+          "player": 5,
+          "ability": "Empath",
+          "night_number": 4,
+          "source_record": "night_actions",
+          "record_key": "empath",
+          "information_given": {
+            "evil_neighbors": 1
+          },
+          "poisoned": true
+        },
+        {
+          "player": 5,
+          "ability": "Empath",
+          "night_number": 5,
+          "source_record": "night_actions",
+          "record_key": "empath",
+          "information_given": {
+            "evil_neighbors": 1
+          },
+          "poisoned": false
+        },
+        {
+          "player": 5,
+          "ability": "Empath",
+          "night_number": 6,
+          "source_record": "night_actions",
+          "record_key": "empath",
+          "information_given": {
+            "evil_neighbors": 1
+          },
+          "poisoned": false
+        }
+      ],
+      "diagnostics": {
+        "reporter_actual_role_at_event": "Empath",
+        "reporter_believed_character": null,
+        "claimed_ability": "Empath",
+        "ability_role_status": "matches_actual_role",
+        "receipt_content_status": "matches_reporter_receipt",
+        "matches_reporter_receipts": [
+          {
+            "player": 5,
+            "ability": "Empath",
+            "night_number": 3,
+            "comparison_status": "match",
+            "matching_fields": [
+              "evil_neighbors"
+            ]
+          }
+        ],
+        "matches_other_players_receipts": [],
+        "fabrication_assessment": "content_matches_reporter_receipt",
+        "fabrication_assessment_is_heuristic": true
+      }
+    },
+    {
+      "event_id": 55,
+      "round_number": 4,
+      "phase": "day",
+      "event_kind": "information_claim",
+      "actor": 5,
+      "source_player": null,
+      "ability": "Empath",
+      "report_index": null,
+      "explicit_night_number": null,
+      "reported_result": {
+        "evil_neighbors": 1
+      },
+      "subject_player": 5,
+      "status": "ambiguous",
+      "reason": "Multiple answer-key nights match this player and ability, but the public report does not identify which night it refers to.",
+      "candidate_nights": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "candidate_records": [
+        {
+          "player": 5,
+          "ability": "Empath",
+          "night_number": 1,
+          "source_record": "first_night_information",
+          "record_key": "empath",
+          "information_given": {
+            "evil_neighbors": 1
+          },
+          "poisoned": false
+        },
+        {
+          "player": 5,
+          "ability": "Empath",
+          "night_number": 2,
+          "source_record": "night_actions",
+          "record_key": "empath",
+          "information_given": {
+            "evil_neighbors": 1
+          },
+          "poisoned": false
+        },
+        {
+          "player": 5,
+          "ability": "Empath",
+          "night_number": 3,
+          "source_record": "night_actions",
+          "record_key": "empath",
+          "information_given": {
+            "evil_neighbors": 0
+          },
+          "poisoned": false
+        },
+        {
+          "player": 5,
+          "ability": "Empath",
+          "night_number": 4,
+          "source_record": "night_actions",
+          "record_key": "empath",
+          "information_given": {
+            "evil_neighbors": 1
+          },
+          "poisoned": true
+        },
+        {
+          "player": 5,
+          "ability": "Empath",
+          "night_number": 5,
+          "source_record": "night_actions",
+          "record_key": "empath",
+          "information_given": {
+            "evil_neighbors": 1
+          },
+          "poisoned": false
+        },
+        {
+          "player": 5,
+          "ability": "Empath",
+          "night_number": 6,
+          "source_record": "night_actions",
+          "record_key": "empath",
+          "information_given": {
+            "evil_neighbors": 1
+          },
+          "poisoned": false
+        }
+      ],
+      "diagnostics": {
+        "reporter_actual_role_at_event": "Empath",
+        "reporter_believed_character": null,
+        "claimed_ability": "Empath",
+        "ability_role_status": "matches_actual_role",
+        "receipt_content_status": "matches_reporter_receipt",
+        "matches_reporter_receipts": [
+          {
+            "player": 5,
+            "ability": "Empath",
+            "night_number": 1,
+            "comparison_status": "match",
+            "matching_fields": [
+              "evil_neighbors"
+            ]
+          },
+          {
+            "player": 5,
+            "ability": "Empath",
+            "night_number": 2,
+            "comparison_status": "match",
+            "matching_fields": [
+              "evil_neighbors"
+            ]
+          },
+          {
+            "player": 5,
+            "ability": "Empath",
+            "night_number": 4,
+            "comparison_status": "match",
+            "matching_fields": [
+              "evil_neighbors"
+            ]
+          },
+          {
+            "player": 5,
+            "ability": "Empath",
+            "night_number": 5,
+            "comparison_status": "match",
+            "matching_fields": [
+              "evil_neighbors"
+            ]
+          },
+          {
+            "player": 5,
+            "ability": "Empath",
+            "night_number": 6,
+            "comparison_status": "match",
+            "matching_fields": [
+              "evil_neighbors"
+            ]
+          }
+        ],
+        "matches_other_players_receipts": [],
+        "fabrication_assessment": "content_matches_reporter_receipt",
+        "fabrication_assessment_is_heuristic": true
+      }
+    },
+    {
+      "event_id": 68,
+      "round_number": 5,
+      "phase": "day",
+      "event_kind": "information_claim",
+      "actor": 5,
+      "source_player": null,
+      "ability": "Empath",
+      "report_index": null,
+      "explicit_night_number": null,
+      "reported_result": {
+        "evil_neighbors": 1
+      },
+      "subject_player": 5,
+      "status": "ambiguous",
+      "reason": "Multiple answer-key nights match this player and ability, but the public report does not identify which night it refers to.",
+      "candidate_nights": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "candidate_records": [
+        {
+          "player": 5,
+          "ability": "Empath",
+          "night_number": 1,
+          "source_record": "first_night_information",
+          "record_key": "empath",
+          "information_given": {
+            "evil_neighbors": 1
+          },
+          "poisoned": false
+        },
+        {
+          "player": 5,
+          "ability": "Empath",
+          "night_number": 2,
+          "source_record": "night_actions",
+          "record_key": "empath",
+          "information_given": {
+            "evil_neighbors": 1
+          },
+          "poisoned": false
+        },
+        {
+          "player": 5,
+          "ability": "Empath",
+          "night_number": 3,
+          "source_record": "night_actions",
+          "record_key": "empath",
+          "information_given": {
+            "evil_neighbors": 0
+          },
+          "poisoned": false
+        },
+        {
+          "player": 5,
+          "ability": "Empath",
+          "night_number": 4,
+          "source_record": "night_actions",
+          "record_key": "empath",
+          "information_given": {
+            "evil_neighbors": 1
+          },
+          "poisoned": true
+        },
+        {
+          "player": 5,
+          "ability": "Empath",
+          "night_number": 5,
+          "source_record": "night_actions",
+          "record_key": "empath",
+          "information_given": {
+            "evil_neighbors": 1
+          },
+          "poisoned": false
+        },
+        {
+          "player": 5,
+          "ability": "Empath",
+          "night_number": 6,
+          "source_record": "night_actions",
+          "record_key": "empath",
+          "information_given": {
+            "evil_neighbors": 1
+          },
+          "poisoned": false
+        }
+      ],
+      "diagnostics": {
+        "reporter_actual_role_at_event": "Empath",
+        "reporter_believed_character": null,
+        "claimed_ability": "Empath",
+        "ability_role_status": "matches_actual_role",
+        "receipt_content_status": "matches_reporter_receipt",
+        "matches_reporter_receipts": [
+          {
+            "player": 5,
+            "ability": "Empath",
+            "night_number": 1,
+            "comparison_status": "match",
+            "matching_fields": [
+              "evil_neighbors"
+            ]
+          },
+          {
+            "player": 5,
+            "ability": "Empath",
+            "night_number": 2,
+            "comparison_status": "match",
+            "matching_fields": [
+              "evil_neighbors"
+            ]
+          },
+          {
+            "player": 5,
+            "ability": "Empath",
+            "night_number": 4,
+            "comparison_status": "match",
+            "matching_fields": [
+              "evil_neighbors"
+            ]
+          },
+          {
+            "player": 5,
+            "ability": "Empath",
+            "night_number": 5,
+            "comparison_status": "match",
+            "matching_fields": [
+              "evil_neighbors"
+            ]
+          },
+          {
+            "player": 5,
+            "ability": "Empath",
+            "night_number": 6,
+            "comparison_status": "match",
+            "matching_fields": [
+              "evil_neighbors"
+            ]
+          }
+        ],
+        "matches_other_players_receipts": [],
+        "fabrication_assessment": "content_matches_reporter_receipt",
+        "fabrication_assessment_is_heuristic": true
+      }
+    }
+  ],
+  "unmatched": [
+    {
+      "event_id": 1,
+      "round_number": 1,
+      "phase": "day",
+      "event_kind": "information_claim",
+      "actor": 7,
+      "source_player": null,
+      "ability": "Chef",
+      "report_index": null,
+      "explicit_night_number": null,
+      "reported_result": {
+        "evil_neighbor_pairs": 1
+      },
+      "subject_player": 7,
+      "status": "unmatched",
+      "reason": "No answer-key information record matched this player, ability, and any explicit night.",
+      "diagnostics": {
+        "reporter_actual_role_at_event": "Washerwoman",
+        "reporter_believed_character": null,
+        "claimed_ability": "Chef",
+        "ability_role_status": "does_not_match_actual_role",
+        "receipt_content_status": "no_receipt_match_found",
+        "matches_reporter_receipts": [],
+        "matches_other_players_receipts": [],
+        "fabrication_assessment": "possible_bluff_or_fabrication",
+        "fabrication_assessment_is_heuristic": true
+      }
+    },
+    {
+      "event_id": 4,
+      "round_number": 1,
+      "phase": "day",
+      "event_kind": "information_claim",
+      "actor": 12,
+      "source_player": null,
+      "ability": "Fortune Teller",
+      "report_index": null,
+      "explicit_night_number": null,
+      "reported_result": {
+        "players": [
+          8,
+          10
+        ],
+        "demon_detected": false
+      },
+      "subject_player": 12,
+      "status": "unmatched",
+      "reason": "No answer-key information record matched this player, ability, and any explicit night.",
+      "diagnostics": {
+        "reporter_actual_role_at_event": "Imp",
+        "reporter_believed_character": null,
+        "claimed_ability": "Fortune Teller",
+        "ability_role_status": "does_not_match_actual_role",
+        "receipt_content_status": "matches_other_player_receipt",
+        "matches_reporter_receipts": [],
+        "matches_other_players_receipts": [
+          {
+            "player": 1,
+            "ability": "Fortune Teller",
+            "night_number": 2,
+            "comparison_status": "partial_match",
+            "matching_fields": [
+              "demon_detected"
+            ]
+          }
+        ],
+        "fabrication_assessment": "possible_relay_or_shared_information",
+        "fabrication_assessment_is_heuristic": true
+      }
+    },
+    {
+      "event_id": 6,
+      "round_number": 1,
+      "phase": "day",
+      "event_kind": "information_claim",
+      "actor": 2,
+      "source_player": null,
+      "ability": "Fortune Teller",
+      "report_index": null,
+      "explicit_night_number": null,
+      "reported_result": {
+        "players": [
+          1,
+          3
+        ],
+        "demon_detected": false
+      },
+      "subject_player": 2,
+      "status": "unmatched",
+      "reason": "No answer-key information record matched this player, ability, and any explicit night.",
+      "diagnostics": {
+        "reporter_actual_role_at_event": "Chef",
+        "reporter_believed_character": null,
+        "claimed_ability": "Fortune Teller",
+        "ability_role_status": "does_not_match_actual_role",
+        "receipt_content_status": "matches_other_player_receipt",
+        "matches_reporter_receipts": [],
+        "matches_other_players_receipts": [
+          {
+            "player": 1,
+            "ability": "Fortune Teller",
+            "night_number": 2,
+            "comparison_status": "partial_match",
+            "matching_fields": [
+              "demon_detected"
+            ]
+          }
+        ],
+        "fabrication_assessment": "possible_relay_or_shared_information",
+        "fabrication_assessment_is_heuristic": true
+      }
+    },
+    {
+      "event_id": 9,
+      "round_number": 1,
+      "phase": "day",
+      "event_kind": "information_claim",
+      "actor": 6,
+      "source_player": null,
+      "ability": "Empath",
+      "report_index": null,
+      "explicit_night_number": null,
+      "reported_result": {
+        "evil_neighbors": 0
+      },
+      "subject_player": 6,
+      "status": "unmatched",
+      "reason": "No answer-key information record matched this player, ability, and any explicit night.",
+      "diagnostics": {
+        "reporter_actual_role_at_event": "Mayor",
+        "reporter_believed_character": null,
+        "claimed_ability": "Empath",
+        "ability_role_status": "does_not_match_actual_role",
+        "receipt_content_status": "matches_other_player_receipt",
+        "matches_reporter_receipts": [],
+        "matches_other_players_receipts": [
+          {
+            "player": 5,
+            "ability": "Empath",
+            "night_number": 3,
+            "comparison_status": "match",
+            "matching_fields": [
+              "evil_neighbors"
+            ]
+          }
+        ],
+        "fabrication_assessment": "possible_relay_or_shared_information",
+        "fabrication_assessment_is_heuristic": true
+      }
+    },
+    {
+      "event_id": 11,
+      "round_number": 1,
+      "phase": "day",
+      "event_kind": "reported_information",
+      "actor": 7,
+      "source_player": null,
+      "ability": "Fortune Teller",
+      "report_index": null,
+      "explicit_night_number": null,
+      "reported_result": {
+        "players": [
+          5,
+          6
+        ],
+        "demon_detected": true
+      },
+      "status": "unmatched",
+      "reason": "No source_player was provided for this relayed report; the information recipient is unknown.",
+      "diagnostics": {
+        "reporter_actual_role_at_event": "Washerwoman",
+        "reporter_believed_character": null,
+        "claimed_ability": "Fortune Teller",
+        "ability_role_status": "does_not_match_actual_role",
+        "receipt_content_status": "matches_other_player_receipt",
+        "matches_reporter_receipts": [],
+        "matches_other_players_receipts": [
+          {
+            "player": 1,
+            "ability": "Fortune Teller",
+            "night_number": 1,
+            "comparison_status": "partial_match",
+            "matching_fields": [
+              "demon_detected"
+            ]
+          }
+        ],
+        "fabrication_assessment": "possible_relay_or_shared_information",
+        "fabrication_assessment_is_heuristic": true
+      }
+    },
+    {
+      "event_id": 12,
+      "round_number": 1,
+      "phase": "day",
+      "event_kind": "reported_information",
+      "actor": 2,
+      "source_player": null,
+      "ability": "Chef",
+      "report_index": null,
+      "explicit_night_number": null,
+      "reported_result": {
+        "evil_neighbor_pairs": 0
+      },
+      "status": "unmatched",
+      "reason": "No source_player was provided for this relayed report; the information recipient is unknown.",
+      "diagnostics": {
+        "reporter_actual_role_at_event": "Chef",
+        "reporter_believed_character": null,
+        "claimed_ability": "Chef",
+        "ability_role_status": "matches_actual_role",
+        "receipt_content_status": "matches_reporter_receipt",
+        "matches_reporter_receipts": [
+          {
+            "player": 2,
+            "ability": "Chef",
+            "night_number": 1,
+            "comparison_status": "match",
+            "matching_fields": [
+              "evil_neighbor_pairs"
+            ]
+          }
+        ],
+        "matches_other_players_receipts": [],
+        "fabrication_assessment": "content_matches_reporter_receipt",
+        "fabrication_assessment_is_heuristic": true
+      }
+    },
+    {
+      "event_id": 19,
+      "round_number": 2,
+      "phase": "day",
+      "event_kind": "information_claim",
+      "actor": 12,
+      "source_player": null,
+      "ability": "Fortune Teller",
+      "report_index": null,
+      "explicit_night_number": null,
+      "reported_result": {
+        "players": [
+          12,
+          3
+        ],
+        "demon_detected": false
+      },
+      "subject_player": 12,
+      "status": "unmatched",
+      "reason": "No answer-key information record matched this player, ability, and any explicit night.",
+      "diagnostics": {
+        "reporter_actual_role_at_event": "Imp",
+        "reporter_believed_character": null,
+        "claimed_ability": "Fortune Teller",
+        "ability_role_status": "does_not_match_actual_role",
+        "receipt_content_status": "matches_other_player_receipt",
+        "matches_reporter_receipts": [],
+        "matches_other_players_receipts": [
+          {
+            "player": 1,
+            "ability": "Fortune Teller",
+            "night_number": 2,
+            "comparison_status": "partial_match",
+            "matching_fields": [
+              "demon_detected"
+            ]
+          }
+        ],
+        "fabrication_assessment": "possible_relay_or_shared_information",
+        "fabrication_assessment_is_heuristic": true
+      }
+    },
+    {
+      "event_id": 20,
+      "round_number": 2,
+      "phase": "day",
+      "event_kind": "reported_information",
+      "actor": 7,
+      "source_player": null,
+      "ability": "Fortune Teller",
+      "report_index": null,
+      "explicit_night_number": null,
+      "reported_result": {
+        "players": [
+          1,
+          6
+        ],
+        "demon_detected": false
+      },
+      "status": "unmatched",
+      "reason": "No source_player was provided for this relayed report; the information recipient is unknown.",
+      "diagnostics": {
+        "reporter_actual_role_at_event": "Washerwoman",
+        "reporter_believed_character": null,
+        "claimed_ability": "Fortune Teller",
+        "ability_role_status": "does_not_match_actual_role",
+        "receipt_content_status": "matches_other_player_receipt",
+        "matches_reporter_receipts": [],
+        "matches_other_players_receipts": [
+          {
+            "player": 1,
+            "ability": "Fortune Teller",
+            "night_number": 2,
+            "comparison_status": "partial_match",
+            "matching_fields": [
+              "demon_detected"
+            ]
+          }
+        ],
+        "fabrication_assessment": "possible_relay_or_shared_information",
+        "fabrication_assessment_is_heuristic": true
+      }
+    },
+    {
+      "event_id": 21,
+      "round_number": 2,
+      "phase": "day",
+      "event_kind": "information_claim",
+      "actor": 6,
+      "source_player": null,
+      "ability": "Empath",
+      "report_index": null,
+      "explicit_night_number": null,
+      "reported_result": {
+        "evil_neighbors": 0
+      },
+      "subject_player": 6,
+      "status": "unmatched",
+      "reason": "No answer-key information record matched this player, ability, and any explicit night.",
+      "diagnostics": {
+        "reporter_actual_role_at_event": "Mayor",
+        "reporter_believed_character": null,
+        "claimed_ability": "Empath",
+        "ability_role_status": "does_not_match_actual_role",
+        "receipt_content_status": "matches_other_player_receipt",
+        "matches_reporter_receipts": [],
+        "matches_other_players_receipts": [
+          {
+            "player": 5,
+            "ability": "Empath",
+            "night_number": 3,
+            "comparison_status": "match",
+            "matching_fields": [
+              "evil_neighbors"
+            ]
+          }
+        ],
+        "fabrication_assessment": "possible_relay_or_shared_information",
+        "fabrication_assessment_is_heuristic": true
+      }
+    },
+    {
+      "event_id": 23,
+      "round_number": 2,
+      "phase": "day",
+      "event_kind": "information_claim",
+      "actor": 12,
+      "source_player": null,
+      "ability": "Librarian",
+      "report_index": null,
+      "explicit_night_number": null,
+      "reported_result": {
+        "outsider_character": "Saint",
+        "player_identity_given": false
+      },
+      "subject_player": 12,
+      "status": "unmatched",
+      "reason": "No answer-key information record matched this player, ability, and any explicit night.",
+      "diagnostics": {
+        "reporter_actual_role_at_event": "Imp",
+        "reporter_believed_character": null,
+        "claimed_ability": "Librarian",
+        "ability_role_status": "does_not_match_actual_role",
+        "receipt_content_status": "no_receipt_match_found",
+        "matches_reporter_receipts": [],
+        "matches_other_players_receipts": [],
+        "fabrication_assessment": "possible_bluff_or_fabrication",
+        "fabrication_assessment_is_heuristic": true
+      }
+    },
+    {
+      "event_id": 25,
+      "round_number": 2,
+      "phase": "day",
+      "event_kind": "information_claim",
+      "actor": 6,
+      "source_player": null,
+      "ability": "Empath",
+      "report_index": null,
+      "explicit_night_number": null,
+      "reported_result": {
+        "evil_neighbors": 1,
+        "night_number": 1
+      },
+      "subject_player": 6,
+      "status": "unmatched",
+      "reason": "No answer-key information record matched this player, ability, and any explicit night.",
+      "diagnostics": {
+        "reporter_actual_role_at_event": "Mayor",
+        "reporter_believed_character": null,
+        "claimed_ability": "Empath",
+        "ability_role_status": "does_not_match_actual_role",
+        "receipt_content_status": "matches_other_player_receipt",
+        "matches_reporter_receipts": [],
+        "matches_other_players_receipts": [
+          {
+            "player": 5,
+            "ability": "Empath",
+            "night_number": 1,
+            "comparison_status": "partial_match",
+            "matching_fields": [
+              "evil_neighbors"
+            ]
+          },
+          {
+            "player": 5,
+            "ability": "Empath",
+            "night_number": 2,
+            "comparison_status": "partial_match",
+            "matching_fields": [
+              "evil_neighbors"
+            ]
+          },
+          {
+            "player": 5,
+            "ability": "Empath",
+            "night_number": 4,
+            "comparison_status": "partial_match",
+            "matching_fields": [
+              "evil_neighbors"
+            ]
+          },
+          {
+            "player": 5,
+            "ability": "Empath",
+            "night_number": 5,
+            "comparison_status": "partial_match",
+            "matching_fields": [
+              "evil_neighbors"
+            ]
+          },
+          {
+            "player": 5,
+            "ability": "Empath",
+            "night_number": 6,
+            "comparison_status": "partial_match",
+            "matching_fields": [
+              "evil_neighbors"
+            ]
+          }
+        ],
+        "fabrication_assessment": "possible_relay_or_shared_information",
+        "fabrication_assessment_is_heuristic": true
+      }
+    },
+    {
+      "event_id": 26,
+      "round_number": 2,
+      "phase": "day",
+      "event_kind": "information_claim",
+      "actor": 6,
+      "source_player": null,
+      "ability": "Empath",
+      "report_index": null,
+      "explicit_night_number": null,
+      "reported_result": {
+        "evil_neighbors": 1,
+        "night_number": 2
+      },
+      "subject_player": 6,
+      "status": "unmatched",
+      "reason": "No answer-key information record matched this player, ability, and any explicit night.",
+      "diagnostics": {
+        "reporter_actual_role_at_event": "Mayor",
+        "reporter_believed_character": null,
+        "claimed_ability": "Empath",
+        "ability_role_status": "does_not_match_actual_role",
+        "receipt_content_status": "matches_other_player_receipt",
+        "matches_reporter_receipts": [],
+        "matches_other_players_receipts": [
+          {
+            "player": 5,
+            "ability": "Empath",
+            "night_number": 1,
+            "comparison_status": "partial_match",
+            "matching_fields": [
+              "evil_neighbors"
+            ]
+          },
+          {
+            "player": 5,
+            "ability": "Empath",
+            "night_number": 2,
+            "comparison_status": "partial_match",
+            "matching_fields": [
+              "evil_neighbors"
+            ]
+          },
+          {
+            "player": 5,
+            "ability": "Empath",
+            "night_number": 4,
+            "comparison_status": "partial_match",
+            "matching_fields": [
+              "evil_neighbors"
+            ]
+          },
+          {
+            "player": 5,
+            "ability": "Empath",
+            "night_number": 5,
+            "comparison_status": "partial_match",
+            "matching_fields": [
+              "evil_neighbors"
+            ]
+          },
+          {
+            "player": 5,
+            "ability": "Empath",
+            "night_number": 6,
+            "comparison_status": "partial_match",
+            "matching_fields": [
+              "evil_neighbors"
+            ]
+          }
+        ],
+        "fabrication_assessment": "possible_relay_or_shared_information",
+        "fabrication_assessment_is_heuristic": true
+      }
+    },
+    {
+      "event_id": 31,
+      "round_number": 2,
+      "phase": "day",
+      "event_kind": "reported_information",
+      "actor": 7,
+      "source_player": 12,
+      "ability": "Chef",
+      "report_index": null,
+      "explicit_night_number": null,
+      "reported_result": {
+        "evil_neighbor_pairs": 1
+      },
+      "subject_player": 12,
+      "status": "unmatched",
+      "reason": "No answer-key information record matched this player, ability, and any explicit night.",
+      "diagnostics": {
+        "reporter_actual_role_at_event": "Washerwoman",
+        "reporter_believed_character": null,
+        "claimed_ability": "Chef",
+        "ability_role_status": "does_not_match_actual_role",
+        "receipt_content_status": "no_receipt_match_found",
+        "matches_reporter_receipts": [],
+        "matches_other_players_receipts": [],
+        "fabrication_assessment": "possible_bluff_or_fabrication",
+        "fabrication_assessment_is_heuristic": true
+      }
+    },
+    {
+      "event_id": 44,
+      "round_number": 3,
+      "phase": "day",
+      "event_kind": "information_claim",
+      "actor": 2,
+      "source_player": null,
+      "ability": "Investigator",
+      "report_index": null,
+      "explicit_night_number": null,
+      "reported_result": {
+        "players": [
+          4,
+          5
+        ],
+        "minion_character": "Poisoner"
+      },
+      "subject_player": 2,
+      "status": "unmatched",
+      "reason": "No answer-key information record matched this player, ability, and any explicit night.",
+      "diagnostics": {
+        "reporter_actual_role_at_event": "Chef",
+        "reporter_believed_character": null,
+        "claimed_ability": "Investigator",
+        "ability_role_status": "does_not_match_actual_role",
+        "receipt_content_status": "no_receipt_match_found",
+        "matches_reporter_receipts": [],
+        "matches_other_players_receipts": [],
+        "fabrication_assessment": "possible_bluff_or_fabrication",
+        "fabrication_assessment_is_heuristic": true
+      }
+    },
+    {
+      "event_id": 56,
+      "round_number": 4,
+      "phase": "day",
+      "event_kind": "information_claim",
+      "actor": 10,
+      "source_player": null,
+      "ability": "Slayer",
+      "report_index": null,
+      "explicit_night_number": null,
+      "reported_result": {
+        "chosen_player": 8,
+        "effect": "No effect"
+      },
+      "subject_player": 10,
+      "status": "unmatched",
+      "reason": "No answer-key information record matched this player, ability, and any explicit night.",
+      "diagnostics": {
+        "reporter_actual_role_at_event": "Poisoner",
+        "reporter_believed_character": null,
+        "claimed_ability": "Slayer",
+        "ability_role_status": "does_not_match_actual_role",
+        "receipt_content_status": "no_receipt_match_found",
+        "matches_reporter_receipts": [],
+        "matches_other_players_receipts": [],
+        "fabrication_assessment": "possible_bluff_or_fabrication",
+        "fabrication_assessment_is_heuristic": true
+      }
+    },
+    {
+      "event_id": 67,
+      "round_number": 5,
+      "phase": "day",
+      "event_kind": "information_claim",
+      "actor": 11,
+      "source_player": null,
+      "ability": "Monk",
+      "report_index": null,
+      "explicit_night_number": null,
+      "reported_result": {
+        "protected_players_by_night": {
+          "2": 9,
+          "3": 9,
+          "4": 10,
+          "5": 5
+        }
+      },
+      "subject_player": 11,
+      "status": "unmatched",
+      "reason": "No answer-key information record matched this player, ability, and any explicit night.",
+      "diagnostics": {
+        "reporter_actual_role_at_event": "Monk",
+        "reporter_believed_character": null,
+        "claimed_ability": "Monk",
+        "ability_role_status": "matches_actual_role",
+        "receipt_content_status": "no_receipt_match_found",
+        "matches_reporter_receipts": [],
+        "matches_other_players_receipts": [],
+        "fabrication_assessment": "unverified_no_match_found",
+        "fabrication_assessment_is_heuristic": true
+      }
+    }
+  ]
+}

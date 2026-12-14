@@ -1,0 +1,162 @@
+{
+  "game_id": "game_11",
+  "purpose": "answer-key-world checker audit only; not inference",
+  "setup_validation": "Valid Trouble Brewing setup.",
+  "poison_targets_used": {},
+  "checked_report_count": 13,
+  "status_counts": {
+    "consistent": 2,
+    "inconsistent": 0,
+    "unknown": 11
+  },
+  "inconsistent_reports": [],
+  "results": [
+    {
+      "status": "unknown",
+      "event_id": 5,
+      "reporter": 5,
+      "ability": "Slayer",
+      "reported_value": null,
+      "information_night": null,
+      "attribution_method": null,
+      "possible_values": [],
+      "reason": "No automatic timing rule for Slayer."
+    },
+    {
+      "status": "unknown",
+      "event_id": 7,
+      "reporter": 9,
+      "ability": "Slayer",
+      "reported_value": null,
+      "information_night": null,
+      "attribution_method": null,
+      "possible_values": [],
+      "reason": "No automatic timing rule for Slayer."
+    },
+    {
+      "status": "unknown",
+      "event_id": 9,
+      "reporter": 2,
+      "ability": "Slayer",
+      "reported_value": null,
+      "information_night": null,
+      "attribution_method": null,
+      "possible_values": [],
+      "reason": "No automatic timing rule for Slayer."
+    },
+    {
+      "status": "unknown",
+      "event_id": 12,
+      "reporter": 7,
+      "ability": "Butler",
+      "reported_value": null,
+      "information_night": null,
+      "attribution_method": null,
+      "possible_values": [],
+      "reason": "No automatic timing rule for Butler."
+    },
+    {
+      "status": "unknown",
+      "event_id": 18,
+      "reporter": 6,
+      "ability": "Fortune Teller",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Reporter is the Drunk and believes they are this Townsfolk role; their information may be false."
+    },
+    {
+      "status": "unknown",
+      "event_id": 19,
+      "reporter": 6,
+      "ability": "Fortune Teller",
+      "reported_value": 1,
+      "information_night": 2,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Reporter is the Drunk and believes they are this Townsfolk role; their information may be false."
+    },
+    {
+      "status": "unknown",
+      "event_id": 21,
+      "reporter": 6,
+      "ability": "Washerwoman",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Drunk, not Washerwoman; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 22,
+      "reporter": 7,
+      "ability": "Butler",
+      "reported_value": null,
+      "information_night": null,
+      "attribution_method": null,
+      "possible_values": [],
+      "reason": "No automatic timing rule for Butler."
+    },
+    {
+      "status": "unknown",
+      "event_id": 25,
+      "reporter": 4,
+      "ability": "Slayer",
+      "reported_value": null,
+      "information_night": null,
+      "attribution_method": null,
+      "possible_values": [],
+      "reason": "No automatic timing rule for Slayer."
+    },
+    {
+      "status": "unknown",
+      "event_id": 35,
+      "reporter": 6,
+      "ability": "Fortune Teller",
+      "reported_value": 0,
+      "information_night": 3,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Reporter is the Drunk and believes they are this Townsfolk role; their information may be false."
+    },
+    {
+      "status": "consistent",
+      "event_id": 37,
+      "reporter": 5,
+      "ability": "Chef",
+      "reported_value": 0,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [
+        0
+      ],
+      "reason": "Reported value 0 is possible. Information attributed to night 1 using first_night_only. No active Poisoner in the candidate on night 1."
+    },
+    {
+      "status": "consistent",
+      "event_id": 39,
+      "reporter": 8,
+      "ability": "Undertaker",
+      "reported_value": null,
+      "information_night": 2,
+      "attribution_method": "undertaker_executed_player",
+      "possible_values": [
+        1
+      ],
+      "reason": "Reported character Mayor is possible for executed player 9. No active Poisoner in the candidate on night 2."
+    },
+    {
+      "status": "unknown",
+      "event_id": 51,
+      "reporter": 6,
+      "ability": "Fortune Teller",
+      "reported_value": 1,
+      "information_night": 4,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Reporter is the Drunk and believes they are this Townsfolk role; their information may be false."
+    }
+  ]
+}

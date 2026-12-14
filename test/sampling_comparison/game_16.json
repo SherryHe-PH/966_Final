@@ -1,0 +1,183 @@
+{
+  "held_out_game_id": "game_16",
+  "training_game_ids": [
+    "game_01",
+    "game_02",
+    "game_03",
+    "game_04",
+    "game_05",
+    "game_06",
+    "game_07",
+    "game_08",
+    "game_09",
+    "game_10",
+    "game_11",
+    "game_12",
+    "game_13",
+    "game_14",
+    "game_15",
+    "game_17",
+    "game_18",
+    "game_19",
+    "game_20"
+  ],
+  "training_claim_observation_count": 249,
+  "guided_sampler": {
+    "temperature": 3.0,
+    "uniform_mix": 0.15
+  },
+  "uniform": {
+    "candidate_count": 260,
+    "exact_initial_role_assignment_included": false,
+    "exact_roles_and_drunk_beliefs_included": false,
+    "mean_true_role_seat_coverage": 1.0,
+    "true_role_seat_coverage": {
+      "1": true,
+      "2": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "6": true,
+      "7": true,
+      "8": true
+    },
+    "mean_true_alignment_seat_coverage": 1.0,
+    "true_alignment_seat_coverage": {
+      "1": true,
+      "2": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "6": true,
+      "7": true,
+      "8": true
+    },
+    "true_evil_seat_count": 2,
+    "true_evil_seat_candidate_coverage": 1.0,
+    "true_good_seat_candidate_coverage": 1.0,
+    "top_candidate_id": "candidate_074",
+    "top_candidate_score": -36.13306493075372,
+    "top_role_accuracy": 0.125,
+    "top_alignment_accuracy": 0.5,
+    "top_role_correct_by_seat": {
+      "1": false,
+      "2": false,
+      "3": false,
+      "4": false,
+      "5": false,
+      "6": false,
+      "7": false,
+      "8": true
+    },
+    "top_alignment_correct_by_seat": {
+      "1": true,
+      "2": false,
+      "3": false,
+      "4": true,
+      "5": false,
+      "6": true,
+      "7": false,
+      "8": true
+    },
+    "top_candidate_roles": {
+      "1": "Butler",
+      "2": "Imp",
+      "3": "Poisoner",
+      "4": "Chef",
+      "5": "Empath",
+      "6": "Soldier",
+      "7": "Librarian",
+      "8": "Virgin"
+    },
+    "true_roles": {
+      "1": "Fortune Teller",
+      "2": "Ravenkeeper",
+      "3": "Investigator",
+      "4": "Drunk",
+      "5": "Imp",
+      "6": "Washerwoman",
+      "7": "Poisoner",
+      "8": "Virgin"
+    },
+    "true_drunk_beliefs": {
+      "4": "Mayor"
+    }
+  },
+  "guided": {
+    "candidate_count": 260,
+    "exact_initial_role_assignment_included": false,
+    "exact_roles_and_drunk_beliefs_included": false,
+    "mean_true_role_seat_coverage": 1.0,
+    "true_role_seat_coverage": {
+      "1": true,
+      "2": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "6": true,
+      "7": true,
+      "8": true
+    },
+    "mean_true_alignment_seat_coverage": 1.0,
+    "true_alignment_seat_coverage": {
+      "1": true,
+      "2": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "6": true,
+      "7": true,
+      "8": true
+    },
+    "true_evil_seat_count": 2,
+    "true_evil_seat_candidate_coverage": 1.0,
+    "true_good_seat_candidate_coverage": 1.0,
+    "top_candidate_id": "guided_00176",
+    "top_candidate_score": -33.937391318949295,
+    "top_role_accuracy": 0.375,
+    "top_alignment_accuracy": 0.75,
+    "top_role_correct_by_seat": {
+      "1": false,
+      "2": true,
+      "3": true,
+      "4": false,
+      "5": false,
+      "6": false,
+      "7": false,
+      "8": true
+    },
+    "top_alignment_correct_by_seat": {
+      "1": true,
+      "2": true,
+      "3": true,
+      "4": false,
+      "5": true,
+      "6": true,
+      "7": false,
+      "8": true
+    },
+    "top_candidate_roles": {
+      "1": "Saint",
+      "2": "Ravenkeeper",
+      "3": "Investigator",
+      "4": "Imp",
+      "5": "Poisoner",
+      "6": "Slayer",
+      "7": "Librarian",
+      "8": "Virgin"
+    },
+    "true_roles": {
+      "1": "Fortune Teller",
+      "2": "Ravenkeeper",
+      "3": "Investigator",
+      "4": "Drunk",
+      "5": "Imp",
+      "6": "Washerwoman",
+      "7": "Poisoner",
+      "8": "Virgin"
+    },
+    "true_drunk_beliefs": {
+      "4": "Mayor"
+    }
+  }
+}

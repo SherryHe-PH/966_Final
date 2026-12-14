@@ -1,0 +1,2802 @@
+[
+  {
+    "event_id": 0,
+    "public_event": {
+      "event_id": 0,
+      "round_number": 1,
+      "phase": "day",
+      "kind": "claim",
+      "actor": 1,
+      "target": null,
+      "data": {
+        "character": "Townsfolk",
+        "claim_type": "claim"
+      }
+    },
+    "generated_features": {
+      "round_number": 1,
+      "phase": "day",
+      "alive_count_before": 15,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": null,
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 0,
+      "actor_prior_report_count": 0,
+      "actor_prior_nomination_count": 0,
+      "actor_prior_vote_count": 0,
+      "claim_type": "claim",
+      "claimed_character": "Townsfolk",
+      "claim_changed": 0
+    }
+  },
+  {
+    "event_id": 1,
+    "public_event": {
+      "event_id": 1,
+      "round_number": 1,
+      "phase": "day",
+      "kind": "claim",
+      "actor": 2,
+      "target": null,
+      "data": {
+        "character": "Townsfolk",
+        "claim_type": "claim"
+      }
+    },
+    "generated_features": {
+      "round_number": 1,
+      "phase": "day",
+      "alive_count_before": 15,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": null,
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 0,
+      "actor_prior_report_count": 0,
+      "actor_prior_nomination_count": 0,
+      "actor_prior_vote_count": 0,
+      "claim_type": "claim",
+      "claimed_character": "Townsfolk",
+      "claim_changed": 0
+    }
+  },
+  {
+    "event_id": 2,
+    "public_event": {
+      "event_id": 2,
+      "round_number": 1,
+      "phase": "day",
+      "kind": "claim",
+      "actor": 3,
+      "target": null,
+      "data": {
+        "character": "Librarian",
+        "claim_type": "claim"
+      }
+    },
+    "generated_features": {
+      "round_number": 1,
+      "phase": "day",
+      "alive_count_before": 15,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": null,
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 0,
+      "actor_prior_report_count": 0,
+      "actor_prior_nomination_count": 0,
+      "actor_prior_vote_count": 0,
+      "claim_type": "claim",
+      "claimed_character": "Librarian",
+      "claim_changed": 0
+    }
+  },
+  {
+    "event_id": 3,
+    "public_event": {
+      "event_id": 3,
+      "round_number": 1,
+      "phase": "day",
+      "kind": "information_claim",
+      "actor": 3,
+      "target": null,
+      "data": {
+        "ability": "Librarian",
+        "reported_result": {
+          "players": [
+            5,
+            7
+          ],
+          "outsider_character": "Drunk"
+        }
+      }
+    },
+    "generated_features": {
+      "round_number": 1,
+      "phase": "day",
+      "alive_count_before": 15,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": "Librarian",
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 1,
+      "actor_prior_report_count": 0,
+      "actor_prior_nomination_count": 0,
+      "actor_prior_vote_count": 0,
+      "ability": "Librarian",
+      "reported_result": {
+        "players": [
+          5,
+          7
+        ],
+        "outsider_character": "Drunk"
+      }
+    }
+  },
+  {
+    "event_id": 4,
+    "public_event": {
+      "event_id": 4,
+      "round_number": 1,
+      "phase": "day",
+      "kind": "claim",
+      "actor": 5,
+      "target": null,
+      "data": {
+        "character": "Chef",
+        "claim_type": "claim"
+      }
+    },
+    "generated_features": {
+      "round_number": 1,
+      "phase": "day",
+      "alive_count_before": 15,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": null,
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 0,
+      "actor_prior_report_count": 0,
+      "actor_prior_nomination_count": 0,
+      "actor_prior_vote_count": 0,
+      "claim_type": "claim",
+      "claimed_character": "Chef",
+      "claim_changed": 0
+    }
+  },
+  {
+    "event_id": 5,
+    "public_event": {
+      "event_id": 5,
+      "round_number": 1,
+      "phase": "day",
+      "kind": "information_claim",
+      "actor": 5,
+      "target": null,
+      "data": {
+        "ability": "Chef",
+        "reported_result": {
+          "evil_neighbor_pairs": 0
+        }
+      }
+    },
+    "generated_features": {
+      "round_number": 1,
+      "phase": "day",
+      "alive_count_before": 15,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": "Chef",
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 1,
+      "actor_prior_report_count": 0,
+      "actor_prior_nomination_count": 0,
+      "actor_prior_vote_count": 0,
+      "ability": "Chef",
+      "reported_result": {
+        "evil_neighbor_pairs": 0
+      }
+    }
+  },
+  {
+    "event_id": 6,
+    "public_event": {
+      "event_id": 6,
+      "round_number": 1,
+      "phase": "day",
+      "kind": "claim",
+      "actor": 7,
+      "target": null,
+      "data": {
+        "character": "Washerwoman",
+        "claim_type": "claim"
+      }
+    },
+    "generated_features": {
+      "round_number": 1,
+      "phase": "day",
+      "alive_count_before": 15,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": null,
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 0,
+      "actor_prior_report_count": 0,
+      "actor_prior_nomination_count": 0,
+      "actor_prior_vote_count": 0,
+      "claim_type": "claim",
+      "claimed_character": "Washerwoman",
+      "claim_changed": 0
+    }
+  },
+  {
+    "event_id": 7,
+    "public_event": {
+      "event_id": 7,
+      "round_number": 1,
+      "phase": "day",
+      "kind": "information_claim",
+      "actor": 7,
+      "target": null,
+      "data": {
+        "ability": "Washerwoman",
+        "reported_result": {
+          "players": [
+            4,
+            6
+          ]
+        }
+      }
+    },
+    "generated_features": {
+      "round_number": 1,
+      "phase": "day",
+      "alive_count_before": 15,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": "Washerwoman",
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 1,
+      "actor_prior_report_count": 0,
+      "actor_prior_nomination_count": 0,
+      "actor_prior_vote_count": 0,
+      "ability": "Washerwoman",
+      "reported_result": {
+        "players": [
+          4,
+          6
+        ]
+      }
+    }
+  },
+  {
+    "event_id": 8,
+    "public_event": {
+      "event_id": 8,
+      "round_number": 1,
+      "phase": "day",
+      "kind": "claim",
+      "actor": 10,
+      "target": null,
+      "data": {
+        "character": "Mayor",
+        "claim_type": "claim"
+      }
+    },
+    "generated_features": {
+      "round_number": 1,
+      "phase": "day",
+      "alive_count_before": 15,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": null,
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 0,
+      "actor_prior_report_count": 0,
+      "actor_prior_nomination_count": 0,
+      "actor_prior_vote_count": 0,
+      "claim_type": "claim",
+      "claimed_character": "Mayor",
+      "claim_changed": 0
+    }
+  },
+  {
+    "event_id": 9,
+    "public_event": {
+      "event_id": 9,
+      "round_number": 1,
+      "phase": "day",
+      "kind": "claim",
+      "actor": 12,
+      "target": null,
+      "data": {
+        "character": "Investigator",
+        "claim_type": "claim"
+      }
+    },
+    "generated_features": {
+      "round_number": 1,
+      "phase": "day",
+      "alive_count_before": 15,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": null,
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 0,
+      "actor_prior_report_count": 0,
+      "actor_prior_nomination_count": 0,
+      "actor_prior_vote_count": 0,
+      "claim_type": "claim",
+      "claimed_character": "Investigator",
+      "claim_changed": 0
+    }
+  },
+  {
+    "event_id": 10,
+    "public_event": {
+      "event_id": 10,
+      "round_number": 1,
+      "phase": "day",
+      "kind": "information_claim",
+      "actor": 12,
+      "target": null,
+      "data": {
+        "ability": "Investigator",
+        "reported_result": {
+          "minion_character": "Scarlet Woman"
+        }
+      }
+    },
+    "generated_features": {
+      "round_number": 1,
+      "phase": "day",
+      "alive_count_before": 15,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": "Investigator",
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 1,
+      "actor_prior_report_count": 0,
+      "actor_prior_nomination_count": 0,
+      "actor_prior_vote_count": 0,
+      "ability": "Investigator",
+      "reported_result": {
+        "minion_character": "Scarlet Woman"
+      }
+    }
+  },
+  {
+    "event_id": 11,
+    "public_event": {
+      "event_id": 11,
+      "round_number": 1,
+      "phase": "day",
+      "kind": "claim",
+      "actor": 14,
+      "target": null,
+      "data": {
+        "character": "Empath",
+        "claim_type": "claim"
+      }
+    },
+    "generated_features": {
+      "round_number": 1,
+      "phase": "day",
+      "alive_count_before": 15,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": null,
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 0,
+      "actor_prior_report_count": 0,
+      "actor_prior_nomination_count": 0,
+      "actor_prior_vote_count": 0,
+      "claim_type": "claim",
+      "claimed_character": "Empath",
+      "claim_changed": 0
+    }
+  },
+  {
+    "event_id": 12,
+    "public_event": {
+      "event_id": 12,
+      "round_number": 1,
+      "phase": "day",
+      "kind": "information_claim",
+      "actor": 14,
+      "target": null,
+      "data": {
+        "ability": "Empath",
+        "checked_players": [
+          13,
+          15
+        ],
+        "reported_result": {
+          "evil_neighbors": 1
+        }
+      }
+    },
+    "generated_features": {
+      "round_number": 1,
+      "phase": "day",
+      "alive_count_before": 15,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": "Empath",
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 1,
+      "actor_prior_report_count": 0,
+      "actor_prior_nomination_count": 0,
+      "actor_prior_vote_count": 0,
+      "ability": "Empath",
+      "reported_result": {
+        "evil_neighbors": 1
+      }
+    }
+  },
+  {
+    "event_id": 13,
+    "public_event": {
+      "event_id": 13,
+      "round_number": 1,
+      "phase": "day",
+      "kind": "claim",
+      "actor": 15,
+      "target": null,
+      "data": {
+        "character": "Recluse",
+        "claim_type": "claim"
+      }
+    },
+    "generated_features": {
+      "round_number": 1,
+      "phase": "day",
+      "alive_count_before": 15,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": null,
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 0,
+      "actor_prior_report_count": 0,
+      "actor_prior_nomination_count": 0,
+      "actor_prior_vote_count": 0,
+      "claim_type": "claim",
+      "claimed_character": "Recluse",
+      "claim_changed": 0
+    }
+  },
+  {
+    "event_id": 14,
+    "public_event": {
+      "event_id": 14,
+      "round_number": 1,
+      "phase": "day",
+      "kind": "information_claim",
+      "actor": 7,
+      "target": null,
+      "data": {
+        "ability": "Washerwoman",
+        "reported_result": {
+          "players": [
+            4,
+            6
+          ],
+          "character": "Ravenkeeper"
+        }
+      }
+    },
+    "generated_features": {
+      "round_number": 1,
+      "phase": "day",
+      "alive_count_before": 15,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": "Washerwoman",
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 1,
+      "actor_prior_report_count": 1,
+      "actor_prior_nomination_count": 0,
+      "actor_prior_vote_count": 0,
+      "ability": "Washerwoman",
+      "reported_result": {
+        "players": [
+          4,
+          6
+        ],
+        "character": "Ravenkeeper"
+      }
+    }
+  },
+  {
+    "event_id": 15,
+    "public_event": {
+      "event_id": 15,
+      "round_number": 1,
+      "phase": "day",
+      "kind": "information_claim",
+      "actor": 9,
+      "target": null,
+      "data": {
+        "ability": "Investigator",
+        "reported_result": {
+          "players": [
+            9,
+            15
+          ],
+          "minion_character": "Scarlet Woman"
+        }
+      }
+    },
+    "generated_features": {
+      "round_number": 1,
+      "phase": "day",
+      "alive_count_before": 15,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": null,
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 0,
+      "actor_prior_report_count": 0,
+      "actor_prior_nomination_count": 0,
+      "actor_prior_vote_count": 0,
+      "ability": "Investigator",
+      "reported_result": {
+        "players": [
+          9,
+          15
+        ],
+        "minion_character": "Scarlet Woman"
+      }
+    }
+  },
+  {
+    "event_id": 16,
+    "public_event": {
+      "event_id": 16,
+      "round_number": 1,
+      "phase": "day",
+      "kind": "claim",
+      "actor": 1,
+      "target": null,
+      "data": {
+        "character": "Virgin",
+        "claim_type": "claim"
+      }
+    },
+    "generated_features": {
+      "round_number": 1,
+      "phase": "day",
+      "alive_count_before": 15,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": "Townsfolk",
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 1,
+      "actor_prior_report_count": 0,
+      "actor_prior_nomination_count": 0,
+      "actor_prior_vote_count": 0,
+      "claim_type": "claim",
+      "claimed_character": "Virgin",
+      "claim_changed": 1
+    }
+  },
+  {
+    "event_id": 17,
+    "public_event": {
+      "event_id": 17,
+      "round_number": 1,
+      "phase": "day",
+      "kind": "claim",
+      "actor": 9,
+      "target": null,
+      "data": {
+        "character": "Saint",
+        "claim_type": "claim"
+      }
+    },
+    "generated_features": {
+      "round_number": 1,
+      "phase": "day",
+      "alive_count_before": 15,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": null,
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 0,
+      "actor_prior_report_count": 1,
+      "actor_prior_nomination_count": 0,
+      "actor_prior_vote_count": 0,
+      "claim_type": "claim",
+      "claimed_character": "Saint",
+      "claim_changed": 0
+    }
+  },
+  {
+    "event_id": 18,
+    "public_event": {
+      "event_id": 18,
+      "round_number": 1,
+      "phase": "day",
+      "kind": "claim",
+      "actor": 8,
+      "target": null,
+      "data": {
+        "character": "Slayer",
+        "claim_type": "claim"
+      }
+    },
+    "generated_features": {
+      "round_number": 1,
+      "phase": "day",
+      "alive_count_before": 15,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": null,
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 0,
+      "actor_prior_report_count": 0,
+      "actor_prior_nomination_count": 0,
+      "actor_prior_vote_count": 0,
+      "claim_type": "claim",
+      "claimed_character": "Slayer",
+      "claim_changed": 0
+    }
+  },
+  {
+    "event_id": 19,
+    "public_event": {
+      "event_id": 19,
+      "round_number": 1,
+      "phase": "day",
+      "kind": "information_claim",
+      "actor": 8,
+      "target": null,
+      "data": {
+        "ability": "Slayer",
+        "reported_result": {
+          "chosen_player": 9,
+          "effect": "No effect"
+        }
+      }
+    },
+    "generated_features": {
+      "round_number": 1,
+      "phase": "day",
+      "alive_count_before": 15,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": "Slayer",
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 1,
+      "actor_prior_report_count": 0,
+      "actor_prior_nomination_count": 0,
+      "actor_prior_vote_count": 0,
+      "ability": "Slayer",
+      "reported_result": {
+        "chosen_player": 9,
+        "effect": "No effect"
+      }
+    }
+  },
+  {
+    "event_id": 20,
+    "public_event": {
+      "event_id": 20,
+      "round_number": 1,
+      "phase": "day",
+      "kind": "claim",
+      "actor": 6,
+      "target": null,
+      "data": {
+        "character": "Ravenkeeper",
+        "claim_type": "claim"
+      }
+    },
+    "generated_features": {
+      "round_number": 1,
+      "phase": "day",
+      "alive_count_before": 15,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": null,
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 0,
+      "actor_prior_report_count": 0,
+      "actor_prior_nomination_count": 0,
+      "actor_prior_vote_count": 0,
+      "claim_type": "claim",
+      "claimed_character": "Ravenkeeper",
+      "claim_changed": 0
+    }
+  },
+  {
+    "event_id": 21,
+    "public_event": {
+      "event_id": 21,
+      "round_number": 1,
+      "phase": "day",
+      "kind": "nomination",
+      "actor": 3,
+      "target": 1,
+      "data": {}
+    },
+    "generated_features": {
+      "round_number": 1,
+      "phase": "day",
+      "alive_count_before": 15,
+      "actor_alive_before": 1,
+      "target_alive_before": 1,
+      "actor_prior_claim": "Librarian",
+      "target_prior_claim": "Virgin",
+      "actor_prior_claim_count": 1,
+      "actor_prior_report_count": 1,
+      "actor_prior_nomination_count": 0,
+      "actor_prior_vote_count": 0,
+      "nomination_target": 1,
+      "target_claimed_character": "Virgin"
+    }
+  },
+  {
+    "event_id": 22,
+    "public_event": {
+      "event_id": 22,
+      "round_number": 1,
+      "phase": "day",
+      "kind": "vote",
+      "actor": 3,
+      "target": null,
+      "data": {
+        "nominee": 1,
+        "voters": [
+          3,
+          4,
+          6,
+          7,
+          8,
+          13,
+          14
+        ],
+        "source_reported_execution_marker": false
+      }
+    },
+    "generated_features": {
+      "round_number": 1,
+      "phase": "day",
+      "alive_count_before": 15,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": "Librarian",
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 1,
+      "actor_prior_report_count": 1,
+      "actor_prior_nomination_count": 1,
+      "actor_prior_vote_count": 0,
+      "nominee": 1,
+      "voters": [
+        3,
+        4,
+        6,
+        7,
+        8,
+        13,
+        14
+      ],
+      "voter_count": 7,
+      "nominee_claimed_character": "Virgin",
+      "source_reported_execution_marker": false
+    }
+  },
+  {
+    "event_id": 23,
+    "public_event": {
+      "event_id": 23,
+      "round_number": 1,
+      "phase": "day",
+      "kind": "nomination",
+      "actor": 4,
+      "target": 3,
+      "data": {}
+    },
+    "generated_features": {
+      "round_number": 1,
+      "phase": "day",
+      "alive_count_before": 15,
+      "actor_alive_before": 1,
+      "target_alive_before": 1,
+      "actor_prior_claim": null,
+      "target_prior_claim": "Librarian",
+      "actor_prior_claim_count": 0,
+      "actor_prior_report_count": 0,
+      "actor_prior_nomination_count": 0,
+      "actor_prior_vote_count": 1,
+      "nomination_target": 3,
+      "target_claimed_character": "Librarian"
+    }
+  },
+  {
+    "event_id": 24,
+    "public_event": {
+      "event_id": 24,
+      "round_number": 1,
+      "phase": "day",
+      "kind": "vote",
+      "actor": 4,
+      "target": null,
+      "data": {
+        "nominee": 3,
+        "voters": [
+          1,
+          4,
+          9,
+          11,
+          13,
+          15
+        ],
+        "source_reported_execution_marker": false
+      }
+    },
+    "generated_features": {
+      "round_number": 1,
+      "phase": "day",
+      "alive_count_before": 15,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": null,
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 0,
+      "actor_prior_report_count": 0,
+      "actor_prior_nomination_count": 1,
+      "actor_prior_vote_count": 1,
+      "nominee": 3,
+      "voters": [
+        1,
+        4,
+        9,
+        11,
+        13,
+        15
+      ],
+      "voter_count": 6,
+      "nominee_claimed_character": "Librarian",
+      "source_reported_execution_marker": false
+    }
+  },
+  {
+    "event_id": 25,
+    "public_event": {
+      "event_id": 25,
+      "round_number": 1,
+      "phase": "day",
+      "kind": "nomination",
+      "actor": 1,
+      "target": 15,
+      "data": {}
+    },
+    "generated_features": {
+      "round_number": 1,
+      "phase": "day",
+      "alive_count_before": 15,
+      "actor_alive_before": 1,
+      "target_alive_before": 1,
+      "actor_prior_claim": "Virgin",
+      "target_prior_claim": "Recluse",
+      "actor_prior_claim_count": 2,
+      "actor_prior_report_count": 0,
+      "actor_prior_nomination_count": 0,
+      "actor_prior_vote_count": 1,
+      "nomination_target": 15,
+      "target_claimed_character": "Recluse"
+    }
+  },
+  {
+    "event_id": 26,
+    "public_event": {
+      "event_id": 26,
+      "round_number": 1,
+      "phase": "day",
+      "kind": "vote",
+      "actor": 1,
+      "target": null,
+      "data": {
+        "nominee": 15,
+        "voters": [
+          1,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          13,
+          15
+        ],
+        "source_reported_execution_marker": true
+      }
+    },
+    "generated_features": {
+      "round_number": 1,
+      "phase": "day",
+      "alive_count_before": 15,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": "Virgin",
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 2,
+      "actor_prior_report_count": 0,
+      "actor_prior_nomination_count": 1,
+      "actor_prior_vote_count": 1,
+      "nominee": 15,
+      "voters": [
+        1,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        15
+      ],
+      "voter_count": 9,
+      "nominee_claimed_character": "Recluse",
+      "source_reported_execution_marker": true
+    }
+  },
+  {
+    "event_id": 27,
+    "public_event": {
+      "event_id": 27,
+      "round_number": 1,
+      "phase": "day",
+      "kind": "nomination",
+      "actor": 2,
+      "target": 13,
+      "data": {}
+    },
+    "generated_features": {
+      "round_number": 1,
+      "phase": "day",
+      "alive_count_before": 15,
+      "actor_alive_before": 1,
+      "target_alive_before": 1,
+      "actor_prior_claim": "Townsfolk",
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 1,
+      "actor_prior_report_count": 0,
+      "actor_prior_nomination_count": 0,
+      "actor_prior_vote_count": 0,
+      "nomination_target": 13,
+      "target_claimed_character": null
+    }
+  },
+  {
+    "event_id": 28,
+    "public_event": {
+      "event_id": 28,
+      "round_number": 1,
+      "phase": "day",
+      "kind": "vote",
+      "actor": 2,
+      "target": null,
+      "data": {
+        "nominee": 13,
+        "voters": [
+          2,
+          15
+        ],
+        "source_reported_execution_marker": false
+      }
+    },
+    "generated_features": {
+      "round_number": 1,
+      "phase": "day",
+      "alive_count_before": 15,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": "Townsfolk",
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 1,
+      "actor_prior_report_count": 0,
+      "actor_prior_nomination_count": 1,
+      "actor_prior_vote_count": 0,
+      "nominee": 13,
+      "voters": [
+        2,
+        15
+      ],
+      "voter_count": 2,
+      "nominee_claimed_character": null,
+      "source_reported_execution_marker": false
+    }
+  },
+  {
+    "event_id": 29,
+    "public_event": {
+      "event_id": 29,
+      "round_number": 1,
+      "phase": "day",
+      "kind": "execution",
+      "actor": 1,
+      "target": 15,
+      "data": {}
+    },
+    "generated_features": {
+      "round_number": 1,
+      "phase": "day",
+      "alive_count_before": 15,
+      "actor_alive_before": 1,
+      "target_alive_before": 1,
+      "actor_prior_claim": "Virgin",
+      "target_prior_claim": "Recluse",
+      "actor_prior_claim_count": 2,
+      "actor_prior_report_count": 0,
+      "actor_prior_nomination_count": 1,
+      "actor_prior_vote_count": 2
+    }
+  },
+  {
+    "event_id": 30,
+    "public_event": {
+      "event_id": 30,
+      "round_number": 1,
+      "phase": "day",
+      "kind": "death",
+      "actor": null,
+      "target": 15,
+      "data": {
+        "cause": "execution"
+      }
+    },
+    "generated_features": {
+      "round_number": 1,
+      "phase": "day",
+      "alive_count_before": 15,
+      "actor_alive_before": null,
+      "target_alive_before": 1,
+      "actor_prior_claim": null,
+      "target_prior_claim": "Recluse",
+      "actor_prior_claim_count": null,
+      "actor_prior_report_count": null,
+      "actor_prior_nomination_count": null,
+      "actor_prior_vote_count": null,
+      "death_cause": "execution"
+    }
+  },
+  {
+    "event_id": 31,
+    "public_event": {
+      "event_id": 31,
+      "round_number": 2,
+      "phase": "day",
+      "kind": "death",
+      "actor": null,
+      "target": 14,
+      "data": {
+        "cause": "night kill"
+      }
+    },
+    "generated_features": {
+      "round_number": 2,
+      "phase": "day",
+      "alive_count_before": 14,
+      "actor_alive_before": null,
+      "target_alive_before": 1,
+      "actor_prior_claim": null,
+      "target_prior_claim": "Empath",
+      "actor_prior_claim_count": null,
+      "actor_prior_report_count": null,
+      "actor_prior_nomination_count": null,
+      "actor_prior_vote_count": null,
+      "death_cause": "night kill"
+    }
+  },
+  {
+    "event_id": 32,
+    "public_event": {
+      "event_id": 32,
+      "round_number": 2,
+      "phase": "day",
+      "kind": "claim",
+      "actor": 4,
+      "target": null,
+      "data": {
+        "character": "Soldier",
+        "claim_type": "claim"
+      }
+    },
+    "generated_features": {
+      "round_number": 2,
+      "phase": "day",
+      "alive_count_before": 13,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": null,
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 0,
+      "actor_prior_report_count": 0,
+      "actor_prior_nomination_count": 1,
+      "actor_prior_vote_count": 2,
+      "claim_type": "claim",
+      "claimed_character": "Soldier",
+      "claim_changed": 0
+    }
+  },
+  {
+    "event_id": 33,
+    "public_event": {
+      "event_id": 33,
+      "round_number": 2,
+      "phase": "day",
+      "kind": "claim",
+      "actor": 14,
+      "target": null,
+      "data": {
+        "character": "Empath",
+        "claim_type": "claim"
+      }
+    },
+    "generated_features": {
+      "round_number": 2,
+      "phase": "day",
+      "alive_count_before": 13,
+      "actor_alive_before": 0,
+      "target_alive_before": null,
+      "actor_prior_claim": "Empath",
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 1,
+      "actor_prior_report_count": 1,
+      "actor_prior_nomination_count": 0,
+      "actor_prior_vote_count": 1,
+      "claim_type": "claim",
+      "claimed_character": "Empath",
+      "claim_changed": 0
+    }
+  },
+  {
+    "event_id": 34,
+    "public_event": {
+      "event_id": 34,
+      "round_number": 2,
+      "phase": "day",
+      "kind": "claim",
+      "actor": 11,
+      "target": null,
+      "data": {
+        "character": "Monk",
+        "claim_type": "claim"
+      }
+    },
+    "generated_features": {
+      "round_number": 2,
+      "phase": "day",
+      "alive_count_before": 13,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": null,
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 0,
+      "actor_prior_report_count": 0,
+      "actor_prior_nomination_count": 0,
+      "actor_prior_vote_count": 2,
+      "claim_type": "claim",
+      "claimed_character": "Monk",
+      "claim_changed": 0
+    }
+  },
+  {
+    "event_id": 35,
+    "public_event": {
+      "event_id": 35,
+      "round_number": 2,
+      "phase": "day",
+      "kind": "information_claim",
+      "actor": 11,
+      "target": null,
+      "data": {
+        "ability": "Monk",
+        "reported_result": {
+          "protected_player": 13
+        }
+      }
+    },
+    "generated_features": {
+      "round_number": 2,
+      "phase": "day",
+      "alive_count_before": 13,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": "Monk",
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 1,
+      "actor_prior_report_count": 0,
+      "actor_prior_nomination_count": 0,
+      "actor_prior_vote_count": 2,
+      "ability": "Monk",
+      "reported_result": {
+        "protected_player": 13
+      }
+    }
+  },
+  {
+    "event_id": 36,
+    "public_event": {
+      "event_id": 36,
+      "round_number": 2,
+      "phase": "day",
+      "kind": "claim",
+      "actor": 2,
+      "target": null,
+      "data": {
+        "character": "Fortune Teller",
+        "claim_type": "claim"
+      }
+    },
+    "generated_features": {
+      "round_number": 2,
+      "phase": "day",
+      "alive_count_before": 13,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": "Townsfolk",
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 1,
+      "actor_prior_report_count": 0,
+      "actor_prior_nomination_count": 1,
+      "actor_prior_vote_count": 1,
+      "claim_type": "claim",
+      "claimed_character": "Fortune Teller",
+      "claim_changed": 1
+    }
+  },
+  {
+    "event_id": 37,
+    "public_event": {
+      "event_id": 37,
+      "round_number": 2,
+      "phase": "day",
+      "kind": "information_claim",
+      "actor": 2,
+      "target": null,
+      "data": {
+        "ability": "Fortune Teller",
+        "reported_result": {
+          "players": [
+            11,
+            13
+          ],
+          "demon_detected": true
+        }
+      }
+    },
+    "generated_features": {
+      "round_number": 2,
+      "phase": "day",
+      "alive_count_before": 13,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": "Fortune Teller",
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 2,
+      "actor_prior_report_count": 0,
+      "actor_prior_nomination_count": 1,
+      "actor_prior_vote_count": 1,
+      "ability": "Fortune Teller",
+      "reported_result": {
+        "players": [
+          11,
+          13
+        ],
+        "demon_detected": true
+      }
+    }
+  },
+  {
+    "event_id": 38,
+    "public_event": {
+      "event_id": 38,
+      "round_number": 2,
+      "phase": "day",
+      "kind": "information_claim",
+      "actor": 2,
+      "target": null,
+      "data": {
+        "ability": "Fortune Teller",
+        "reported_result": {
+          "players": [
+            7,
+            8
+          ],
+          "demon_detected": false
+        }
+      }
+    },
+    "generated_features": {
+      "round_number": 2,
+      "phase": "day",
+      "alive_count_before": 13,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": "Fortune Teller",
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 2,
+      "actor_prior_report_count": 1,
+      "actor_prior_nomination_count": 1,
+      "actor_prior_vote_count": 1,
+      "ability": "Fortune Teller",
+      "reported_result": {
+        "players": [
+          7,
+          8
+        ],
+        "demon_detected": false
+      }
+    }
+  },
+  {
+    "event_id": 39,
+    "public_event": {
+      "event_id": 39,
+      "round_number": 2,
+      "phase": "day",
+      "kind": "public_statement",
+      "actor": 11,
+      "target": null,
+      "data": {
+        "statement": "Didn't claim, but Player 11 reported him as Undertaker"
+      }
+    },
+    "generated_features": {
+      "round_number": 2,
+      "phase": "day",
+      "alive_count_before": 13,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": "Monk",
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 1,
+      "actor_prior_report_count": 1,
+      "actor_prior_nomination_count": 0,
+      "actor_prior_vote_count": 2
+    }
+  },
+  {
+    "event_id": 40,
+    "public_event": {
+      "event_id": 40,
+      "round_number": 2,
+      "phase": "day",
+      "kind": "claim",
+      "actor": 11,
+      "target": null,
+      "data": {
+        "character": "Undertaker",
+        "claim_type": "claim"
+      }
+    },
+    "generated_features": {
+      "round_number": 2,
+      "phase": "day",
+      "alive_count_before": 13,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": "Monk",
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 1,
+      "actor_prior_report_count": 1,
+      "actor_prior_nomination_count": 0,
+      "actor_prior_vote_count": 2,
+      "claim_type": "claim",
+      "claimed_character": "Undertaker",
+      "claim_changed": 1
+    }
+  },
+  {
+    "event_id": 41,
+    "public_event": {
+      "event_id": 41,
+      "round_number": 2,
+      "phase": "day",
+      "kind": "nomination",
+      "actor": 3,
+      "target": 1,
+      "data": {}
+    },
+    "generated_features": {
+      "round_number": 2,
+      "phase": "day",
+      "alive_count_before": 13,
+      "actor_alive_before": 1,
+      "target_alive_before": 1,
+      "actor_prior_claim": "Librarian",
+      "target_prior_claim": "Virgin",
+      "actor_prior_claim_count": 1,
+      "actor_prior_report_count": 1,
+      "actor_prior_nomination_count": 1,
+      "actor_prior_vote_count": 1,
+      "nomination_target": 1,
+      "target_claimed_character": "Virgin"
+    }
+  },
+  {
+    "event_id": 42,
+    "public_event": {
+      "event_id": 42,
+      "round_number": 2,
+      "phase": "day",
+      "kind": "vote",
+      "actor": 3,
+      "target": null,
+      "data": {
+        "nominee": 1,
+        "voters": [
+          3,
+          4,
+          6,
+          7,
+          8,
+          9,
+          10,
+          13
+        ],
+        "source_reported_execution_marker": true
+      }
+    },
+    "generated_features": {
+      "round_number": 2,
+      "phase": "day",
+      "alive_count_before": 13,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": "Librarian",
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 1,
+      "actor_prior_report_count": 1,
+      "actor_prior_nomination_count": 2,
+      "actor_prior_vote_count": 1,
+      "nominee": 1,
+      "voters": [
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        13
+      ],
+      "voter_count": 8,
+      "nominee_claimed_character": "Virgin",
+      "source_reported_execution_marker": true
+    }
+  },
+  {
+    "event_id": 43,
+    "public_event": {
+      "event_id": 43,
+      "round_number": 2,
+      "phase": "day",
+      "kind": "nomination",
+      "actor": 5,
+      "target": 4,
+      "data": {}
+    },
+    "generated_features": {
+      "round_number": 2,
+      "phase": "day",
+      "alive_count_before": 13,
+      "actor_alive_before": 1,
+      "target_alive_before": 1,
+      "actor_prior_claim": "Chef",
+      "target_prior_claim": "Soldier",
+      "actor_prior_claim_count": 1,
+      "actor_prior_report_count": 1,
+      "actor_prior_nomination_count": 0,
+      "actor_prior_vote_count": 0,
+      "nomination_target": 4,
+      "target_claimed_character": "Soldier"
+    }
+  },
+  {
+    "event_id": 44,
+    "public_event": {
+      "event_id": 44,
+      "round_number": 2,
+      "phase": "day",
+      "kind": "vote",
+      "actor": 5,
+      "target": null,
+      "data": {
+        "nominee": 4,
+        "voters": [
+          5
+        ],
+        "source_reported_execution_marker": false
+      }
+    },
+    "generated_features": {
+      "round_number": 2,
+      "phase": "day",
+      "alive_count_before": 13,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": "Chef",
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 1,
+      "actor_prior_report_count": 1,
+      "actor_prior_nomination_count": 1,
+      "actor_prior_vote_count": 0,
+      "nominee": 4,
+      "voters": [
+        5
+      ],
+      "voter_count": 1,
+      "nominee_claimed_character": "Soldier",
+      "source_reported_execution_marker": false
+    }
+  },
+  {
+    "event_id": 45,
+    "public_event": {
+      "event_id": 45,
+      "round_number": 2,
+      "phase": "day",
+      "kind": "nomination",
+      "actor": 10,
+      "target": 5,
+      "data": {}
+    },
+    "generated_features": {
+      "round_number": 2,
+      "phase": "day",
+      "alive_count_before": 13,
+      "actor_alive_before": 1,
+      "target_alive_before": 1,
+      "actor_prior_claim": "Mayor",
+      "target_prior_claim": "Chef",
+      "actor_prior_claim_count": 1,
+      "actor_prior_report_count": 0,
+      "actor_prior_nomination_count": 0,
+      "actor_prior_vote_count": 2,
+      "nomination_target": 5,
+      "target_claimed_character": "Chef"
+    }
+  },
+  {
+    "event_id": 46,
+    "public_event": {
+      "event_id": 46,
+      "round_number": 2,
+      "phase": "day",
+      "kind": "vote",
+      "actor": 10,
+      "target": null,
+      "data": {
+        "nominee": 5,
+        "voters": [
+          4
+        ],
+        "source_reported_execution_marker": false
+      }
+    },
+    "generated_features": {
+      "round_number": 2,
+      "phase": "day",
+      "alive_count_before": 13,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": "Mayor",
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 1,
+      "actor_prior_report_count": 0,
+      "actor_prior_nomination_count": 1,
+      "actor_prior_vote_count": 2,
+      "nominee": 5,
+      "voters": [
+        4
+      ],
+      "voter_count": 1,
+      "nominee_claimed_character": "Chef",
+      "source_reported_execution_marker": false
+    }
+  },
+  {
+    "event_id": 47,
+    "public_event": {
+      "event_id": 47,
+      "round_number": 2,
+      "phase": "day",
+      "kind": "nomination",
+      "actor": 2,
+      "target": 11,
+      "data": {}
+    },
+    "generated_features": {
+      "round_number": 2,
+      "phase": "day",
+      "alive_count_before": 13,
+      "actor_alive_before": 1,
+      "target_alive_before": 1,
+      "actor_prior_claim": "Fortune Teller",
+      "target_prior_claim": "Undertaker",
+      "actor_prior_claim_count": 2,
+      "actor_prior_report_count": 2,
+      "actor_prior_nomination_count": 1,
+      "actor_prior_vote_count": 1,
+      "nomination_target": 11,
+      "target_claimed_character": "Undertaker"
+    }
+  },
+  {
+    "event_id": 48,
+    "public_event": {
+      "event_id": 48,
+      "round_number": 2,
+      "phase": "day",
+      "kind": "vote",
+      "actor": 2,
+      "target": null,
+      "data": {
+        "nominee": 11,
+        "voters": [
+          2,
+          10
+        ],
+        "source_reported_execution_marker": false
+      }
+    },
+    "generated_features": {
+      "round_number": 2,
+      "phase": "day",
+      "alive_count_before": 13,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": "Fortune Teller",
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 2,
+      "actor_prior_report_count": 2,
+      "actor_prior_nomination_count": 2,
+      "actor_prior_vote_count": 1,
+      "nominee": 11,
+      "voters": [
+        2,
+        10
+      ],
+      "voter_count": 2,
+      "nominee_claimed_character": "Undertaker",
+      "source_reported_execution_marker": false
+    }
+  },
+  {
+    "event_id": 49,
+    "public_event": {
+      "event_id": 49,
+      "round_number": 2,
+      "phase": "day",
+      "kind": "execution",
+      "actor": 3,
+      "target": 1,
+      "data": {}
+    },
+    "generated_features": {
+      "round_number": 2,
+      "phase": "day",
+      "alive_count_before": 13,
+      "actor_alive_before": 1,
+      "target_alive_before": 1,
+      "actor_prior_claim": "Librarian",
+      "target_prior_claim": "Virgin",
+      "actor_prior_claim_count": 1,
+      "actor_prior_report_count": 1,
+      "actor_prior_nomination_count": 2,
+      "actor_prior_vote_count": 2
+    }
+  },
+  {
+    "event_id": 50,
+    "public_event": {
+      "event_id": 50,
+      "round_number": 2,
+      "phase": "day",
+      "kind": "death",
+      "actor": null,
+      "target": 1,
+      "data": {
+        "cause": "execution"
+      }
+    },
+    "generated_features": {
+      "round_number": 2,
+      "phase": "day",
+      "alive_count_before": 13,
+      "actor_alive_before": null,
+      "target_alive_before": 1,
+      "actor_prior_claim": null,
+      "target_prior_claim": "Virgin",
+      "actor_prior_claim_count": null,
+      "actor_prior_report_count": null,
+      "actor_prior_nomination_count": null,
+      "actor_prior_vote_count": null,
+      "death_cause": "execution"
+    }
+  },
+  {
+    "event_id": 51,
+    "public_event": {
+      "event_id": 51,
+      "round_number": 3,
+      "phase": "day",
+      "kind": "death",
+      "actor": null,
+      "target": 11,
+      "data": {}
+    },
+    "generated_features": {
+      "round_number": 3,
+      "phase": "day",
+      "alive_count_before": 12,
+      "actor_alive_before": null,
+      "target_alive_before": 1,
+      "actor_prior_claim": null,
+      "target_prior_claim": "Undertaker",
+      "actor_prior_claim_count": null,
+      "actor_prior_report_count": null,
+      "actor_prior_nomination_count": null,
+      "actor_prior_vote_count": null,
+      "death_cause": null
+    }
+  },
+  {
+    "event_id": 52,
+    "public_event": {
+      "event_id": 52,
+      "round_number": 3,
+      "phase": "day",
+      "kind": "information_claim",
+      "actor": 13,
+      "target": null,
+      "data": {
+        "ability": "Undertaker",
+        "reported_result": {
+          "executed_player": 1,
+          "character": "Virgin"
+        }
+      }
+    },
+    "generated_features": {
+      "round_number": 3,
+      "phase": "day",
+      "alive_count_before": 11,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": null,
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 0,
+      "actor_prior_report_count": 0,
+      "actor_prior_nomination_count": 0,
+      "actor_prior_vote_count": 4,
+      "ability": "Undertaker",
+      "reported_result": {
+        "executed_player": 1,
+        "character": "Virgin"
+      }
+    }
+  },
+  {
+    "event_id": 53,
+    "public_event": {
+      "event_id": 53,
+      "round_number": 3,
+      "phase": "day",
+      "kind": "information_claim",
+      "actor": 11,
+      "target": null,
+      "data": {
+        "ability": "Monk",
+        "reported_result": {
+          "protected_player": 2
+        }
+      }
+    },
+    "generated_features": {
+      "round_number": 3,
+      "phase": "day",
+      "alive_count_before": 11,
+      "actor_alive_before": 0,
+      "target_alive_before": null,
+      "actor_prior_claim": "Undertaker",
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 2,
+      "actor_prior_report_count": 1,
+      "actor_prior_nomination_count": 0,
+      "actor_prior_vote_count": 2,
+      "ability": "Monk",
+      "reported_result": {
+        "protected_player": 2
+      }
+    }
+  },
+  {
+    "event_id": 54,
+    "public_event": {
+      "event_id": 54,
+      "round_number": 3,
+      "phase": "day",
+      "kind": "information_claim",
+      "actor": 2,
+      "target": null,
+      "data": {
+        "ability": "Fortune Teller",
+        "reported_result": {
+          "players": [
+            4,
+            6
+          ],
+          "demon_detected": false
+        }
+      }
+    },
+    "generated_features": {
+      "round_number": 3,
+      "phase": "day",
+      "alive_count_before": 11,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": "Fortune Teller",
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 2,
+      "actor_prior_report_count": 2,
+      "actor_prior_nomination_count": 2,
+      "actor_prior_vote_count": 2,
+      "ability": "Fortune Teller",
+      "reported_result": {
+        "players": [
+          4,
+          6
+        ],
+        "demon_detected": false
+      }
+    }
+  },
+  {
+    "event_id": 55,
+    "public_event": {
+      "event_id": 55,
+      "round_number": 3,
+      "phase": "day",
+      "kind": "nomination",
+      "actor": 12,
+      "target": 9,
+      "data": {}
+    },
+    "generated_features": {
+      "round_number": 3,
+      "phase": "day",
+      "alive_count_before": 11,
+      "actor_alive_before": 1,
+      "target_alive_before": 1,
+      "actor_prior_claim": "Investigator",
+      "target_prior_claim": "Saint",
+      "actor_prior_claim_count": 1,
+      "actor_prior_report_count": 1,
+      "actor_prior_nomination_count": 0,
+      "actor_prior_vote_count": 0,
+      "nomination_target": 9,
+      "target_claimed_character": "Saint"
+    }
+  },
+  {
+    "event_id": 56,
+    "public_event": {
+      "event_id": 56,
+      "round_number": 3,
+      "phase": "day",
+      "kind": "vote",
+      "actor": 12,
+      "target": null,
+      "data": {
+        "nominee": 9,
+        "voters": [
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13
+        ],
+        "source_reported_execution_marker": true
+      }
+    },
+    "generated_features": {
+      "round_number": 3,
+      "phase": "day",
+      "alive_count_before": 11,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": "Investigator",
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 1,
+      "actor_prior_report_count": 1,
+      "actor_prior_nomination_count": 1,
+      "actor_prior_vote_count": 0,
+      "nominee": 9,
+      "voters": [
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13
+      ],
+      "voter_count": 10,
+      "nominee_claimed_character": "Saint",
+      "source_reported_execution_marker": true
+    }
+  },
+  {
+    "event_id": 57,
+    "public_event": {
+      "event_id": 57,
+      "round_number": 3,
+      "phase": "day",
+      "kind": "execution",
+      "actor": 12,
+      "target": 9,
+      "data": {}
+    },
+    "generated_features": {
+      "round_number": 3,
+      "phase": "day",
+      "alive_count_before": 11,
+      "actor_alive_before": 1,
+      "target_alive_before": 1,
+      "actor_prior_claim": "Investigator",
+      "target_prior_claim": "Saint",
+      "actor_prior_claim_count": 1,
+      "actor_prior_report_count": 1,
+      "actor_prior_nomination_count": 1,
+      "actor_prior_vote_count": 1
+    }
+  },
+  {
+    "event_id": 58,
+    "public_event": {
+      "event_id": 58,
+      "round_number": 3,
+      "phase": "day",
+      "kind": "death",
+      "actor": null,
+      "target": 9,
+      "data": {
+        "cause": "execution"
+      }
+    },
+    "generated_features": {
+      "round_number": 3,
+      "phase": "day",
+      "alive_count_before": 11,
+      "actor_alive_before": null,
+      "target_alive_before": 1,
+      "actor_prior_claim": null,
+      "target_prior_claim": "Saint",
+      "actor_prior_claim_count": null,
+      "actor_prior_report_count": null,
+      "actor_prior_nomination_count": null,
+      "actor_prior_vote_count": null,
+      "death_cause": "execution"
+    }
+  },
+  {
+    "event_id": 59,
+    "public_event": {
+      "event_id": 59,
+      "round_number": 4,
+      "phase": "day",
+      "kind": "death",
+      "actor": null,
+      "target": 13,
+      "data": {
+        "cause": "night kill"
+      }
+    },
+    "generated_features": {
+      "round_number": 4,
+      "phase": "day",
+      "alive_count_before": 10,
+      "actor_alive_before": null,
+      "target_alive_before": 1,
+      "actor_prior_claim": null,
+      "target_prior_claim": null,
+      "actor_prior_claim_count": null,
+      "actor_prior_report_count": null,
+      "actor_prior_nomination_count": null,
+      "actor_prior_vote_count": null,
+      "death_cause": "night kill"
+    }
+  },
+  {
+    "event_id": 60,
+    "public_event": {
+      "event_id": 60,
+      "round_number": 4,
+      "phase": "day",
+      "kind": "information_claim",
+      "actor": 2,
+      "target": null,
+      "data": {
+        "ability": "Fortune Teller",
+        "reported_result": {
+          "players": [
+            6,
+            10
+          ],
+          "demon_detected": true
+        }
+      }
+    },
+    "generated_features": {
+      "round_number": 4,
+      "phase": "day",
+      "alive_count_before": 9,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": "Fortune Teller",
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 2,
+      "actor_prior_report_count": 3,
+      "actor_prior_nomination_count": 2,
+      "actor_prior_vote_count": 3,
+      "ability": "Fortune Teller",
+      "reported_result": {
+        "players": [
+          6,
+          10
+        ],
+        "demon_detected": true
+      }
+    }
+  },
+  {
+    "event_id": 61,
+    "public_event": {
+      "event_id": 61,
+      "round_number": 4,
+      "phase": "day",
+      "kind": "nomination",
+      "actor": 10,
+      "target": 12,
+      "data": {}
+    },
+    "generated_features": {
+      "round_number": 4,
+      "phase": "day",
+      "alive_count_before": 9,
+      "actor_alive_before": 1,
+      "target_alive_before": 1,
+      "actor_prior_claim": "Mayor",
+      "target_prior_claim": "Investigator",
+      "actor_prior_claim_count": 1,
+      "actor_prior_report_count": 0,
+      "actor_prior_nomination_count": 1,
+      "actor_prior_vote_count": 3,
+      "nomination_target": 12,
+      "target_claimed_character": "Investigator"
+    }
+  },
+  {
+    "event_id": 62,
+    "public_event": {
+      "event_id": 62,
+      "round_number": 4,
+      "phase": "day",
+      "kind": "vote",
+      "actor": 10,
+      "target": null,
+      "data": {
+        "nominee": 12,
+        "voters": [
+          3,
+          6,
+          7
+        ],
+        "source_reported_execution_marker": false
+      }
+    },
+    "generated_features": {
+      "round_number": 4,
+      "phase": "day",
+      "alive_count_before": 9,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": "Mayor",
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 1,
+      "actor_prior_report_count": 0,
+      "actor_prior_nomination_count": 2,
+      "actor_prior_vote_count": 3,
+      "nominee": 12,
+      "voters": [
+        3,
+        6,
+        7
+      ],
+      "voter_count": 3,
+      "nominee_claimed_character": "Investigator",
+      "source_reported_execution_marker": false
+    }
+  },
+  {
+    "event_id": 63,
+    "public_event": {
+      "event_id": 63,
+      "round_number": 4,
+      "phase": "day",
+      "kind": "nomination",
+      "actor": 12,
+      "target": 6,
+      "data": {}
+    },
+    "generated_features": {
+      "round_number": 4,
+      "phase": "day",
+      "alive_count_before": 9,
+      "actor_alive_before": 1,
+      "target_alive_before": 1,
+      "actor_prior_claim": "Investigator",
+      "target_prior_claim": "Ravenkeeper",
+      "actor_prior_claim_count": 1,
+      "actor_prior_report_count": 1,
+      "actor_prior_nomination_count": 1,
+      "actor_prior_vote_count": 1,
+      "nomination_target": 6,
+      "target_claimed_character": "Ravenkeeper"
+    }
+  },
+  {
+    "event_id": 64,
+    "public_event": {
+      "event_id": 64,
+      "round_number": 4,
+      "phase": "day",
+      "kind": "vote",
+      "actor": 12,
+      "target": null,
+      "data": {
+        "nominee": 6,
+        "voters": [
+          1,
+          2,
+          8,
+          12,
+          10
+        ],
+        "source_reported_execution_marker": true
+      }
+    },
+    "generated_features": {
+      "round_number": 4,
+      "phase": "day",
+      "alive_count_before": 9,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": "Investigator",
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 1,
+      "actor_prior_report_count": 1,
+      "actor_prior_nomination_count": 2,
+      "actor_prior_vote_count": 1,
+      "nominee": 6,
+      "voters": [
+        1,
+        2,
+        8,
+        12,
+        10
+      ],
+      "voter_count": 5,
+      "nominee_claimed_character": "Ravenkeeper",
+      "source_reported_execution_marker": true
+    }
+  },
+  {
+    "event_id": 65,
+    "public_event": {
+      "event_id": 65,
+      "round_number": 4,
+      "phase": "day",
+      "kind": "nomination",
+      "actor": 6,
+      "target": 2,
+      "data": {}
+    },
+    "generated_features": {
+      "round_number": 4,
+      "phase": "day",
+      "alive_count_before": 9,
+      "actor_alive_before": 1,
+      "target_alive_before": 1,
+      "actor_prior_claim": "Ravenkeeper",
+      "target_prior_claim": "Fortune Teller",
+      "actor_prior_claim_count": 1,
+      "actor_prior_report_count": 0,
+      "actor_prior_nomination_count": 0,
+      "actor_prior_vote_count": 5,
+      "nomination_target": 2,
+      "target_claimed_character": "Fortune Teller"
+    }
+  },
+  {
+    "event_id": 66,
+    "public_event": {
+      "event_id": 66,
+      "round_number": 4,
+      "phase": "day",
+      "kind": "vote",
+      "actor": 6,
+      "target": null,
+      "data": {
+        "nominee": 2,
+        "voters": [
+          6,
+          7
+        ],
+        "source_reported_execution_marker": false
+      }
+    },
+    "generated_features": {
+      "round_number": 4,
+      "phase": "day",
+      "alive_count_before": 9,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": "Ravenkeeper",
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 1,
+      "actor_prior_report_count": 0,
+      "actor_prior_nomination_count": 1,
+      "actor_prior_vote_count": 5,
+      "nominee": 2,
+      "voters": [
+        6,
+        7
+      ],
+      "voter_count": 2,
+      "nominee_claimed_character": "Fortune Teller",
+      "source_reported_execution_marker": false
+    }
+  },
+  {
+    "event_id": 67,
+    "public_event": {
+      "event_id": 67,
+      "round_number": 4,
+      "phase": "day",
+      "kind": "nomination",
+      "actor": 3,
+      "target": 8,
+      "data": {}
+    },
+    "generated_features": {
+      "round_number": 4,
+      "phase": "day",
+      "alive_count_before": 9,
+      "actor_alive_before": 1,
+      "target_alive_before": 1,
+      "actor_prior_claim": "Librarian",
+      "target_prior_claim": "Slayer",
+      "actor_prior_claim_count": 1,
+      "actor_prior_report_count": 1,
+      "actor_prior_nomination_count": 2,
+      "actor_prior_vote_count": 3,
+      "nomination_target": 8,
+      "target_claimed_character": "Slayer"
+    }
+  },
+  {
+    "event_id": 68,
+    "public_event": {
+      "event_id": 68,
+      "round_number": 4,
+      "phase": "day",
+      "kind": "vote",
+      "actor": 3,
+      "target": null,
+      "data": {
+        "nominee": 8,
+        "voters": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "source_reported_execution_marker": true
+      }
+    },
+    "generated_features": {
+      "round_number": 4,
+      "phase": "day",
+      "alive_count_before": 9,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": "Librarian",
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 1,
+      "actor_prior_report_count": 1,
+      "actor_prior_nomination_count": 3,
+      "actor_prior_vote_count": 3,
+      "nominee": 8,
+      "voters": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "voter_count": 6,
+      "nominee_claimed_character": "Slayer",
+      "source_reported_execution_marker": true
+    }
+  },
+  {
+    "event_id": 69,
+    "public_event": {
+      "event_id": 69,
+      "round_number": 4,
+      "phase": "day",
+      "kind": "execution",
+      "actor": 3,
+      "target": 8,
+      "data": {}
+    },
+    "generated_features": {
+      "round_number": 4,
+      "phase": "day",
+      "alive_count_before": 9,
+      "actor_alive_before": 1,
+      "target_alive_before": 1,
+      "actor_prior_claim": "Librarian",
+      "target_prior_claim": "Slayer",
+      "actor_prior_claim_count": 1,
+      "actor_prior_report_count": 1,
+      "actor_prior_nomination_count": 3,
+      "actor_prior_vote_count": 4
+    }
+  },
+  {
+    "event_id": 70,
+    "public_event": {
+      "event_id": 70,
+      "round_number": 4,
+      "phase": "day",
+      "kind": "death",
+      "actor": null,
+      "target": 8,
+      "data": {
+        "cause": "execution"
+      }
+    },
+    "generated_features": {
+      "round_number": 4,
+      "phase": "day",
+      "alive_count_before": 9,
+      "actor_alive_before": null,
+      "target_alive_before": 1,
+      "actor_prior_claim": null,
+      "target_prior_claim": "Slayer",
+      "actor_prior_claim_count": null,
+      "actor_prior_report_count": null,
+      "actor_prior_nomination_count": null,
+      "actor_prior_vote_count": null,
+      "death_cause": "execution"
+    }
+  },
+  {
+    "event_id": 71,
+    "public_event": {
+      "event_id": 71,
+      "round_number": 5,
+      "phase": "day",
+      "kind": "death",
+      "actor": null,
+      "target": 2,
+      "data": {
+        "cause": "night kill"
+      }
+    },
+    "generated_features": {
+      "round_number": 5,
+      "phase": "day",
+      "alive_count_before": 8,
+      "actor_alive_before": null,
+      "target_alive_before": 1,
+      "actor_prior_claim": null,
+      "target_prior_claim": "Fortune Teller",
+      "actor_prior_claim_count": null,
+      "actor_prior_report_count": null,
+      "actor_prior_nomination_count": null,
+      "actor_prior_vote_count": null,
+      "death_cause": "night kill"
+    }
+  },
+  {
+    "event_id": 72,
+    "public_event": {
+      "event_id": 72,
+      "round_number": 5,
+      "phase": "day",
+      "kind": "nomination",
+      "actor": 12,
+      "target": 6,
+      "data": {}
+    },
+    "generated_features": {
+      "round_number": 5,
+      "phase": "day",
+      "alive_count_before": 7,
+      "actor_alive_before": 1,
+      "target_alive_before": 1,
+      "actor_prior_claim": "Investigator",
+      "target_prior_claim": "Ravenkeeper",
+      "actor_prior_claim_count": 1,
+      "actor_prior_report_count": 1,
+      "actor_prior_nomination_count": 2,
+      "actor_prior_vote_count": 2,
+      "nomination_target": 6,
+      "target_claimed_character": "Ravenkeeper"
+    }
+  },
+  {
+    "event_id": 73,
+    "public_event": {
+      "event_id": 73,
+      "round_number": 5,
+      "phase": "day",
+      "kind": "vote",
+      "actor": 12,
+      "target": null,
+      "data": {
+        "nominee": 6,
+        "voters": [
+          4,
+          5,
+          10,
+          12,
+          7
+        ],
+        "source_reported_execution_marker": true
+      }
+    },
+    "generated_features": {
+      "round_number": 5,
+      "phase": "day",
+      "alive_count_before": 7,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": "Investigator",
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 1,
+      "actor_prior_report_count": 1,
+      "actor_prior_nomination_count": 3,
+      "actor_prior_vote_count": 2,
+      "nominee": 6,
+      "voters": [
+        4,
+        5,
+        10,
+        12,
+        7
+      ],
+      "voter_count": 5,
+      "nominee_claimed_character": "Ravenkeeper",
+      "source_reported_execution_marker": true
+    }
+  },
+  {
+    "event_id": 74,
+    "public_event": {
+      "event_id": 74,
+      "round_number": 5,
+      "phase": "day",
+      "kind": "execution",
+      "actor": 12,
+      "target": 6,
+      "data": {}
+    },
+    "generated_features": {
+      "round_number": 5,
+      "phase": "day",
+      "alive_count_before": 7,
+      "actor_alive_before": 1,
+      "target_alive_before": 1,
+      "actor_prior_claim": "Investigator",
+      "target_prior_claim": "Ravenkeeper",
+      "actor_prior_claim_count": 1,
+      "actor_prior_report_count": 1,
+      "actor_prior_nomination_count": 3,
+      "actor_prior_vote_count": 3
+    }
+  },
+  {
+    "event_id": 75,
+    "public_event": {
+      "event_id": 75,
+      "round_number": 5,
+      "phase": "day",
+      "kind": "death",
+      "actor": null,
+      "target": 6,
+      "data": {
+        "cause": "execution"
+      }
+    },
+    "generated_features": {
+      "round_number": 5,
+      "phase": "day",
+      "alive_count_before": 7,
+      "actor_alive_before": null,
+      "target_alive_before": 1,
+      "actor_prior_claim": null,
+      "target_prior_claim": "Ravenkeeper",
+      "actor_prior_claim_count": null,
+      "actor_prior_report_count": null,
+      "actor_prior_nomination_count": null,
+      "actor_prior_vote_count": null,
+      "death_cause": "execution"
+    }
+  },
+  {
+    "event_id": 76,
+    "public_event": {
+      "event_id": 76,
+      "round_number": 6,
+      "phase": "day",
+      "kind": "death",
+      "actor": null,
+      "target": 5,
+      "data": {
+        "cause": "night kill"
+      }
+    },
+    "generated_features": {
+      "round_number": 6,
+      "phase": "day",
+      "alive_count_before": 6,
+      "actor_alive_before": null,
+      "target_alive_before": 1,
+      "actor_prior_claim": null,
+      "target_prior_claim": "Chef",
+      "actor_prior_claim_count": null,
+      "actor_prior_report_count": null,
+      "actor_prior_nomination_count": null,
+      "actor_prior_vote_count": null,
+      "death_cause": "night kill"
+    }
+  },
+  {
+    "event_id": 77,
+    "public_event": {
+      "event_id": 77,
+      "round_number": 6,
+      "phase": "day",
+      "kind": "nomination",
+      "actor": 10,
+      "target": 4,
+      "data": {}
+    },
+    "generated_features": {
+      "round_number": 6,
+      "phase": "day",
+      "alive_count_before": 5,
+      "actor_alive_before": 1,
+      "target_alive_before": 1,
+      "actor_prior_claim": "Mayor",
+      "target_prior_claim": "Soldier",
+      "actor_prior_claim_count": 1,
+      "actor_prior_report_count": 0,
+      "actor_prior_nomination_count": 2,
+      "actor_prior_vote_count": 5,
+      "nomination_target": 4,
+      "target_claimed_character": "Soldier"
+    }
+  },
+  {
+    "event_id": 78,
+    "public_event": {
+      "event_id": 78,
+      "round_number": 6,
+      "phase": "day",
+      "kind": "vote",
+      "actor": 10,
+      "target": null,
+      "data": {
+        "nominee": 4,
+        "voters": [
+          10,
+          12,
+          6
+        ],
+        "source_reported_execution_marker": true
+      }
+    },
+    "generated_features": {
+      "round_number": 6,
+      "phase": "day",
+      "alive_count_before": 5,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": "Mayor",
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 1,
+      "actor_prior_report_count": 0,
+      "actor_prior_nomination_count": 3,
+      "actor_prior_vote_count": 5,
+      "nominee": 4,
+      "voters": [
+        10,
+        12,
+        6
+      ],
+      "voter_count": 3,
+      "nominee_claimed_character": "Soldier",
+      "source_reported_execution_marker": true
+    }
+  },
+  {
+    "event_id": 79,
+    "public_event": {
+      "event_id": 79,
+      "round_number": 6,
+      "phase": "day",
+      "kind": "nomination",
+      "actor": 4,
+      "target": 10,
+      "data": {}
+    },
+    "generated_features": {
+      "round_number": 6,
+      "phase": "day",
+      "alive_count_before": 5,
+      "actor_alive_before": 1,
+      "target_alive_before": 1,
+      "actor_prior_claim": "Soldier",
+      "target_prior_claim": "Mayor",
+      "actor_prior_claim_count": 1,
+      "actor_prior_report_count": 0,
+      "actor_prior_nomination_count": 1,
+      "actor_prior_vote_count": 7,
+      "nomination_target": 10,
+      "target_claimed_character": "Mayor"
+    }
+  },
+  {
+    "event_id": 80,
+    "public_event": {
+      "event_id": 80,
+      "round_number": 6,
+      "phase": "day",
+      "kind": "vote",
+      "actor": 4,
+      "target": null,
+      "data": {
+        "nominee": 10,
+        "voters": [
+          3,
+          4
+        ],
+        "source_reported_execution_marker": false
+      }
+    },
+    "generated_features": {
+      "round_number": 6,
+      "phase": "day",
+      "alive_count_before": 5,
+      "actor_alive_before": 1,
+      "target_alive_before": null,
+      "actor_prior_claim": "Soldier",
+      "target_prior_claim": null,
+      "actor_prior_claim_count": 1,
+      "actor_prior_report_count": 0,
+      "actor_prior_nomination_count": 2,
+      "actor_prior_vote_count": 7,
+      "nominee": 10,
+      "voters": [
+        3,
+        4
+      ],
+      "voter_count": 2,
+      "nominee_claimed_character": "Mayor",
+      "source_reported_execution_marker": false
+    }
+  },
+  {
+    "event_id": 81,
+    "public_event": {
+      "event_id": 81,
+      "round_number": 6,
+      "phase": "day",
+      "kind": "execution",
+      "actor": 10,
+      "target": 4,
+      "data": {}
+    },
+    "generated_features": {
+      "round_number": 6,
+      "phase": "day",
+      "alive_count_before": 5,
+      "actor_alive_before": 1,
+      "target_alive_before": 1,
+      "actor_prior_claim": "Mayor",
+      "target_prior_claim": "Soldier",
+      "actor_prior_claim_count": 1,
+      "actor_prior_report_count": 0,
+      "actor_prior_nomination_count": 3,
+      "actor_prior_vote_count": 6
+    }
+  },
+  {
+    "event_id": 82,
+    "public_event": {
+      "event_id": 82,
+      "round_number": 6,
+      "phase": "day",
+      "kind": "death",
+      "actor": null,
+      "target": 4,
+      "data": {
+        "cause": "execution"
+      }
+    },
+    "generated_features": {
+      "round_number": 6,
+      "phase": "day",
+      "alive_count_before": 5,
+      "actor_alive_before": null,
+      "target_alive_before": 1,
+      "actor_prior_claim": null,
+      "target_prior_claim": "Soldier",
+      "actor_prior_claim_count": null,
+      "actor_prior_report_count": null,
+      "actor_prior_nomination_count": null,
+      "actor_prior_vote_count": null,
+      "death_cause": "execution"
+    }
+  },
+  {
+    "event_id": 83,
+    "public_event": {
+      "event_id": 83,
+      "round_number": 6,
+      "phase": "day",
+      "kind": "game_end",
+      "actor": null,
+      "target": null,
+      "data": {
+        "winner": "good"
+      }
+    },
+    "generated_features": {
+      "round_number": 6,
+      "phase": "day",
+      "alive_count_before": 4,
+      "actor_alive_before": null,
+      "target_alive_before": null,
+      "actor_prior_claim": null,
+      "target_prior_claim": null,
+      "actor_prior_claim_count": null,
+      "actor_prior_report_count": null,
+      "actor_prior_nomination_count": null,
+      "actor_prior_vote_count": null
+    }
+  }
+]

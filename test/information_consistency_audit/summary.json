@@ -1,0 +1,151 @@
+{
+  "purpose": "answer-key-world checker audit only; not inference",
+  "game_count": 20,
+  "overall_status_counts": {
+    "consistent": 61,
+    "inconsistent": 1,
+    "unknown": 194
+  },
+  "games": [
+    {
+      "game_id": "game_01",
+      "checked_report_count": 24,
+      "consistent": 5,
+      "inconsistent": 0,
+      "unknown": 19
+    },
+    {
+      "game_id": "game_02",
+      "checked_report_count": 19,
+      "consistent": 5,
+      "inconsistent": 0,
+      "unknown": 14
+    },
+    {
+      "game_id": "game_03",
+      "checked_report_count": 21,
+      "consistent": 3,
+      "inconsistent": 1,
+      "unknown": 17
+    },
+    {
+      "game_id": "game_04",
+      "checked_report_count": 14,
+      "consistent": 8,
+      "inconsistent": 0,
+      "unknown": 6
+    },
+    {
+      "game_id": "game_05",
+      "checked_report_count": 9,
+      "consistent": 4,
+      "inconsistent": 0,
+      "unknown": 5
+    },
+    {
+      "game_id": "game_06",
+      "checked_report_count": 13,
+      "consistent": 2,
+      "inconsistent": 0,
+      "unknown": 11
+    },
+    {
+      "game_id": "game_07",
+      "checked_report_count": 10,
+      "consistent": 2,
+      "inconsistent": 0,
+      "unknown": 8
+    },
+    {
+      "game_id": "game_08",
+      "checked_report_count": 6,
+      "consistent": 0,
+      "inconsistent": 0,
+      "unknown": 6
+    },
+    {
+      "game_id": "game_09",
+      "checked_report_count": 12,
+      "consistent": 3,
+      "inconsistent": 0,
+      "unknown": 9
+    },
+    {
+      "game_id": "game_10",
+      "checked_report_count": 5,
+      "consistent": 1,
+      "inconsistent": 0,
+      "unknown": 4
+    },
+    {
+      "game_id": "game_11",
+      "checked_report_count": 13,
+      "consistent": 2,
+      "inconsistent": 0,
+      "unknown": 11
+    },
+    {
+      "game_id": "game_12",
+      "checked_report_count": 12,
+      "consistent": 3,
+      "inconsistent": 0,
+      "unknown": 9
+    },
+    {
+      "game_id": "game_13",
+      "checked_report_count": 5,
+      "consistent": 2,
+      "inconsistent": 0,
+      "unknown": 3
+    },
+    {
+      "game_id": "game_14",
+      "checked_report_count": 9,
+      "consistent": 6,
+      "inconsistent": 0,
+      "unknown": 3
+    },
+    {
+      "game_id": "game_15",
+      "checked_report_count": 16,
+      "consistent": 2,
+      "inconsistent": 0,
+      "unknown": 14
+    },
+    {
+      "game_id": "game_16",
+      "checked_report_count": 13,
+      "consistent": 1,
+      "inconsistent": 0,
+      "unknown": 12
+    },
+    {
+      "game_id": "game_17",
+      "checked_report_count": 8,
+      "consistent": 2,
+      "inconsistent": 0,
+      "unknown": 6
+    },
+    {
+      "game_id": "game_18",
+      "checked_report_count": 17,
+      "consistent": 0,
+      "inconsistent": 0,
+      "unknown": 17
+    },
+    {
+      "game_id": "game_19",
+      "checked_report_count": 15,
+      "consistent": 5,
+      "inconsistent": 0,
+      "unknown": 10
+    },
+    {
+      "game_id": "game_20",
+      "checked_report_count": 15,
+      "consistent": 5,
+      "inconsistent": 0,
+      "unknown": 10
+    }
+  ]
+}

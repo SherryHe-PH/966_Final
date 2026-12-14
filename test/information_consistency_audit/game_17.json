@@ -1,0 +1,105 @@
+{
+  "game_id": "game_17",
+  "purpose": "answer-key-world checker audit only; not inference",
+  "setup_validation": "Valid Trouble Brewing setup.",
+  "poison_targets_used": {},
+  "checked_report_count": 8,
+  "status_counts": {
+    "consistent": 2,
+    "inconsistent": 0,
+    "unknown": 6
+  },
+  "inconsistent_reports": [],
+  "results": [
+    {
+      "status": "unknown",
+      "event_id": 2,
+      "reporter": 3,
+      "ability": "Fortune Teller",
+      "reported_value": 0,
+      "information_night": 1,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Ravenkeeper, not Fortune Teller; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 10,
+      "reporter": 7,
+      "ability": "Empath",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Drunk, not Empath; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 12,
+      "reporter": 6,
+      "ability": "Investigator",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [],
+      "reason": "Relayed reports are currently checked only for Chef."
+    },
+    {
+      "status": "unknown",
+      "event_id": 24,
+      "reporter": 3,
+      "ability": "Fortune Teller",
+      "reported_value": 0,
+      "information_night": 2,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Ravenkeeper, not Fortune Teller; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 25,
+      "reporter": 8,
+      "ability": "Monk",
+      "reported_value": null,
+      "information_night": 2,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Saint, not Monk; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 27,
+      "reporter": 7,
+      "ability": "Undertaker",
+      "reported_value": null,
+      "information_night": 2,
+      "attribution_method": "undertaker_executed_player",
+      "possible_values": [],
+      "reason": "Reporter is the Drunk and believes they are this Townsfolk role; their information may be false."
+    },
+    {
+      "status": "consistent",
+      "event_id": 45,
+      "reporter": 6,
+      "ability": "Chef",
+      "reported_value": 0,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [
+        0
+      ],
+      "reason": "Reported value 0 is possible. Information attributed to night 1 using first_night_only. No active Poisoner in the candidate on night 1."
+    },
+    {
+      "status": "consistent",
+      "event_id": 50,
+      "reporter": 2,
+      "ability": "Monk",
+      "reported_value": null,
+      "information_night": 4,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "This is a legal Monk protection claim. The public log also records no night kill, which is compatible with protection but does not prove the Monk caused it: the Demon may have chosen a dead player or otherwise caused no death."
+    }
+  ]
+}

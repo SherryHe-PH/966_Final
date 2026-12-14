@@ -1,0 +1,74 @@
+{
+  "held_out_game_id": "game_20",
+  "evaluation_type": "Oracle-conditioned report-fidelity diagnostic: held-out answer-key role and receipt-comparison labels are used only for evaluation.",
+  "report_pair_input_directory": "C:\\Users\\169\\Documents\\GitHub\\966_Final\\test\\report_pairs",
+  "training_game_ids": [
+    "game_01",
+    "game_02",
+    "game_03",
+    "game_04",
+    "game_05",
+    "game_06",
+    "game_07",
+    "game_08",
+    "game_09",
+    "game_10",
+    "game_11",
+    "game_12",
+    "game_13",
+    "game_14",
+    "game_15",
+    "game_16",
+    "game_17",
+    "game_18",
+    "game_19"
+  ],
+  "counts": {
+    "training_all_labels": 103,
+    "training_compared_labels": 34,
+    "training_assumed_ambiguous_labels": 69,
+    "test_all_labels": 9,
+    "test_compared_labels": 4,
+    "test_assumed_ambiguous_labels": 5,
+    "test_label_sources": {
+      "matched_receipt_match": 4,
+      "assumed_ambiguous_true": 5
+    },
+    "test_outcomes": {
+      "faithful": 9,
+      "not_faithful": 0
+    }
+  },
+  "metrics": {
+    "all_training_labels__all_test_labels": {
+      "n": 9,
+      "brier_score": 0.047124174445740054,
+      "log_loss": 0.1677368019508395,
+      "accuracy_at_0_5": 1.0,
+      "baseline_brier_score": 0.0022675736961451295,
+      "baseline_log_loss": 0.048790164169432056,
+      "mean_predicted_fidelity": 0.8660363621899577,
+      "observed_fidelity_rate": 1.0
+    },
+    "all_training_labels__compared_test_only": {
+      "n": 4,
+      "brier_score": 0.10582939121128813,
+      "log_loss": 0.36150864761528284,
+      "accuracy_at_0_5": 1.0,
+      "baseline_brier_score": 0.0022675736961451295,
+      "baseline_log_loss": 0.048790164169432056,
+      "mean_predicted_fidelity": 0.7143801176279944,
+      "observed_fidelity_rate": 1.0
+    },
+    "compared_training_labels__compared_test_only": {
+      "n": 4,
+      "brier_score": 0.13694279382859398,
+      "log_loss": 0.425430592830472,
+      "accuracy_at_0_5": 1.0,
+      "baseline_brier_score": 0.01929012345679011,
+      "baseline_log_loss": 0.1495317339709637,
+      "mean_predicted_fidelity": 0.6779614325068871,
+      "observed_fidelity_rate": 1.0
+    }
+  }
+}

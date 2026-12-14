@@ -1,0 +1,351 @@
+{
+  "held_out_game_id": "game_05",
+  "training_game_ids": [
+    "game_01",
+    "game_02",
+    "game_03",
+    "game_04",
+    "game_06",
+    "game_07",
+    "game_08",
+    "game_09",
+    "game_10",
+    "game_11",
+    "game_12",
+    "game_13",
+    "game_14",
+    "game_15",
+    "game_16",
+    "game_17",
+    "game_18",
+    "game_19",
+    "game_20"
+  ],
+  "training_claim_observation_count": 254,
+  "held_out_player_count": 8,
+  "players_with_direct_claims": 6,
+  "players_evaluated": 6,
+  "players_excluded_due_to_role_change": [],
+  "metrics": {
+    "exact_role_top_candidate_accuracy": 0.3333333333333333,
+    "alignment_among_top_candidate_alignments": 0.6666666666666666,
+    "mean_rank_of_actual_role": 9.833333333333334
+  },
+  "player_results": [
+    {
+      "player": 2,
+      "claim_event_ids": [
+        0
+      ],
+      "claims": [
+        {
+          "event_id": 0,
+          "round_number": 1,
+          "data": {
+            "character": "Investigator",
+            "claim_type": "claim"
+          }
+        }
+      ],
+      "actual_role_at_last_claim": "Drunk",
+      "actual_alignment": "good",
+      "predicted_top_roles": [
+        "Investigator"
+      ],
+      "actual_role_rank": 4,
+      "actual_role_is_top_candidate": false,
+      "candidate_log_likelihoods": {
+        "Baron": -2.4630335593104613,
+        "Butler": -4.443478168091981,
+        "Chef": -4.540580679448255,
+        "Drunk": -2.2825414669244366,
+        "Empath": -4.850024627261832,
+        "Fortune Teller": -5.715456941902496,
+        "Imp": -8.308807955331792,
+        "Investigator": -0.561650706459336,
+        "Librarian": -4.9820086124980305,
+        "Mayor": -4.543514761484506,
+        "Monk": -5.238438141445707,
+        "Poisoner": -2.136914619863333,
+        "Ravenkeeper": -5.233323040778936,
+        "Recluse": -5.085766931418435,
+        "Saint": -5.042307361936649,
+        "Scarlet Woman": -4.640950028119787,
+        "Slayer": -5.345171340915505,
+        "Soldier": -4.802303410281306,
+        "Spy": -4.653853432955695,
+        "Undertaker": -1.9111143761868934,
+        "Virgin": -5.417630420378943,
+        "Washerwoman": -5.678454733485107
+      },
+      "top_candidate_alignments": [
+        "good"
+      ],
+      "actual_alignment_is_among_top_alignments": true
+    },
+    {
+      "player": 3,
+      "claim_event_ids": [
+        4
+      ],
+      "claims": [
+        {
+          "event_id": 4,
+          "round_number": 1,
+          "data": {
+            "character": "Recluse",
+            "claim_type": "claim"
+          }
+        }
+      ],
+      "actual_role_at_last_claim": "Imp",
+      "actual_alignment": "evil",
+      "predicted_top_roles": [
+        "Recluse"
+      ],
+      "actual_role_rank": 22,
+      "actual_role_is_top_candidate": false,
+      "candidate_log_likelihoods": {
+        "Baron": -2.8425098858886733,
+        "Butler": -3.3455697714904584,
+        "Chef": -7.2467092857913835,
+        "Drunk": -5.029900471996628,
+        "Empath": -6.041316595511755,
+        "Fortune Teller": -6.906748910152419,
+        "Imp": -8.108377471256816,
+        "Investigator": -5.8138746034373305,
+        "Librarian": -6.173300580747952,
+        "Mayor": -5.734806729734428,
+        "Monk": -6.42973010969563,
+        "Poisoner": -2.117125589184657,
+        "Ravenkeeper": -6.424615009028859,
+        "Recluse": -0.2792944790795823,
+        "Saint": -3.944398965335126,
+        "Scarlet Woman": -2.7441707394576063,
+        "Slayer": -6.536463309165428,
+        "Soldier": -1.7102733654555504,
+        "Spy": -4.290106451998736,
+        "Undertaker": -6.652057001103283,
+        "Virgin": -6.608922388628865,
+        "Washerwoman": -6.869746701735029
+      },
+      "top_candidate_alignments": [
+        "good"
+      ],
+      "actual_alignment_is_among_top_alignments": false
+    },
+    {
+      "player": 4,
+      "claim_event_ids": [
+        21,
+        22
+      ],
+      "claims": [
+        {
+          "event_id": 21,
+          "round_number": 3,
+          "data": {
+            "character": "Saint",
+            "claim_type": "retraction"
+          }
+        },
+        {
+          "event_id": 22,
+          "round_number": 3,
+          "data": {
+            "character": "Undertaker",
+            "claim_type": "retraction"
+          }
+        }
+      ],
+      "actual_role_at_last_claim": "Undertaker",
+      "actual_alignment": "good",
+      "predicted_top_roles": [
+        "Ravenkeeper"
+      ],
+      "actual_role_rank": 20,
+      "actual_role_is_top_candidate": false,
+      "candidate_log_likelihoods": {
+        "Baron": -19.698876984007995,
+        "Butler": -20.07419389424829,
+        "Chef": -20.82490054095897,
+        "Drunk": -21.845750656158827,
+        "Empath": -19.889898975440065,
+        "Fortune Teller": -20.586834039316948,
+        "Imp": -23.336764950603417,
+        "Investigator": -18.65260699998796,
+        "Librarian": -19.120778896116885,
+        "Mayor": -19.5378767608595,
+        "Monk": -20.32826551974262,
+        "Poisoner": -20.471171070235243,
+        "Ravenkeeper": -16.199258878652866,
+        "Recluse": -19.89578623677547,
+        "Saint": -20.101605226397094,
+        "Scarlet Woman": -20.263202650685166,
+        "Slayer": -19.610925311856583,
+        "Soldier": -19.49956908530596,
+        "Spy": -20.111153442661,
+        "Undertaker": -21.095444505303092,
+        "Virgin": -19.036370565302224,
+        "Washerwoman": -19.960339653752957
+      },
+      "top_candidate_alignments": [
+        "good"
+      ],
+      "actual_alignment_is_among_top_alignments": true
+    },
+    {
+      "player": 6,
+      "claim_event_ids": [
+        5
+      ],
+      "claims": [
+        {
+          "event_id": 5,
+          "round_number": 1,
+          "data": {
+            "character": "Empath",
+            "claim_type": "claim"
+          }
+        }
+      ],
+      "actual_role_at_last_claim": "Empath",
+      "actual_alignment": "good",
+      "predicted_top_roles": [
+        "Empath"
+      ],
+      "actual_role_rank": 1,
+      "actual_role_is_top_candidate": true,
+      "candidate_log_likelihoods": {
+        "Baron": -4.043174533437053,
+        "Butler": -3.98260585375058,
+        "Chef": -5.567308606091204,
+        "Drunk": -2.2701017046112666,
+        "Empath": -0.8322370252851792,
+        "Fortune Teller": -5.227348230452238,
+        "Imp": -1.9463419657945311,
+        "Investigator": -4.13447392373715,
+        "Librarian": -4.493899901047772,
+        "Mayor": -1.487922902363564,
+        "Monk": -4.750329429995449,
+        "Poisoner": -2.1280404367676864,
+        "Ravenkeeper": -4.745214329328679,
+        "Recluse": -4.624894617077034,
+        "Saint": -1.9683154853897848,
+        "Scarlet Woman": -2.7813220778072965,
+        "Slayer": -4.857062629465247,
+        "Soldier": -4.314194698831048,
+        "Spy": -4.475153703429384,
+        "Undertaker": -4.972656321403102,
+        "Virgin": -4.929521708928685,
+        "Washerwoman": -5.1903460220348485
+      },
+      "top_candidate_alignments": [
+        "good"
+      ],
+      "actual_alignment_is_among_top_alignments": true
+    },
+    {
+      "player": 7,
+      "claim_event_ids": [
+        2
+      ],
+      "claims": [
+        {
+          "event_id": 2,
+          "round_number": 1,
+          "data": {
+            "character": "Librarian",
+            "claim_type": "claim"
+          }
+        }
+      ],
+      "actual_role_at_last_claim": "Scarlet Woman",
+      "actual_alignment": "evil",
+      "predicted_top_roles": [
+        "Librarian"
+      ],
+      "actual_role_rank": 11,
+      "actual_role_is_top_candidate": false,
+      "candidate_log_likelihoods": {
+        "Baron": -4.174117568743624,
+        "Butler": -4.860326792548294,
+        "Chef": -5.731952264733549,
+        "Drunk": -2.4718541149348283,
+        "Empath": -4.526559574453919,
+        "Fortune Teller": -5.391991889094584,
+        "Imp": -5.682513959411543,
+        "Investigator": -4.299117582379496,
+        "Librarian": -0.40375674487233426,
+        "Mayor": -4.2200497086765925,
+        "Monk": -4.914973088637794,
+        "Poisoner": -3.9496314117876397,
+        "Ravenkeeper": -4.909857987971024,
+        "Recluse": -5.5026155558747485,
+        "Saint": -5.459155986392962,
+        "Scarlet Woman": -4.593193333900047,
+        "Slayer": -5.021706288107593,
+        "Soldier": -4.478838357473393,
+        "Spy": -3.3777698974352797,
+        "Undertaker": -3.86530721878332,
+        "Virgin": -5.09416536757103,
+        "Washerwoman": -5.3549896806771935
+      },
+      "top_candidate_alignments": [
+        "good"
+      ],
+      "actual_alignment_is_among_top_alignments": false
+    },
+    {
+      "player": 8,
+      "claim_event_ids": [
+        18
+      ],
+      "claims": [
+        {
+          "event_id": 18,
+          "round_number": 3,
+          "data": {
+            "character": "Fortune Teller",
+            "claim_type": "claim"
+          }
+        }
+      ],
+      "actual_role_at_last_claim": "Fortune Teller",
+      "actual_alignment": "good",
+      "predicted_top_roles": [
+        "Fortune Teller"
+      ],
+      "actual_role_rank": 1,
+      "actual_role_is_top_candidate": true,
+      "candidate_log_likelihoods": {
+        "Baron": -3.6757458446436164,
+        "Butler": -3.6565467099986586,
+        "Chef": -2.429249592251768,
+        "Drunk": -1.6844194469579659,
+        "Empath": -3.814095021917564,
+        "Fortune Teller": -0.38245462857761325,
+        "Imp": -0.8346263487717038,
+        "Investigator": -2.954962703883358,
+        "Librarian": -2.2159882474201043,
+        "Mayor": -3.6148239068098365,
+        "Monk": -2.697202178930608,
+        "Poisoner": -1.609772725487051,
+        "Ravenkeeper": -1.2220347713893618,
+        "Recluse": -2.2365446038448433,
+        "Saint": -3.635755940329585,
+        "Scarlet Woman": -4.114908368366777,
+        "Slayer": -3.572521527119147,
+        "Soldier": -3.5432302536228275,
+        "Spy": -2.4371956116080793,
+        "Undertaker": -4.574212828583693,
+        "Virgin": -3.201728668596613,
+        "Washerwoman": -3.780857270755617
+      },
+      "top_candidate_alignments": [
+        "good"
+      ],
+      "actual_alignment_is_among_top_alignments": true
+    }
+  ]
+}

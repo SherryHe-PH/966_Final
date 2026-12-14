@@ -1,0 +1,1271 @@
+{
+  "held_out_game_id": "game_09",
+  "evaluation_type": "oracle_conditioned_vote_likelihood_diagnostic",
+  "oracle_information_used_for_test_rows": [
+    "held-out answer-key roles to label voter and nominee",
+    "training-side vote annotations to identify known-eligible voters"
+  ],
+  "training_game_ids": [
+    "game_01",
+    "game_02",
+    "game_03",
+    "game_04",
+    "game_05",
+    "game_06",
+    "game_07",
+    "game_08",
+    "game_10",
+    "game_11",
+    "game_12",
+    "game_13",
+    "game_14",
+    "game_15",
+    "game_16",
+    "game_17",
+    "game_18",
+    "game_19",
+    "game_20"
+  ],
+  "training_vote_observation_count": 1329,
+  "test_vote_observation_count": 22,
+  "test_player_role_segment_count": 8,
+  "test_annotation_warnings": [],
+  "metrics": {
+    "ballot_role_top_accuracy": 0.0,
+    "ballot_alignment_top_accuracy": 0.45454545454545453,
+    "player_role_segment_top_accuracy": 0.125,
+    "player_alignment_segment_top_accuracy": 0.375
+  },
+  "player_role_segments": [
+    {
+      "voter": 1,
+      "actual_role": "Undertaker",
+      "actual_alignment": "good",
+      "ballot_count": 3,
+      "top_candidate_roles": [
+        "Scarlet Woman"
+      ],
+      "actual_role_is_top_candidate": false,
+      "top_candidate_alignments": [
+        "evil"
+      ],
+      "actual_alignment_is_top_candidate": false,
+      "candidate_total_log_likelihoods": {
+        "Baron": -2.3462453219572477,
+        "Butler": -2.266918587825173,
+        "Chef": -2.834554866605953,
+        "Drunk": -2.3836387298802846,
+        "Empath": -2.733769100169675,
+        "Fortune Teller": -2.460956325563169,
+        "Imp": -2.442030485520973,
+        "Investigator": -2.9763655013888215,
+        "Librarian": -2.429228607667161,
+        "Mayor": -2.4033059835353145,
+        "Monk": -2.5749472083697373,
+        "Poisoner": -3.108637554635048,
+        "Ravenkeeper": -2.468407486441152,
+        "Recluse": -2.5639033594938896,
+        "Saint": -2.688727380570797,
+        "Scarlet Woman": -2.228404039119353,
+        "Slayer": -2.53563406687743,
+        "Soldier": -2.589129710792753,
+        "Spy": -2.3296266467905324,
+        "Undertaker": -2.267398468609732,
+        "Virgin": -2.935587507350469,
+        "Washerwoman": -2.6699099097293257
+      }
+    },
+    {
+      "voter": 2,
+      "actual_role": "Chef",
+      "actual_alignment": "good",
+      "ballot_count": 3,
+      "top_candidate_roles": [
+        "Poisoner"
+      ],
+      "actual_role_is_top_candidate": false,
+      "top_candidate_alignments": [
+        "evil"
+      ],
+      "actual_alignment_is_top_candidate": false,
+      "candidate_total_log_likelihoods": {
+        "Baron": -1.3917181064632351,
+        "Butler": -1.4621854451524936,
+        "Chef": -1.154285701028552,
+        "Drunk": -1.4810523258084585,
+        "Empath": -1.2338290564869907,
+        "Fortune Teller": -1.5585434153435678,
+        "Imp": -1.2139470654270745,
+        "Investigator": -1.4902694700478145,
+        "Librarian": -1.4623923003953916,
+        "Mayor": -2.1500542702768435,
+        "Monk": -1.1463437738840594,
+        "Poisoner": -0.7529111164499052,
+        "Ravenkeeper": -1.4841592711665221,
+        "Recluse": -1.3741629969221918,
+        "Saint": -2.351298148817601,
+        "Scarlet Woman": -1.431091120617835,
+        "Slayer": -1.182893627230446,
+        "Soldier": -1.8061573806582982,
+        "Spy": -1.3469182426572508,
+        "Undertaker": -1.8502520521017307,
+        "Virgin": -1.070474033305962,
+        "Washerwoman": -1.2520205365920907
+      }
+    },
+    {
+      "voter": 3,
+      "actual_role": "Mayor",
+      "actual_alignment": "good",
+      "ballot_count": 2,
+      "top_candidate_roles": [
+        "Mayor"
+      ],
+      "actual_role_is_top_candidate": true,
+      "top_candidate_alignments": [
+        "good"
+      ],
+      "actual_alignment_is_top_candidate": true,
+      "candidate_total_log_likelihoods": {
+        "Baron": -2.1347388119754087,
+        "Butler": -1.841904095461273,
+        "Chef": -2.4072945649423207,
+        "Drunk": -1.888089934701338,
+        "Empath": -2.2816255339181195,
+        "Fortune Teller": -1.8954317824672438,
+        "Imp": -2.1238399015780733,
+        "Investigator": -2.3457894666485655,
+        "Librarian": -1.9282425857088072,
+        "Mayor": -1.5584889766362346,
+        "Monk": -2.2328734562296297,
+        "Poisoner": -2.936227586108883,
+        "Ravenkeeper": -1.9420442106606066,
+        "Recluse": -2.072803690435303,
+        "Saint": -1.6861528090253897,
+        "Scarlet Woman": -1.8742389974817055,
+        "Slayer": -2.1823294999227825,
+        "Soldier": -1.8648345296100794,
+        "Spy": -1.9608837014796756,
+        "Undertaker": -1.610243669829729,
+        "Virgin": -2.5381801688365178,
+        "Washerwoman": -2.2224756419313922
+      }
+    },
+    {
+      "voter": 4,
+      "actual_role": "Drunk",
+      "actual_alignment": "good",
+      "ballot_count": 3,
+      "top_candidate_roles": [
+        "Scarlet Woman"
+      ],
+      "actual_role_is_top_candidate": false,
+      "top_candidate_alignments": [
+        "evil"
+      ],
+      "actual_alignment_is_top_candidate": false,
+      "candidate_total_log_likelihoods": {
+        "Baron": -2.346245321957247,
+        "Butler": -2.266918587825173,
+        "Chef": -2.8345548666059535,
+        "Drunk": -2.3836387298802846,
+        "Empath": -2.733769100169675,
+        "Fortune Teller": -2.460956325563169,
+        "Imp": -2.442030485520973,
+        "Investigator": -2.9763655013888215,
+        "Librarian": -2.429228607667161,
+        "Mayor": -2.4033059835353145,
+        "Monk": -2.5749472083697373,
+        "Poisoner": -3.108637554635048,
+        "Ravenkeeper": -2.468407486441152,
+        "Recluse": -2.5639033594938896,
+        "Saint": -2.6887273805707976,
+        "Scarlet Woman": -2.228404039119353,
+        "Slayer": -2.53563406687743,
+        "Soldier": -2.589129710792753,
+        "Spy": -2.3296266467905324,
+        "Undertaker": -2.267398468609732,
+        "Virgin": -2.935587507350469,
+        "Washerwoman": -2.669909909729326
+      }
+    },
+    {
+      "voter": 5,
+      "actual_role": "Virgin",
+      "actual_alignment": "good",
+      "ballot_count": 3,
+      "top_candidate_roles": [
+        "Scarlet Woman"
+      ],
+      "actual_role_is_top_candidate": false,
+      "top_candidate_alignments": [
+        "evil"
+      ],
+      "actual_alignment_is_top_candidate": false,
+      "candidate_total_log_likelihoods": {
+        "Baron": -2.346245321957247,
+        "Butler": -2.266918587825173,
+        "Chef": -2.8345548666059535,
+        "Drunk": -2.3836387298802846,
+        "Empath": -2.733769100169675,
+        "Fortune Teller": -2.460956325563169,
+        "Imp": -2.442030485520973,
+        "Investigator": -2.9763655013888215,
+        "Librarian": -2.429228607667161,
+        "Mayor": -2.4033059835353145,
+        "Monk": -2.5749472083697373,
+        "Poisoner": -3.108637554635048,
+        "Ravenkeeper": -2.468407486441152,
+        "Recluse": -2.5639033594938896,
+        "Saint": -2.6887273805707976,
+        "Scarlet Woman": -2.228404039119353,
+        "Slayer": -2.53563406687743,
+        "Soldier": -2.589129710792753,
+        "Spy": -2.3296266467905324,
+        "Undertaker": -2.267398468609732,
+        "Virgin": -2.935587507350469,
+        "Washerwoman": -2.669909909729326
+      }
+    },
+    {
+      "voter": 6,
+      "actual_role": "Imp",
+      "actual_alignment": "evil",
+      "ballot_count": 3,
+      "top_candidate_roles": [
+        "Scarlet Woman"
+      ],
+      "actual_role_is_top_candidate": false,
+      "top_candidate_alignments": [
+        "evil"
+      ],
+      "actual_alignment_is_top_candidate": true,
+      "candidate_total_log_likelihoods": {
+        "Baron": -2.346245321957247,
+        "Butler": -2.266918587825173,
+        "Chef": -2.8345548666059535,
+        "Drunk": -2.3836387298802846,
+        "Empath": -2.733769100169675,
+        "Fortune Teller": -2.460956325563169,
+        "Imp": -2.442030485520973,
+        "Investigator": -2.9763655013888215,
+        "Librarian": -2.429228607667161,
+        "Mayor": -2.4033059835353145,
+        "Monk": -2.5749472083697373,
+        "Poisoner": -3.108637554635048,
+        "Ravenkeeper": -2.468407486441152,
+        "Recluse": -2.5639033594938896,
+        "Saint": -2.6887273805707976,
+        "Scarlet Woman": -2.228404039119353,
+        "Slayer": -2.53563406687743,
+        "Soldier": -2.589129710792753,
+        "Spy": -2.3296266467905324,
+        "Undertaker": -2.267398468609732,
+        "Virgin": -2.935587507350469,
+        "Washerwoman": -2.669909909729326
+      }
+    },
+    {
+      "voter": 7,
+      "actual_role": "Spy",
+      "actual_alignment": "evil",
+      "ballot_count": 3,
+      "top_candidate_roles": [
+        "Investigator"
+      ],
+      "actual_role_is_top_candidate": false,
+      "top_candidate_alignments": [
+        "good"
+      ],
+      "actual_alignment_is_top_candidate": false,
+      "candidate_total_log_likelihoods": {
+        "Baron": -2.837601088270898,
+        "Butler": -2.0977949524132535,
+        "Chef": -1.783422626790119,
+        "Drunk": -1.925156213906309,
+        "Empath": -1.7930091879162595,
+        "Fortune Teller": -1.8324923130018078,
+        "Imp": -2.195741530142446,
+        "Investigator": -1.6195897876994545,
+        "Librarian": -1.8926403629082311,
+        "Mayor": -1.8667177387763842,
+        "Monk": -2.0431649567755588,
+        "Poisoner": -2.4233479893046628,
+        "Ravenkeeper": -1.8512237404023955,
+        "Recluse": -1.8296923419942739,
+        "Saint": -1.8059034276391293,
+        "Scarlet Woman": -2.2867799372522915,
+        "Slayer": -2.0414705364107513,
+        "Soldier": -1.7448023420265217,
+        "Spy": -2.154543205249533,
+        "Undertaker": -1.9235807905608922,
+        "Virgin": -1.7879919610859645,
+        "Washerwoman": -1.8242013552837866
+      }
+    },
+    {
+      "voter": 8,
+      "actual_role": "Washerwoman",
+      "actual_alignment": "good",
+      "ballot_count": 2,
+      "top_candidate_roles": [
+        "Saint"
+      ],
+      "actual_role_is_top_candidate": false,
+      "top_candidate_alignments": [
+        "good"
+      ],
+      "actual_alignment_is_top_candidate": true,
+      "candidate_total_log_likelihoods": {
+        "Baron": -2.6260945782890595,
+        "Butler": -1.6727804600493537,
+        "Chef": -1.3561623251264865,
+        "Drunk": -1.4296074187273624,
+        "Empath": -1.3408656216647041,
+        "Fortune Teller": -1.266967769905883,
+        "Imp": -1.877550946199546,
+        "Investigator": -0.9890137529591986,
+        "Librarian": -1.3916543409498772,
+        "Mayor": -1.0219007318773043,
+        "Monk": -1.7010912046354512,
+        "Poisoner": -2.2509380207784977,
+        "Ravenkeeper": -1.3248604646218505,
+        "Recluse": -1.3385926729356874,
+        "Saint": -0.8033288560937215,
+        "Scarlet Woman": -1.932614895614644,
+        "Slayer": -1.6881659694561033,
+        "Soldier": -1.0205071608438485,
+        "Spy": -1.785800259938676,
+        "Undertaker": -1.2664259917808893,
+        "Virgin": -1.390584622572013,
+        "Washerwoman": -1.3767670874858529
+      }
+    }
+  ],
+  "ballots": [
+    {
+      "event_id": 25,
+      "round_number": 2,
+      "voter": 1,
+      "nominee": 3,
+      "voted_yes": true,
+      "actual_voter_role": "Undertaker",
+      "actual_nominee_role_oracle_context": "Mayor",
+      "actual_voter_alignment": "good",
+      "top_candidate_roles": [
+        "Baron"
+      ],
+      "actual_role_is_top_candidate": false,
+      "top_candidate_alignments": [
+        "evil"
+      ],
+      "actual_alignment_is_top_candidate": false,
+      "candidate_log_likelihoods": {
+        "Baron": -0.47734932018590703,
+        "Butler": -0.7812800958366137,
+        "Chef": -1.3508973375171216,
+        "Drunk": -0.9484372514245406,
+        "Empath": -1.2703018362372955,
+        "Fortune Teller": -1.0559583417130787,
+        "Imp": -0.8238548529198021,
+        "Investigator": -1.5858931142566697,
+        "Librarian": -0.9970085012376141,
+        "Mayor": -0.9970085012376141,
+        "Monk": -0.9939785211980231,
+        "Poisoner": -1.0933807447279602,
+        "Ravenkeeper": -1.048616465644188,
+        "Recluse": -1.1261746763046345,
+        "Saint": -1.2289729586584532,
+        "Scarlet Woman": -0.6643851392096016,
+        "Slayer": -0.970448023787829,
+        "Soldier": -1.2018943870591823,
+        "Spy": -0.7845157935765368,
+        "Undertaker": -0.879760132590565,
+        "Virgin": -1.4232549025425636,
+        "Washerwoman": -1.2028605554417628
+      }
+    },
+    {
+      "event_id": 25,
+      "round_number": 2,
+      "voter": 2,
+      "nominee": 3,
+      "voted_yes": false,
+      "actual_voter_role": "Chef",
+      "actual_nominee_role_oracle_context": "Mayor",
+      "actual_voter_alignment": "good",
+      "top_candidate_roles": [
+        "Investigator"
+      ],
+      "actual_role_is_top_candidate": false,
+      "top_candidate_alignments": [
+        "good"
+      ],
+      "actual_alignment_is_top_candidate": true,
+      "candidate_log_likelihoods": {
+        "Baron": -0.9687050864995577,
+        "Butler": -0.6121564604246943,
+        "Chef": -0.29976509770128706,
+        "Drunk": -0.48995473545056506,
+        "Empath": -0.32954192398388005,
+        "Fortune Teller": -0.4274943291517181,
+        "Imp": -0.5775658975412749,
+        "Investigator": -0.22911740056730268,
+        "Librarian": -0.4604202564786839,
+        "Mayor": -0.4604202564786839,
+        "Monk": -0.46219626960384447,
+        "Poisoner": -0.40809117939757517,
+        "Ravenkeeper": -0.43143271960543184,
+        "Recluse": -0.3919636588050189,
+        "Saint": -0.34614900572678503,
+        "Scarlet Woman": -0.7227610373425402,
+        "Slayer": -0.4762844933211501,
+        "Soldier": -0.3575670182929514,
+        "Spy": -0.6094323520355371,
+        "Undertaker": -0.5359424545417252,
+        "Virgin": -0.27565935627805893,
+        "Washerwoman": -0.3571520009962236
+      }
+    },
+    {
+      "event_id": 25,
+      "round_number": 2,
+      "voter": 3,
+      "nominee": 3,
+      "voted_yes": true,
+      "actual_voter_role": "Mayor",
+      "actual_nominee_role_oracle_context": "Mayor",
+      "actual_voter_alignment": "good",
+      "top_candidate_roles": [
+        "Baron"
+      ],
+      "actual_role_is_top_candidate": false,
+      "top_candidate_alignments": [
+        "evil"
+      ],
+      "actual_alignment_is_top_candidate": false,
+      "candidate_log_likelihoods": {
+        "Baron": -0.47734932018590703,
+        "Butler": -0.7812800958366137,
+        "Chef": -1.3508973375171216,
+        "Drunk": -0.9484372514245406,
+        "Empath": -1.2703018362372955,
+        "Fortune Teller": -1.0559583417130787,
+        "Imp": -0.8238548529198021,
+        "Investigator": -1.5858931142566697,
+        "Librarian": -0.9970085012376141,
+        "Mayor": -0.9970085012376141,
+        "Monk": -0.9939785211980231,
+        "Poisoner": -1.0933807447279602,
+        "Ravenkeeper": -1.048616465644188,
+        "Recluse": -1.1261746763046345,
+        "Saint": -1.2289729586584532,
+        "Scarlet Woman": -0.6643851392096016,
+        "Slayer": -0.970448023787829,
+        "Soldier": -1.2018943870591823,
+        "Spy": -0.7845157935765368,
+        "Undertaker": -0.879760132590565,
+        "Virgin": -1.4232549025425636,
+        "Washerwoman": -1.2028605554417628
+      }
+    },
+    {
+      "event_id": 25,
+      "round_number": 2,
+      "voter": 4,
+      "nominee": 3,
+      "voted_yes": true,
+      "actual_voter_role": "Drunk",
+      "actual_nominee_role_oracle_context": "Mayor",
+      "actual_voter_alignment": "good",
+      "top_candidate_roles": [
+        "Baron"
+      ],
+      "actual_role_is_top_candidate": false,
+      "top_candidate_alignments": [
+        "evil"
+      ],
+      "actual_alignment_is_top_candidate": false,
+      "candidate_log_likelihoods": {
+        "Baron": -0.47734932018590703,
+        "Butler": -0.7812800958366137,
+        "Chef": -1.3508973375171216,
+        "Drunk": -0.9484372514245406,
+        "Empath": -1.2703018362372955,
+        "Fortune Teller": -1.0559583417130787,
+        "Imp": -0.8238548529198021,
+        "Investigator": -1.5858931142566697,
+        "Librarian": -0.9970085012376141,
+        "Mayor": -0.9970085012376141,
+        "Monk": -0.9939785211980231,
+        "Poisoner": -1.0933807447279602,
+        "Ravenkeeper": -1.048616465644188,
+        "Recluse": -1.1261746763046345,
+        "Saint": -1.2289729586584532,
+        "Scarlet Woman": -0.6643851392096016,
+        "Slayer": -0.970448023787829,
+        "Soldier": -1.2018943870591823,
+        "Spy": -0.7845157935765368,
+        "Undertaker": -0.879760132590565,
+        "Virgin": -1.4232549025425636,
+        "Washerwoman": -1.2028605554417628
+      }
+    },
+    {
+      "event_id": 25,
+      "round_number": 2,
+      "voter": 5,
+      "nominee": 3,
+      "voted_yes": true,
+      "actual_voter_role": "Virgin",
+      "actual_nominee_role_oracle_context": "Mayor",
+      "actual_voter_alignment": "good",
+      "top_candidate_roles": [
+        "Baron"
+      ],
+      "actual_role_is_top_candidate": false,
+      "top_candidate_alignments": [
+        "evil"
+      ],
+      "actual_alignment_is_top_candidate": false,
+      "candidate_log_likelihoods": {
+        "Baron": -0.47734932018590703,
+        "Butler": -0.7812800958366137,
+        "Chef": -1.3508973375171216,
+        "Drunk": -0.9484372514245406,
+        "Empath": -1.2703018362372955,
+        "Fortune Teller": -1.0559583417130787,
+        "Imp": -0.8238548529198021,
+        "Investigator": -1.5858931142566697,
+        "Librarian": -0.9970085012376141,
+        "Mayor": -0.9970085012376141,
+        "Monk": -0.9939785211980231,
+        "Poisoner": -1.0933807447279602,
+        "Ravenkeeper": -1.048616465644188,
+        "Recluse": -1.1261746763046345,
+        "Saint": -1.2289729586584532,
+        "Scarlet Woman": -0.6643851392096016,
+        "Slayer": -0.970448023787829,
+        "Soldier": -1.2018943870591823,
+        "Spy": -0.7845157935765368,
+        "Undertaker": -0.879760132590565,
+        "Virgin": -1.4232549025425636,
+        "Washerwoman": -1.2028605554417628
+      }
+    },
+    {
+      "event_id": 25,
+      "round_number": 2,
+      "voter": 6,
+      "nominee": 3,
+      "voted_yes": true,
+      "actual_voter_role": "Imp",
+      "actual_nominee_role_oracle_context": "Mayor",
+      "actual_voter_alignment": "evil",
+      "top_candidate_roles": [
+        "Baron"
+      ],
+      "actual_role_is_top_candidate": false,
+      "top_candidate_alignments": [
+        "evil"
+      ],
+      "actual_alignment_is_top_candidate": true,
+      "candidate_log_likelihoods": {
+        "Baron": -0.47734932018590703,
+        "Butler": -0.7812800958366137,
+        "Chef": -1.3508973375171216,
+        "Drunk": -0.9484372514245406,
+        "Empath": -1.2703018362372955,
+        "Fortune Teller": -1.0559583417130787,
+        "Imp": -0.8238548529198021,
+        "Investigator": -1.5858931142566697,
+        "Librarian": -0.9970085012376141,
+        "Mayor": -0.9970085012376141,
+        "Monk": -0.9939785211980231,
+        "Poisoner": -1.0933807447279602,
+        "Ravenkeeper": -1.048616465644188,
+        "Recluse": -1.1261746763046345,
+        "Saint": -1.2289729586584532,
+        "Scarlet Woman": -0.6643851392096016,
+        "Slayer": -0.970448023787829,
+        "Soldier": -1.2018943870591823,
+        "Spy": -0.7845157935765368,
+        "Undertaker": -0.879760132590565,
+        "Virgin": -1.4232549025425636,
+        "Washerwoman": -1.2028605554417628
+      }
+    },
+    {
+      "event_id": 25,
+      "round_number": 2,
+      "voter": 7,
+      "nominee": 3,
+      "voted_yes": false,
+      "actual_voter_role": "Spy",
+      "actual_nominee_role_oracle_context": "Mayor",
+      "actual_voter_alignment": "evil",
+      "top_candidate_roles": [
+        "Investigator"
+      ],
+      "actual_role_is_top_candidate": false,
+      "top_candidate_alignments": [
+        "good"
+      ],
+      "actual_alignment_is_top_candidate": false,
+      "candidate_log_likelihoods": {
+        "Baron": -0.9687050864995577,
+        "Butler": -0.6121564604246943,
+        "Chef": -0.29976509770128706,
+        "Drunk": -0.48995473545056506,
+        "Empath": -0.32954192398388005,
+        "Fortune Teller": -0.4274943291517181,
+        "Imp": -0.5775658975412749,
+        "Investigator": -0.22911740056730268,
+        "Librarian": -0.4604202564786839,
+        "Mayor": -0.4604202564786839,
+        "Monk": -0.46219626960384447,
+        "Poisoner": -0.40809117939757517,
+        "Ravenkeeper": -0.43143271960543184,
+        "Recluse": -0.3919636588050189,
+        "Saint": -0.34614900572678503,
+        "Scarlet Woman": -0.7227610373425402,
+        "Slayer": -0.4762844933211501,
+        "Soldier": -0.3575670182929514,
+        "Spy": -0.6094323520355371,
+        "Undertaker": -0.5359424545417252,
+        "Virgin": -0.27565935627805893,
+        "Washerwoman": -0.3571520009962236
+      }
+    },
+    {
+      "event_id": 25,
+      "round_number": 2,
+      "voter": 8,
+      "nominee": 3,
+      "voted_yes": false,
+      "actual_voter_role": "Washerwoman",
+      "actual_nominee_role_oracle_context": "Mayor",
+      "actual_voter_alignment": "good",
+      "top_candidate_roles": [
+        "Investigator"
+      ],
+      "actual_role_is_top_candidate": false,
+      "top_candidate_alignments": [
+        "good"
+      ],
+      "actual_alignment_is_top_candidate": true,
+      "candidate_log_likelihoods": {
+        "Baron": -0.9687050864995577,
+        "Butler": -0.6121564604246943,
+        "Chef": -0.29976509770128706,
+        "Drunk": -0.48995473545056506,
+        "Empath": -0.32954192398388005,
+        "Fortune Teller": -0.4274943291517181,
+        "Imp": -0.5775658975412749,
+        "Investigator": -0.22911740056730268,
+        "Librarian": -0.4604202564786839,
+        "Mayor": -0.4604202564786839,
+        "Monk": -0.46219626960384447,
+        "Poisoner": -0.40809117939757517,
+        "Ravenkeeper": -0.43143271960543184,
+        "Recluse": -0.3919636588050189,
+        "Saint": -0.34614900572678503,
+        "Scarlet Woman": -0.7227610373425402,
+        "Slayer": -0.4762844933211501,
+        "Soldier": -0.3575670182929514,
+        "Spy": -0.6094323520355371,
+        "Undertaker": -0.5359424545417252,
+        "Virgin": -0.27565935627805893,
+        "Washerwoman": -0.3571520009962236
+      }
+    },
+    {
+      "event_id": 37,
+      "round_number": 3,
+      "voter": 1,
+      "nominee": 6,
+      "voted_yes": true,
+      "actual_voter_role": "Undertaker",
+      "actual_nominee_role_oracle_context": "Imp",
+      "actual_voter_alignment": "good",
+      "top_candidate_roles": [
+        "Saint"
+      ],
+      "actual_role_is_top_candidate": false,
+      "top_candidate_alignments": [
+        "good"
+      ],
+      "actual_alignment_is_top_candidate": true,
+      "candidate_log_likelihoods": {
+        "Baron": -1.6573894917895016,
+        "Butler": -1.0606239996246594,
+        "Chef": -1.0563972274251994,
+        "Drunk": -0.9396526832767973,
+        "Empath": -1.0113236976808242,
+        "Fortune Teller": -0.839473440754165,
+        "Imp": -1.2999850486582711,
+        "Investigator": -0.7598963523918959,
+        "Librarian": -0.9312340844711933,
+        "Mayor": -0.5614804753986204,
+        "Monk": -1.2388949350316067,
+        "Poisoner": -1.8428468413809227,
+        "Ravenkeeper": -0.8934277450164185,
+        "Recluse": -0.9466290141306685,
+        "Saint": -0.4571798503669364,
+        "Scarlet Woman": -1.209853858272104,
+        "Slayer": -1.2118814761349532,
+        "Soldier": -0.6629401425508971,
+        "Spy": -1.1763679079031388,
+        "Undertaker": -0.7304835372391641,
+        "Virgin": -1.1149252662939542,
+        "Washerwoman": -1.0196150864896294
+      }
+    },
+    {
+      "event_id": 37,
+      "round_number": 3,
+      "voter": 2,
+      "nominee": 6,
+      "voted_yes": false,
+      "actual_voter_role": "Chef",
+      "actual_nominee_role_oracle_context": "Imp",
+      "actual_voter_alignment": "good",
+      "top_candidate_roles": [
+        "Poisoner"
+      ],
+      "actual_role_is_top_candidate": false,
+      "top_candidate_alignments": [
+        "evil"
+      ],
+      "actual_alignment_is_top_candidate": false,
+      "candidate_log_likelihoods": {
+        "Baron": -0.2115065099818388,
+        "Butler": -0.42501449236389965,
+        "Chef": -0.4272603016636325,
+        "Drunk": -0.4955487951789467,
+        "Empath": -0.4521435662515553,
+        "Fortune Teller": -0.5655245430959249,
+        "Imp": -0.3181905839428999,
+        "Investigator": -0.6305760347402559,
+        "Librarian": -0.5009860219583538,
+        "Mayor": -0.8448170068990799,
+        "Monk": -0.3420737521401075,
+        "Poisoner": -0.17240996852616502,
+        "Ravenkeeper": -0.5263632757805452,
+        "Recluse": -0.4910996690585865,
+        "Saint": -1.0025745715454077,
+        "Scarlet Woman": -0.3541650416376474,
+        "Slayer": -0.3533045669546479,
+        "Soldier": -0.7242951811826734,
+        "Spy": -0.3687429453108568,
+        "Undertaker": -0.6571547987800028,
+        "Virgin": -0.3974073385139515,
+        "Washerwoman": -0.4474342677979336
+      }
+    },
+    {
+      "event_id": 37,
+      "round_number": 3,
+      "voter": 3,
+      "nominee": 6,
+      "voted_yes": true,
+      "actual_voter_role": "Mayor",
+      "actual_nominee_role_oracle_context": "Imp",
+      "actual_voter_alignment": "good",
+      "top_candidate_roles": [
+        "Saint"
+      ],
+      "actual_role_is_top_candidate": false,
+      "top_candidate_alignments": [
+        "good"
+      ],
+      "actual_alignment_is_top_candidate": true,
+      "candidate_log_likelihoods": {
+        "Baron": -1.6573894917895016,
+        "Butler": -1.0606239996246594,
+        "Chef": -1.0563972274251994,
+        "Drunk": -0.9396526832767973,
+        "Empath": -1.0113236976808242,
+        "Fortune Teller": -0.839473440754165,
+        "Imp": -1.2999850486582711,
+        "Investigator": -0.7598963523918959,
+        "Librarian": -0.9312340844711933,
+        "Mayor": -0.5614804753986204,
+        "Monk": -1.2388949350316067,
+        "Poisoner": -1.8428468413809227,
+        "Ravenkeeper": -0.8934277450164185,
+        "Recluse": -0.9466290141306685,
+        "Saint": -0.4571798503669364,
+        "Scarlet Woman": -1.209853858272104,
+        "Slayer": -1.2118814761349532,
+        "Soldier": -0.6629401425508971,
+        "Spy": -1.1763679079031388,
+        "Undertaker": -0.7304835372391641,
+        "Virgin": -1.1149252662939542,
+        "Washerwoman": -1.0196150864896294
+      }
+    },
+    {
+      "event_id": 37,
+      "round_number": 3,
+      "voter": 4,
+      "nominee": 6,
+      "voted_yes": false,
+      "actual_voter_role": "Drunk",
+      "actual_nominee_role_oracle_context": "Imp",
+      "actual_voter_alignment": "good",
+      "top_candidate_roles": [
+        "Poisoner"
+      ],
+      "actual_role_is_top_candidate": false,
+      "top_candidate_alignments": [
+        "evil"
+      ],
+      "actual_alignment_is_top_candidate": false,
+      "candidate_log_likelihoods": {
+        "Baron": -0.2115065099818388,
+        "Butler": -0.42501449236389965,
+        "Chef": -0.4272603016636325,
+        "Drunk": -0.4955487951789467,
+        "Empath": -0.4521435662515553,
+        "Fortune Teller": -0.5655245430959249,
+        "Imp": -0.3181905839428999,
+        "Investigator": -0.6305760347402559,
+        "Librarian": -0.5009860219583538,
+        "Mayor": -0.8448170068990799,
+        "Monk": -0.3420737521401075,
+        "Poisoner": -0.17240996852616502,
+        "Ravenkeeper": -0.5263632757805452,
+        "Recluse": -0.4910996690585865,
+        "Saint": -1.0025745715454077,
+        "Scarlet Woman": -0.3541650416376474,
+        "Slayer": -0.3533045669546479,
+        "Soldier": -0.7242951811826734,
+        "Spy": -0.3687429453108568,
+        "Undertaker": -0.6571547987800028,
+        "Virgin": -0.3974073385139515,
+        "Washerwoman": -0.4474342677979336
+      }
+    },
+    {
+      "event_id": 37,
+      "round_number": 3,
+      "voter": 5,
+      "nominee": 6,
+      "voted_yes": false,
+      "actual_voter_role": "Virgin",
+      "actual_nominee_role_oracle_context": "Imp",
+      "actual_voter_alignment": "good",
+      "top_candidate_roles": [
+        "Poisoner"
+      ],
+      "actual_role_is_top_candidate": false,
+      "top_candidate_alignments": [
+        "evil"
+      ],
+      "actual_alignment_is_top_candidate": false,
+      "candidate_log_likelihoods": {
+        "Baron": -0.2115065099818388,
+        "Butler": -0.42501449236389965,
+        "Chef": -0.4272603016636325,
+        "Drunk": -0.4955487951789467,
+        "Empath": -0.4521435662515553,
+        "Fortune Teller": -0.5655245430959249,
+        "Imp": -0.3181905839428999,
+        "Investigator": -0.6305760347402559,
+        "Librarian": -0.5009860219583538,
+        "Mayor": -0.8448170068990799,
+        "Monk": -0.3420737521401075,
+        "Poisoner": -0.17240996852616502,
+        "Ravenkeeper": -0.5263632757805452,
+        "Recluse": -0.4910996690585865,
+        "Saint": -1.0025745715454077,
+        "Scarlet Woman": -0.3541650416376474,
+        "Slayer": -0.3533045669546479,
+        "Soldier": -0.7242951811826734,
+        "Spy": -0.3687429453108568,
+        "Undertaker": -0.6571547987800028,
+        "Virgin": -0.3974073385139515,
+        "Washerwoman": -0.4474342677979336
+      }
+    },
+    {
+      "event_id": 37,
+      "round_number": 3,
+      "voter": 6,
+      "nominee": 6,
+      "voted_yes": false,
+      "actual_voter_role": "Imp",
+      "actual_nominee_role_oracle_context": "Imp",
+      "actual_voter_alignment": "evil",
+      "top_candidate_roles": [
+        "Poisoner"
+      ],
+      "actual_role_is_top_candidate": false,
+      "top_candidate_alignments": [
+        "evil"
+      ],
+      "actual_alignment_is_top_candidate": true,
+      "candidate_log_likelihoods": {
+        "Baron": -0.2115065099818388,
+        "Butler": -0.42501449236389965,
+        "Chef": -0.4272603016636325,
+        "Drunk": -0.4955487951789467,
+        "Empath": -0.4521435662515553,
+        "Fortune Teller": -0.5655245430959249,
+        "Imp": -0.3181905839428999,
+        "Investigator": -0.6305760347402559,
+        "Librarian": -0.5009860219583538,
+        "Mayor": -0.8448170068990799,
+        "Monk": -0.3420737521401075,
+        "Poisoner": -0.17240996852616502,
+        "Ravenkeeper": -0.5263632757805452,
+        "Recluse": -0.4910996690585865,
+        "Saint": -1.0025745715454077,
+        "Scarlet Woman": -0.3541650416376474,
+        "Slayer": -0.3533045669546479,
+        "Soldier": -0.7242951811826734,
+        "Spy": -0.3687429453108568,
+        "Undertaker": -0.6571547987800028,
+        "Virgin": -0.3974073385139515,
+        "Washerwoman": -0.4474342677979336
+      }
+    },
+    {
+      "event_id": 37,
+      "round_number": 3,
+      "voter": 7,
+      "nominee": 6,
+      "voted_yes": false,
+      "actual_voter_role": "Spy",
+      "actual_nominee_role_oracle_context": "Imp",
+      "actual_voter_alignment": "evil",
+      "top_candidate_roles": [
+        "Poisoner"
+      ],
+      "actual_role_is_top_candidate": false,
+      "top_candidate_alignments": [
+        "evil"
+      ],
+      "actual_alignment_is_top_candidate": true,
+      "candidate_log_likelihoods": {
+        "Baron": -0.2115065099818388,
+        "Butler": -0.42501449236389965,
+        "Chef": -0.4272603016636325,
+        "Drunk": -0.4955487951789467,
+        "Empath": -0.4521435662515553,
+        "Fortune Teller": -0.5655245430959249,
+        "Imp": -0.3181905839428999,
+        "Investigator": -0.6305760347402559,
+        "Librarian": -0.5009860219583538,
+        "Mayor": -0.8448170068990799,
+        "Monk": -0.3420737521401075,
+        "Poisoner": -0.17240996852616502,
+        "Ravenkeeper": -0.5263632757805452,
+        "Recluse": -0.4910996690585865,
+        "Saint": -1.0025745715454077,
+        "Scarlet Woman": -0.3541650416376474,
+        "Slayer": -0.3533045669546479,
+        "Soldier": -0.7242951811826734,
+        "Spy": -0.3687429453108568,
+        "Undertaker": -0.6571547987800028,
+        "Virgin": -0.3974073385139515,
+        "Washerwoman": -0.4474342677979336
+      }
+    },
+    {
+      "event_id": 37,
+      "round_number": 3,
+      "voter": 8,
+      "nominee": 6,
+      "voted_yes": true,
+      "actual_voter_role": "Washerwoman",
+      "actual_nominee_role_oracle_context": "Imp",
+      "actual_voter_alignment": "good",
+      "top_candidate_roles": [
+        "Saint"
+      ],
+      "actual_role_is_top_candidate": false,
+      "top_candidate_alignments": [
+        "good"
+      ],
+      "actual_alignment_is_top_candidate": true,
+      "candidate_log_likelihoods": {
+        "Baron": -1.6573894917895016,
+        "Butler": -1.0606239996246594,
+        "Chef": -1.0563972274251994,
+        "Drunk": -0.9396526832767973,
+        "Empath": -1.0113236976808242,
+        "Fortune Teller": -0.839473440754165,
+        "Imp": -1.2999850486582711,
+        "Investigator": -0.7598963523918959,
+        "Librarian": -0.9312340844711933,
+        "Mayor": -0.5614804753986204,
+        "Monk": -1.2388949350316067,
+        "Poisoner": -1.8428468413809227,
+        "Ravenkeeper": -0.8934277450164185,
+        "Recluse": -0.9466290141306685,
+        "Saint": -0.4571798503669364,
+        "Scarlet Woman": -1.209853858272104,
+        "Slayer": -1.2118814761349532,
+        "Soldier": -0.6629401425508971,
+        "Spy": -1.1763679079031388,
+        "Undertaker": -0.7304835372391641,
+        "Virgin": -1.1149252662939542,
+        "Washerwoman": -1.0196150864896294
+      }
+    },
+    {
+      "event_id": 39,
+      "round_number": 3,
+      "voter": 1,
+      "nominee": 7,
+      "voted_yes": false,
+      "actual_voter_role": "Undertaker",
+      "actual_nominee_role_oracle_context": "Spy",
+      "actual_voter_alignment": "good",
+      "top_candidate_roles": [
+        "Poisoner"
+      ],
+      "actual_role_is_top_candidate": false,
+      "top_candidate_alignments": [
+        "evil"
+      ],
+      "actual_alignment_is_top_candidate": false,
+      "candidate_log_likelihoods": {
+        "Baron": -0.2115065099818388,
+        "Butler": -0.42501449236389965,
+        "Chef": -0.4272603016636325,
+        "Drunk": -0.4955487951789467,
+        "Empath": -0.4521435662515553,
+        "Fortune Teller": -0.5655245430959249,
+        "Imp": -0.3181905839428999,
+        "Investigator": -0.6305760347402559,
+        "Librarian": -0.5009860219583538,
+        "Mayor": -0.8448170068990799,
+        "Monk": -0.3420737521401075,
+        "Poisoner": -0.17240996852616502,
+        "Ravenkeeper": -0.5263632757805452,
+        "Recluse": -0.4910996690585865,
+        "Saint": -1.0025745715454077,
+        "Scarlet Woman": -0.3541650416376474,
+        "Slayer": -0.3533045669546479,
+        "Soldier": -0.7242951811826734,
+        "Spy": -0.3687429453108568,
+        "Undertaker": -0.6571547987800028,
+        "Virgin": -0.3974073385139515,
+        "Washerwoman": -0.4474342677979336
+      }
+    },
+    {
+      "event_id": 39,
+      "round_number": 3,
+      "voter": 2,
+      "nominee": 7,
+      "voted_yes": false,
+      "actual_voter_role": "Chef",
+      "actual_nominee_role_oracle_context": "Spy",
+      "actual_voter_alignment": "good",
+      "top_candidate_roles": [
+        "Poisoner"
+      ],
+      "actual_role_is_top_candidate": false,
+      "top_candidate_alignments": [
+        "evil"
+      ],
+      "actual_alignment_is_top_candidate": false,
+      "candidate_log_likelihoods": {
+        "Baron": -0.2115065099818388,
+        "Butler": -0.42501449236389965,
+        "Chef": -0.4272603016636325,
+        "Drunk": -0.4955487951789467,
+        "Empath": -0.4521435662515553,
+        "Fortune Teller": -0.5655245430959249,
+        "Imp": -0.3181905839428999,
+        "Investigator": -0.6305760347402559,
+        "Librarian": -0.5009860219583538,
+        "Mayor": -0.8448170068990799,
+        "Monk": -0.3420737521401075,
+        "Poisoner": -0.17240996852616502,
+        "Ravenkeeper": -0.5263632757805452,
+        "Recluse": -0.4910996690585865,
+        "Saint": -1.0025745715454077,
+        "Scarlet Woman": -0.3541650416376474,
+        "Slayer": -0.3533045669546479,
+        "Soldier": -0.7242951811826734,
+        "Spy": -0.3687429453108568,
+        "Undertaker": -0.6571547987800028,
+        "Virgin": -0.3974073385139515,
+        "Washerwoman": -0.4474342677979336
+      }
+    },
+    {
+      "event_id": 39,
+      "round_number": 3,
+      "voter": 4,
+      "nominee": 7,
+      "voted_yes": true,
+      "actual_voter_role": "Drunk",
+      "actual_nominee_role_oracle_context": "Spy",
+      "actual_voter_alignment": "good",
+      "top_candidate_roles": [
+        "Saint"
+      ],
+      "actual_role_is_top_candidate": false,
+      "top_candidate_alignments": [
+        "good"
+      ],
+      "actual_alignment_is_top_candidate": true,
+      "candidate_log_likelihoods": {
+        "Baron": -1.6573894917895016,
+        "Butler": -1.0606239996246594,
+        "Chef": -1.0563972274251994,
+        "Drunk": -0.9396526832767973,
+        "Empath": -1.0113236976808242,
+        "Fortune Teller": -0.839473440754165,
+        "Imp": -1.2999850486582711,
+        "Investigator": -0.7598963523918959,
+        "Librarian": -0.9312340844711933,
+        "Mayor": -0.5614804753986204,
+        "Monk": -1.2388949350316067,
+        "Poisoner": -1.8428468413809227,
+        "Ravenkeeper": -0.8934277450164185,
+        "Recluse": -0.9466290141306685,
+        "Saint": -0.4571798503669364,
+        "Scarlet Woman": -1.209853858272104,
+        "Slayer": -1.2118814761349532,
+        "Soldier": -0.6629401425508971,
+        "Spy": -1.1763679079031388,
+        "Undertaker": -0.7304835372391641,
+        "Virgin": -1.1149252662939542,
+        "Washerwoman": -1.0196150864896294
+      }
+    },
+    {
+      "event_id": 39,
+      "round_number": 3,
+      "voter": 5,
+      "nominee": 7,
+      "voted_yes": true,
+      "actual_voter_role": "Virgin",
+      "actual_nominee_role_oracle_context": "Spy",
+      "actual_voter_alignment": "good",
+      "top_candidate_roles": [
+        "Saint"
+      ],
+      "actual_role_is_top_candidate": false,
+      "top_candidate_alignments": [
+        "good"
+      ],
+      "actual_alignment_is_top_candidate": true,
+      "candidate_log_likelihoods": {
+        "Baron": -1.6573894917895016,
+        "Butler": -1.0606239996246594,
+        "Chef": -1.0563972274251994,
+        "Drunk": -0.9396526832767973,
+        "Empath": -1.0113236976808242,
+        "Fortune Teller": -0.839473440754165,
+        "Imp": -1.2999850486582711,
+        "Investigator": -0.7598963523918959,
+        "Librarian": -0.9312340844711933,
+        "Mayor": -0.5614804753986204,
+        "Monk": -1.2388949350316067,
+        "Poisoner": -1.8428468413809227,
+        "Ravenkeeper": -0.8934277450164185,
+        "Recluse": -0.9466290141306685,
+        "Saint": -0.4571798503669364,
+        "Scarlet Woman": -1.209853858272104,
+        "Slayer": -1.2118814761349532,
+        "Soldier": -0.6629401425508971,
+        "Spy": -1.1763679079031388,
+        "Undertaker": -0.7304835372391641,
+        "Virgin": -1.1149252662939542,
+        "Washerwoman": -1.0196150864896294
+      }
+    },
+    {
+      "event_id": 39,
+      "round_number": 3,
+      "voter": 6,
+      "nominee": 7,
+      "voted_yes": true,
+      "actual_voter_role": "Imp",
+      "actual_nominee_role_oracle_context": "Spy",
+      "actual_voter_alignment": "evil",
+      "top_candidate_roles": [
+        "Saint"
+      ],
+      "actual_role_is_top_candidate": false,
+      "top_candidate_alignments": [
+        "good"
+      ],
+      "actual_alignment_is_top_candidate": false,
+      "candidate_log_likelihoods": {
+        "Baron": -1.6573894917895016,
+        "Butler": -1.0606239996246594,
+        "Chef": -1.0563972274251994,
+        "Drunk": -0.9396526832767973,
+        "Empath": -1.0113236976808242,
+        "Fortune Teller": -0.839473440754165,
+        "Imp": -1.2999850486582711,
+        "Investigator": -0.7598963523918959,
+        "Librarian": -0.9312340844711933,
+        "Mayor": -0.5614804753986204,
+        "Monk": -1.2388949350316067,
+        "Poisoner": -1.8428468413809227,
+        "Ravenkeeper": -0.8934277450164185,
+        "Recluse": -0.9466290141306685,
+        "Saint": -0.4571798503669364,
+        "Scarlet Woman": -1.209853858272104,
+        "Slayer": -1.2118814761349532,
+        "Soldier": -0.6629401425508971,
+        "Spy": -1.1763679079031388,
+        "Undertaker": -0.7304835372391641,
+        "Virgin": -1.1149252662939542,
+        "Washerwoman": -1.0196150864896294
+      }
+    },
+    {
+      "event_id": 39,
+      "round_number": 3,
+      "voter": 7,
+      "nominee": 7,
+      "voted_yes": true,
+      "actual_voter_role": "Spy",
+      "actual_nominee_role_oracle_context": "Spy",
+      "actual_voter_alignment": "evil",
+      "top_candidate_roles": [
+        "Saint"
+      ],
+      "actual_role_is_top_candidate": false,
+      "top_candidate_alignments": [
+        "good"
+      ],
+      "actual_alignment_is_top_candidate": false,
+      "candidate_log_likelihoods": {
+        "Baron": -1.6573894917895016,
+        "Butler": -1.0606239996246594,
+        "Chef": -1.0563972274251994,
+        "Drunk": -0.9396526832767973,
+        "Empath": -1.0113236976808242,
+        "Fortune Teller": -0.839473440754165,
+        "Imp": -1.2999850486582711,
+        "Investigator": -0.7598963523918959,
+        "Librarian": -0.9312340844711933,
+        "Mayor": -0.5614804753986204,
+        "Monk": -1.2388949350316067,
+        "Poisoner": -1.8428468413809227,
+        "Ravenkeeper": -0.8934277450164185,
+        "Recluse": -0.9466290141306685,
+        "Saint": -0.4571798503669364,
+        "Scarlet Woman": -1.209853858272104,
+        "Slayer": -1.2118814761349532,
+        "Soldier": -0.6629401425508971,
+        "Spy": -1.1763679079031388,
+        "Undertaker": -0.7304835372391641,
+        "Virgin": -1.1149252662939542,
+        "Washerwoman": -1.0196150864896294
+      }
+    }
+  ]
+}

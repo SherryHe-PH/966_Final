@@ -1,0 +1,195 @@
+{
+  "held_out_game_id": "game_12",
+  "training_game_ids": [
+    "game_01",
+    "game_02",
+    "game_03",
+    "game_04",
+    "game_05",
+    "game_06",
+    "game_07",
+    "game_08",
+    "game_09",
+    "game_10",
+    "game_11",
+    "game_13",
+    "game_14",
+    "game_15",
+    "game_16",
+    "game_17",
+    "game_18",
+    "game_19",
+    "game_20"
+  ],
+  "training_claim_observation_count": 249,
+  "guided_sampler": {
+    "temperature": 3.0,
+    "uniform_mix": 0.15
+  },
+  "uniform": {
+    "candidate_count": 260,
+    "exact_initial_role_assignment_included": false,
+    "exact_roles_and_drunk_beliefs_included": false,
+    "mean_true_role_seat_coverage": 1.0,
+    "true_role_seat_coverage": {
+      "1": true,
+      "2": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "6": true,
+      "7": true,
+      "8": true,
+      "9": true
+    },
+    "mean_true_alignment_seat_coverage": 1.0,
+    "true_alignment_seat_coverage": {
+      "1": true,
+      "2": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "6": true,
+      "7": true,
+      "8": true,
+      "9": true
+    },
+    "true_evil_seat_count": 2,
+    "true_evil_seat_candidate_coverage": 1.0,
+    "true_good_seat_candidate_coverage": 1.0,
+    "top_candidate_id": "candidate_203",
+    "top_candidate_score": -40.39516706841596,
+    "top_role_accuracy": 0.1111111111111111,
+    "top_alignment_accuracy": 0.7777777777777778,
+    "top_role_correct_by_seat": {
+      "1": false,
+      "2": false,
+      "3": false,
+      "4": false,
+      "5": false,
+      "6": true,
+      "7": false,
+      "8": false,
+      "9": false
+    },
+    "top_alignment_correct_by_seat": {
+      "1": true,
+      "2": true,
+      "3": true,
+      "4": false,
+      "5": true,
+      "6": true,
+      "7": true,
+      "8": false,
+      "9": true
+    },
+    "top_candidate_roles": {
+      "1": "Washerwoman",
+      "2": "Virgin",
+      "3": "Chef",
+      "4": "Spy",
+      "5": "Drunk",
+      "6": "Imp",
+      "7": "Fortune Teller",
+      "8": "Undertaker",
+      "9": "Butler"
+    },
+    "true_roles": {
+      "1": "Slayer",
+      "2": "Monk",
+      "3": "Washerwoman",
+      "4": "Chef",
+      "5": "Saint",
+      "6": "Imp",
+      "7": "Drunk",
+      "8": "Poisoner",
+      "9": "Undertaker"
+    },
+    "true_drunk_beliefs": {
+      "7": "Virgin"
+    }
+  },
+  "guided": {
+    "candidate_count": 260,
+    "exact_initial_role_assignment_included": false,
+    "exact_roles_and_drunk_beliefs_included": false,
+    "mean_true_role_seat_coverage": 1.0,
+    "true_role_seat_coverage": {
+      "1": true,
+      "2": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "6": true,
+      "7": true,
+      "8": true,
+      "9": true
+    },
+    "mean_true_alignment_seat_coverage": 1.0,
+    "true_alignment_seat_coverage": {
+      "1": true,
+      "2": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "6": true,
+      "7": true,
+      "8": true,
+      "9": true
+    },
+    "true_evil_seat_count": 2,
+    "true_evil_seat_candidate_coverage": 1.0,
+    "true_good_seat_candidate_coverage": 1.0,
+    "top_candidate_id": "guided_00071",
+    "top_candidate_score": -34.55378201736399,
+    "top_role_accuracy": 0.0,
+    "top_alignment_accuracy": 0.5555555555555556,
+    "top_role_correct_by_seat": {
+      "1": false,
+      "2": false,
+      "3": false,
+      "4": false,
+      "5": false,
+      "6": false,
+      "7": false,
+      "8": false,
+      "9": false
+    },
+    "top_alignment_correct_by_seat": {
+      "1": false,
+      "2": true,
+      "3": true,
+      "4": false,
+      "5": true,
+      "6": false,
+      "7": true,
+      "8": false,
+      "9": true
+    },
+    "top_candidate_roles": {
+      "1": "Imp",
+      "2": "Soldier",
+      "3": "Investigator",
+      "4": "Poisoner",
+      "5": "Drunk",
+      "6": "Empath",
+      "7": "Virgin",
+      "8": "Mayor",
+      "9": "Recluse"
+    },
+    "true_roles": {
+      "1": "Slayer",
+      "2": "Monk",
+      "3": "Washerwoman",
+      "4": "Chef",
+      "5": "Saint",
+      "6": "Imp",
+      "7": "Drunk",
+      "8": "Poisoner",
+      "9": "Undertaker"
+    },
+    "true_drunk_beliefs": {
+      "7": "Virgin"
+    }
+  }
+}

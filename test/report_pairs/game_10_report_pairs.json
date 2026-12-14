@@ -1,0 +1,295 @@
+{
+  "schema_version": 1,
+  "game_id": "game_10",
+  "source": "training/scoring only; contains answer-key information",
+  "counts": {
+    "public_report_items": 5,
+    "matched": 1,
+    "ambiguous": 2,
+    "unmatched": 2
+  },
+  "matched": [
+    {
+      "event_id": 6,
+      "round_number": 1,
+      "phase": "day",
+      "event_kind": "information_claim",
+      "actor": 1,
+      "source_player": null,
+      "ability": "Washerwoman",
+      "report_index": null,
+      "explicit_night_number": null,
+      "reported_result": {
+        "players": [
+          2,
+          5
+        ],
+        "character": "Undertaker"
+      },
+      "subject_player": 1,
+      "status": "matched",
+      "matched_night": 1,
+      "hidden_record_source": "first_night_information",
+      "hidden_record_key": "washerwoman",
+      "received_result": {
+        "character": "Undertaker"
+      },
+      "received_result_poisoned": false,
+      "comparison": {
+        "status": "partial_match",
+        "reason": "Compared fields match, but some public fields are absent from the answer-key record.",
+        "matching_fields": [
+          "character"
+        ],
+        "conflicting_fields": [],
+        "reported_fields_missing_from_answer_key": [
+          "players"
+        ],
+        "answer_key_fields_not_reported": []
+      },
+      "diagnostics": {
+        "reporter_actual_role_at_event": "Washerwoman",
+        "reporter_believed_character": null,
+        "claimed_ability": "Washerwoman",
+        "ability_role_status": "matches_actual_role",
+        "receipt_content_status": "matches_reporter_receipt",
+        "matches_reporter_receipts": [
+          {
+            "player": 1,
+            "ability": "Washerwoman",
+            "night_number": 1,
+            "comparison_status": "partial_match",
+            "matching_fields": [
+              "character"
+            ]
+          }
+        ],
+        "matches_other_players_receipts": [],
+        "fabrication_assessment": "content_matches_reporter_receipt",
+        "fabrication_assessment_is_heuristic": true
+      }
+    }
+  ],
+  "ambiguous": [
+    {
+      "event_id": 3,
+      "round_number": 1,
+      "phase": "day",
+      "event_kind": "information_claim",
+      "actor": 3,
+      "source_player": null,
+      "ability": "Fortune Teller",
+      "report_index": null,
+      "explicit_night_number": null,
+      "reported_result": {
+        "players": [
+          4,
+          5
+        ],
+        "demon_detected": true
+      },
+      "subject_player": 3,
+      "status": "ambiguous",
+      "reason": "Multiple answer-key nights match this player and ability, but the public report does not identify which night it refers to.",
+      "candidate_nights": [
+        1,
+        2
+      ],
+      "candidate_records": [
+        {
+          "player": 3,
+          "ability": "Fortune Teller",
+          "night_number": 1,
+          "source_record": "first_night_information",
+          "record_key": "fortune_teller",
+          "information_given": {
+            "demon_detected": true
+          },
+          "poisoned": false
+        },
+        {
+          "player": 3,
+          "ability": "Fortune Teller",
+          "night_number": 2,
+          "source_record": "night_actions",
+          "record_key": "fortune_teller",
+          "information_given": {
+            "demon_detected": true
+          },
+          "poisoned": false
+        }
+      ],
+      "diagnostics": {
+        "reporter_actual_role_at_event": "Fortune Teller",
+        "reporter_believed_character": null,
+        "claimed_ability": "Fortune Teller",
+        "ability_role_status": "matches_actual_role",
+        "receipt_content_status": "matches_reporter_receipt",
+        "matches_reporter_receipts": [
+          {
+            "player": 3,
+            "ability": "Fortune Teller",
+            "night_number": 1,
+            "comparison_status": "partial_match",
+            "matching_fields": [
+              "demon_detected"
+            ]
+          },
+          {
+            "player": 3,
+            "ability": "Fortune Teller",
+            "night_number": 2,
+            "comparison_status": "partial_match",
+            "matching_fields": [
+              "demon_detected"
+            ]
+          }
+        ],
+        "matches_other_players_receipts": [],
+        "fabrication_assessment": "content_matches_reporter_receipt",
+        "fabrication_assessment_is_heuristic": true
+      }
+    },
+    {
+      "event_id": 18,
+      "round_number": 2,
+      "phase": "day",
+      "event_kind": "information_claim",
+      "actor": 3,
+      "source_player": null,
+      "ability": "Fortune Teller",
+      "report_index": null,
+      "explicit_night_number": null,
+      "reported_result": {
+        "players": [
+          3,
+          4
+        ],
+        "demon_detected": true
+      },
+      "subject_player": 3,
+      "status": "ambiguous",
+      "reason": "Multiple answer-key nights match this player and ability, but the public report does not identify which night it refers to.",
+      "candidate_nights": [
+        1,
+        2
+      ],
+      "candidate_records": [
+        {
+          "player": 3,
+          "ability": "Fortune Teller",
+          "night_number": 1,
+          "source_record": "first_night_information",
+          "record_key": "fortune_teller",
+          "information_given": {
+            "demon_detected": true
+          },
+          "poisoned": false
+        },
+        {
+          "player": 3,
+          "ability": "Fortune Teller",
+          "night_number": 2,
+          "source_record": "night_actions",
+          "record_key": "fortune_teller",
+          "information_given": {
+            "demon_detected": true
+          },
+          "poisoned": false
+        }
+      ],
+      "diagnostics": {
+        "reporter_actual_role_at_event": "Fortune Teller",
+        "reporter_believed_character": null,
+        "claimed_ability": "Fortune Teller",
+        "ability_role_status": "matches_actual_role",
+        "receipt_content_status": "matches_reporter_receipt",
+        "matches_reporter_receipts": [
+          {
+            "player": 3,
+            "ability": "Fortune Teller",
+            "night_number": 1,
+            "comparison_status": "partial_match",
+            "matching_fields": [
+              "demon_detected"
+            ]
+          },
+          {
+            "player": 3,
+            "ability": "Fortune Teller",
+            "night_number": 2,
+            "comparison_status": "partial_match",
+            "matching_fields": [
+              "demon_detected"
+            ]
+          }
+        ],
+        "matches_other_players_receipts": [],
+        "fabrication_assessment": "content_matches_reporter_receipt",
+        "fabrication_assessment_is_heuristic": true
+      }
+    }
+  ],
+  "unmatched": [
+    {
+      "event_id": 4,
+      "round_number": 1,
+      "phase": "day",
+      "event_kind": "information_claim",
+      "actor": 2,
+      "source_player": null,
+      "ability": "Investigator",
+      "report_index": null,
+      "explicit_night_number": null,
+      "reported_result": {
+        "players": [
+          1,
+          3
+        ],
+        "minion_character": "Spy"
+      },
+      "subject_player": 2,
+      "status": "unmatched",
+      "reason": "No answer-key information record matched this player, ability, and any explicit night.",
+      "diagnostics": {
+        "reporter_actual_role_at_event": "Poisoner",
+        "reporter_believed_character": null,
+        "claimed_ability": "Investigator",
+        "ability_role_status": "does_not_match_actual_role",
+        "receipt_content_status": "no_receipt_match_found",
+        "matches_reporter_receipts": [],
+        "matches_other_players_receipts": [],
+        "fabrication_assessment": "possible_bluff_or_fabrication",
+        "fabrication_assessment_is_heuristic": true
+      }
+    },
+    {
+      "event_id": 17,
+      "round_number": 2,
+      "phase": "day",
+      "event_kind": "information_claim",
+      "actor": 6,
+      "source_player": null,
+      "ability": "Monk",
+      "report_index": null,
+      "explicit_night_number": null,
+      "reported_result": {
+        "protected_player": 1
+      },
+      "subject_player": 6,
+      "status": "unmatched",
+      "reason": "No answer-key information record matched this player, ability, and any explicit night.",
+      "diagnostics": {
+        "reporter_actual_role_at_event": "Drunk",
+        "reporter_believed_character": "Monk",
+        "claimed_ability": "Monk",
+        "ability_role_status": "matches_drunk_belief",
+        "receipt_content_status": "no_receipt_match_found",
+        "matches_reporter_receipts": [],
+        "matches_other_players_receipts": [],
+        "fabrication_assessment": "unverified_no_match_found",
+        "fabrication_assessment_is_heuristic": true
+      }
+    }
+  ]
+}

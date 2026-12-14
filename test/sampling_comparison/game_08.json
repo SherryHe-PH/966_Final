@@ -1,0 +1,183 @@
+{
+  "held_out_game_id": "game_08",
+  "training_game_ids": [
+    "game_01",
+    "game_02",
+    "game_03",
+    "game_04",
+    "game_05",
+    "game_06",
+    "game_07",
+    "game_09",
+    "game_10",
+    "game_11",
+    "game_12",
+    "game_13",
+    "game_14",
+    "game_15",
+    "game_16",
+    "game_17",
+    "game_18",
+    "game_19",
+    "game_20"
+  ],
+  "training_claim_observation_count": 247,
+  "guided_sampler": {
+    "temperature": 3.0,
+    "uniform_mix": 0.15
+  },
+  "uniform": {
+    "candidate_count": 260,
+    "exact_initial_role_assignment_included": false,
+    "exact_roles_and_drunk_beliefs_included": false,
+    "mean_true_role_seat_coverage": 1.0,
+    "true_role_seat_coverage": {
+      "1": true,
+      "2": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "6": true,
+      "7": true,
+      "8": true
+    },
+    "mean_true_alignment_seat_coverage": 1.0,
+    "true_alignment_seat_coverage": {
+      "1": true,
+      "2": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "6": true,
+      "7": true,
+      "8": true
+    },
+    "true_evil_seat_count": 2,
+    "true_evil_seat_candidate_coverage": 1.0,
+    "true_good_seat_candidate_coverage": 1.0,
+    "top_candidate_id": "candidate_258",
+    "top_candidate_score": -55.38819010743125,
+    "top_role_accuracy": 0.375,
+    "top_alignment_accuracy": 0.5,
+    "top_role_correct_by_seat": {
+      "1": true,
+      "2": true,
+      "3": false,
+      "4": false,
+      "5": true,
+      "6": false,
+      "7": false,
+      "8": false
+    },
+    "top_alignment_correct_by_seat": {
+      "1": true,
+      "2": true,
+      "3": false,
+      "4": true,
+      "5": true,
+      "6": false,
+      "7": false,
+      "8": false
+    },
+    "top_candidate_roles": {
+      "1": "Undertaker",
+      "2": "Drunk",
+      "3": "Imp",
+      "4": "Fortune Teller",
+      "5": "Virgin",
+      "6": "Baron",
+      "7": "Saint",
+      "8": "Recluse"
+    },
+    "true_roles": {
+      "1": "Undertaker",
+      "2": "Drunk",
+      "3": "Mayor",
+      "4": "Slayer",
+      "5": "Virgin",
+      "6": "Monk",
+      "7": "Imp",
+      "8": "Scarlet Woman"
+    },
+    "true_drunk_beliefs": {
+      "2": "Chef"
+    }
+  },
+  "guided": {
+    "candidate_count": 260,
+    "exact_initial_role_assignment_included": false,
+    "exact_roles_and_drunk_beliefs_included": false,
+    "mean_true_role_seat_coverage": 1.0,
+    "true_role_seat_coverage": {
+      "1": true,
+      "2": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "6": true,
+      "7": true,
+      "8": true
+    },
+    "mean_true_alignment_seat_coverage": 1.0,
+    "true_alignment_seat_coverage": {
+      "1": true,
+      "2": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "6": true,
+      "7": true,
+      "8": true
+    },
+    "true_evil_seat_count": 2,
+    "true_evil_seat_candidate_coverage": 1.0,
+    "true_good_seat_candidate_coverage": 1.0,
+    "top_candidate_id": "guided_00193",
+    "top_candidate_score": -54.06129728249144,
+    "top_role_accuracy": 0.25,
+    "top_alignment_accuracy": 0.5,
+    "top_role_correct_by_seat": {
+      "1": true,
+      "2": false,
+      "3": false,
+      "4": false,
+      "5": true,
+      "6": false,
+      "7": false,
+      "8": false
+    },
+    "top_alignment_correct_by_seat": {
+      "1": true,
+      "2": false,
+      "3": false,
+      "4": true,
+      "5": true,
+      "6": true,
+      "7": false,
+      "8": false
+    },
+    "top_candidate_roles": {
+      "1": "Undertaker",
+      "2": "Spy",
+      "3": "Imp",
+      "4": "Soldier",
+      "5": "Virgin",
+      "6": "Chef",
+      "7": "Ravenkeeper",
+      "8": "Butler"
+    },
+    "true_roles": {
+      "1": "Undertaker",
+      "2": "Drunk",
+      "3": "Mayor",
+      "4": "Slayer",
+      "5": "Virgin",
+      "6": "Monk",
+      "7": "Imp",
+      "8": "Scarlet Woman"
+    },
+    "true_drunk_beliefs": {
+      "2": "Chef"
+    }
+  }
+}

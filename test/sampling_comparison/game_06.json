@@ -1,0 +1,179 @@
+{
+  "held_out_game_id": "game_06",
+  "training_game_ids": [
+    "game_01",
+    "game_02",
+    "game_03",
+    "game_04",
+    "game_05",
+    "game_07",
+    "game_08",
+    "game_09",
+    "game_10",
+    "game_11",
+    "game_12",
+    "game_13",
+    "game_14",
+    "game_15",
+    "game_16",
+    "game_17",
+    "game_18",
+    "game_19",
+    "game_20"
+  ],
+  "training_claim_observation_count": 249,
+  "guided_sampler": {
+    "temperature": 3.0,
+    "uniform_mix": 0.15
+  },
+  "uniform": {
+    "candidate_count": 260,
+    "exact_initial_role_assignment_included": false,
+    "exact_roles_and_drunk_beliefs_included": false,
+    "mean_true_role_seat_coverage": 1.0,
+    "true_role_seat_coverage": {
+      "1": true,
+      "2": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "6": true,
+      "7": true,
+      "8": true
+    },
+    "mean_true_alignment_seat_coverage": 1.0,
+    "true_alignment_seat_coverage": {
+      "1": true,
+      "2": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "6": true,
+      "7": true,
+      "8": true
+    },
+    "true_evil_seat_count": 2,
+    "true_evil_seat_candidate_coverage": 1.0,
+    "true_good_seat_candidate_coverage": 1.0,
+    "top_candidate_id": "candidate_153",
+    "top_candidate_score": -30.428685401047154,
+    "top_role_accuracy": 0.0,
+    "top_alignment_accuracy": 0.5,
+    "top_role_correct_by_seat": {
+      "1": false,
+      "2": false,
+      "3": false,
+      "4": false,
+      "5": false,
+      "6": false,
+      "7": false,
+      "8": false
+    },
+    "top_alignment_correct_by_seat": {
+      "1": true,
+      "2": false,
+      "3": false,
+      "4": false,
+      "5": true,
+      "6": true,
+      "7": true,
+      "8": false
+    },
+    "top_candidate_roles": {
+      "1": "Mayor",
+      "2": "Empath",
+      "3": "Scarlet Woman",
+      "4": "Saint",
+      "5": "Virgin",
+      "6": "Washerwoman",
+      "7": "Soldier",
+      "8": "Imp"
+    },
+    "true_roles": {
+      "1": "Washerwoman",
+      "2": "Poisoner",
+      "3": "Empath",
+      "4": "Imp",
+      "5": "Recluse",
+      "6": "Slayer",
+      "7": "Librarian",
+      "8": "Fortune Teller"
+    },
+    "true_drunk_beliefs": {}
+  },
+  "guided": {
+    "candidate_count": 260,
+    "exact_initial_role_assignment_included": false,
+    "exact_roles_and_drunk_beliefs_included": false,
+    "mean_true_role_seat_coverage": 1.0,
+    "true_role_seat_coverage": {
+      "1": true,
+      "2": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "6": true,
+      "7": true,
+      "8": true
+    },
+    "mean_true_alignment_seat_coverage": 1.0,
+    "true_alignment_seat_coverage": {
+      "1": true,
+      "2": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "6": true,
+      "7": true,
+      "8": true
+    },
+    "true_evil_seat_count": 2,
+    "true_evil_seat_candidate_coverage": 1.0,
+    "true_good_seat_candidate_coverage": 1.0,
+    "top_candidate_id": "guided_00231",
+    "top_candidate_score": -22.080710548035782,
+    "top_role_accuracy": 0.125,
+    "top_alignment_accuracy": 0.5,
+    "top_role_correct_by_seat": {
+      "1": true,
+      "2": false,
+      "3": false,
+      "4": false,
+      "5": false,
+      "6": false,
+      "7": false,
+      "8": false
+    },
+    "top_alignment_correct_by_seat": {
+      "1": true,
+      "2": false,
+      "3": false,
+      "4": false,
+      "5": false,
+      "6": true,
+      "7": true,
+      "8": true
+    },
+    "top_candidate_roles": {
+      "1": "Washerwoman",
+      "2": "Empath",
+      "3": "Imp",
+      "4": "Saint",
+      "5": "Poisoner",
+      "6": "Investigator",
+      "7": "Ravenkeeper",
+      "8": "Librarian"
+    },
+    "true_roles": {
+      "1": "Washerwoman",
+      "2": "Poisoner",
+      "3": "Empath",
+      "4": "Imp",
+      "5": "Recluse",
+      "6": "Slayer",
+      "7": "Librarian",
+      "8": "Fortune Teller"
+    },
+    "true_drunk_beliefs": {}
+  }
+}

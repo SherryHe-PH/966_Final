@@ -1,0 +1,165 @@
+{
+  "held_out_game_id": "game_15",
+  "training_game_ids": [
+    "game_01",
+    "game_02",
+    "game_03",
+    "game_04",
+    "game_05",
+    "game_06",
+    "game_07",
+    "game_08",
+    "game_09",
+    "game_10",
+    "game_11",
+    "game_12",
+    "game_13",
+    "game_14",
+    "game_16",
+    "game_17",
+    "game_18",
+    "game_19",
+    "game_20"
+  ],
+  "training_claim_observation_count": 243,
+  "training_last_claim_group_rates": {
+    "good_non_drunk": 0.9215686274509803,
+    "evil": 0.04081632653061224,
+    "drunk": 0.8235294117647058
+  },
+  "candidate_count": 1000,
+  "comparison": {
+    "full_claim_sequence": {
+      "candidate_id": "candidate_327",
+      "score": -79.94444986293355,
+      "alignment_accuracy": 0.75,
+      "exact_role_accuracy": 0.25,
+      "custom_score": {
+        "total": 9,
+        "outsider_count_points": 2,
+        "minion_type_points": 2,
+        "evil_identity_points": 2,
+        "evil_specific_role_points": 2,
+        "demon_bonus_points": 0,
+        "good_specific_role_points": 1
+      },
+      "roles": {
+        "1": "Drunk",
+        "2": "Saint",
+        "3": "Imp",
+        "4": "Mayor",
+        "5": "Baron",
+        "6": "Fortune Teller",
+        "7": "Investigator",
+        "8": "Recluse"
+      }
+    },
+    "last_claim_likelihood": {
+      "candidate_id": "candidate_327",
+      "score": -7.1540430844409135,
+      "alignment_accuracy": 0.75,
+      "exact_role_accuracy": 0.25,
+      "custom_score": {
+        "total": 9,
+        "outsider_count_points": 2,
+        "minion_type_points": 2,
+        "evil_identity_points": 2,
+        "evil_specific_role_points": 2,
+        "demon_bonus_points": 0,
+        "good_specific_role_points": 1
+      },
+      "roles": {
+        "1": "Drunk",
+        "2": "Saint",
+        "3": "Imp",
+        "4": "Mayor",
+        "5": "Baron",
+        "6": "Fortune Teller",
+        "7": "Investigator",
+        "8": "Recluse"
+      }
+    }
+  },
+  "last_claim_top_player_details": {
+    "8": {
+      "status": "scored",
+      "candidate_role": "Recluse",
+      "claim_role": "Recluse",
+      "role_used_for_match": "Recluse",
+      "group": "good_non_drunk",
+      "matched": true,
+      "log_likelihood": -0.08167803101426724,
+      "event_id": 31
+    },
+    "6": {
+      "status": "scored",
+      "candidate_role": "Fortune Teller",
+      "claim_role": "Fortune Teller",
+      "role_used_for_match": "Fortune Teller",
+      "group": "good_non_drunk",
+      "matched": true,
+      "log_likelihood": -0.08167803101426724,
+      "event_id": 16
+    },
+    "2": {
+      "status": "scored",
+      "candidate_role": "Saint",
+      "claim_role": "Saint",
+      "role_used_for_match": "Saint",
+      "group": "good_non_drunk",
+      "matched": true,
+      "log_likelihood": -0.08167803101426724,
+      "event_id": 35
+    },
+    "3": {
+      "status": "scored",
+      "candidate_role": "Imp",
+      "claim_role": "Saint",
+      "role_used_for_match": "Imp",
+      "group": "evil",
+      "matched": false,
+      "log_likelihood": -0.041672696400568074,
+      "event_id": 47
+    },
+    "1": {
+      "status": "scored",
+      "candidate_role": "Drunk",
+      "claim_role": "Undertaker",
+      "role_used_for_match": "Slayer",
+      "group": "drunk",
+      "matched": false,
+      "log_likelihood": -1.7346010553881062,
+      "event_id": 48
+    },
+    "4": {
+      "status": "scored",
+      "candidate_role": "Mayor",
+      "claim_role": "Monk",
+      "role_used_for_match": "Mayor",
+      "group": "good_non_drunk",
+      "matched": false,
+      "log_likelihood": -2.5455312716044345,
+      "event_id": 28
+    },
+    "5": {
+      "status": "scored",
+      "candidate_role": "Baron",
+      "claim_role": "Saint",
+      "role_used_for_match": "Baron",
+      "group": "evil",
+      "matched": false,
+      "log_likelihood": -0.041672696400568074,
+      "event_id": 36
+    },
+    "7": {
+      "status": "scored",
+      "candidate_role": "Investigator",
+      "claim_role": "Undertaker",
+      "role_used_for_match": "Investigator",
+      "group": "good_non_drunk",
+      "matched": false,
+      "log_likelihood": -2.5455312716044345,
+      "event_id": 39
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "description": "Pooled descriptive statistic over all games. Rows are players with at least two direct role assertions; reported_claim events are tracked separately and are not treated as self-claims.",
+  "groups": {
+    "good_non_drunk": {
+      "eligible": 36,
+      "matches_actual_role": 31,
+      "externally_reported_before_last_claim": 4,
+      "actual_role_match_rate": 0.8611111111111112,
+      "drunk_belief_match_rate": null
+    },
+    "evil": {
+      "eligible": 12,
+      "matches_actual_role": 0,
+      "externally_reported_before_last_claim": 0,
+      "actual_role_match_rate": 0.0,
+      "drunk_belief_match_rate": null
+    },
+    "drunk": {
+      "eligible": 3,
+      "matches_actual_role": 0,
+      "matches_believed_character": 2,
+      "externally_reported_before_last_claim": 1,
+      "actual_role_match_rate": 0.0,
+      "drunk_belief_match_rate": 0.6666666666666666
+    }
+  },
+  "exclusion_counts": {
+    "fewer_than_2_direct_claims_role_reported": 16,
+    "fewer_than_2_direct_claims": 122
+  }
+}

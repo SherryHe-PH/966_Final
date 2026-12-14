@@ -1,0 +1,166 @@
+{
+  "game_id": "game_16",
+  "purpose": "answer-key-world checker audit only; not inference",
+  "setup_validation": "Valid Trouble Brewing setup.",
+  "poison_targets_used": {
+    "1": 3,
+    "2": 1,
+    "3": 4,
+    "4": 4
+  },
+  "checked_report_count": 13,
+  "status_counts": {
+    "consistent": 1,
+    "inconsistent": 0,
+    "unknown": 12
+  },
+  "inconsistent_reports": [],
+  "results": [
+    {
+      "status": "unknown",
+      "event_id": 1,
+      "reporter": 2,
+      "ability": "Fortune Teller",
+      "reported_value": 0,
+      "information_night": 1,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Ravenkeeper, not Fortune Teller; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 3,
+      "reporter": 3,
+      "ability": "Investigator",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [],
+      "reason": "Investigator report has unknown character 'Minion'."
+    },
+    {
+      "status": "unknown",
+      "event_id": 5,
+      "reporter": 7,
+      "ability": "Imp",
+      "reported_value": null,
+      "information_night": null,
+      "attribution_method": null,
+      "possible_values": [],
+      "reason": "No automatic timing rule for Imp."
+    },
+    {
+      "status": "unknown",
+      "event_id": 8,
+      "reporter": 5,
+      "ability": "Empath",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Imp, not Empath; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 10,
+      "reporter": 3,
+      "ability": "Slayer",
+      "reported_value": null,
+      "information_night": null,
+      "attribution_method": null,
+      "possible_values": [],
+      "reason": "No automatic timing rule for Slayer."
+    },
+    {
+      "status": "consistent",
+      "event_id": 19,
+      "reporter": 1,
+      "ability": "Fortune Teller",
+      "reported_value": 0,
+      "information_night": 1,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [
+        0,
+        1
+      ],
+      "reason": "Reported value 0 is possible. Information attributed to night 1 using ordered_same_ability_reports. Poisoner targeted seat 3, not reporter 1, on night 1."
+    },
+    {
+      "status": "unknown",
+      "event_id": 20,
+      "reporter": 1,
+      "ability": "Fortune Teller",
+      "reported_value": 0,
+      "information_night": 2,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "The ability owner was poisoned on the information night, so the result may be false. Reporter was targeted on information night 2."
+    },
+    {
+      "status": "unknown",
+      "event_id": 21,
+      "reporter": 5,
+      "ability": "Empath",
+      "reported_value": 2,
+      "information_night": 2,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Imp, not Empath; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 23,
+      "reporter": 7,
+      "ability": "Librarian",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Poisoner, not Librarian; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 24,
+      "reporter": 3,
+      "ability": "Investigator",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [],
+      "reason": "The ability owner was poisoned on the information night, so the result may be false. Reporter was targeted on information night 1."
+    },
+    {
+      "status": "unknown",
+      "event_id": 34,
+      "reporter": 5,
+      "ability": "Empath",
+      "reported_value": 2,
+      "information_night": 3,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Imp, not Empath; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 38,
+      "reporter": 3,
+      "ability": "Ravenkeeper",
+      "reported_value": null,
+      "information_night": 4,
+      "attribution_method": "ravenkeeper_night_death",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Investigator, not Ravenkeeper; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 39,
+      "reporter": 5,
+      "ability": "Empath",
+      "reported_value": 2,
+      "information_night": 4,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Imp, not Empath; this may be a bluff."
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "held_out_game_id": "game_03",
+  "training_game_ids": [
+    "game_01",
+    "game_02",
+    "game_04",
+    "game_05",
+    "game_06",
+    "game_07",
+    "game_08",
+    "game_09",
+    "game_10",
+    "game_11",
+    "game_12",
+    "game_13",
+    "game_14",
+    "game_15",
+    "game_16",
+    "game_17",
+    "game_18",
+    "game_19",
+    "game_20"
+  ],
+  "training_claim_observation_count": 244,
+  "training_last_claim_group_rates": {
+    "good_non_drunk": 0.9223300970873787,
+    "evil": 0.04081632653061224,
+    "drunk": 0.8125
+  },
+  "candidate_count": 1000,
+  "comparison": {
+    "full_claim_sequence": {
+      "candidate_id": "candidate_408",
+      "score": -63.896337924702934,
+      "alignment_accuracy": 0.75,
+      "exact_role_accuracy": 0.25,
+      "custom_score": {
+        "total": 6,
+        "outsider_count_points": 2,
+        "minion_type_points": 0,
+        "evil_identity_points": 2,
+        "evil_specific_role_points": 0,
+        "demon_bonus_points": 0,
+        "good_specific_role_points": 2
+      },
+      "roles": {
+        "1": "Drunk",
+        "2": "Mayor",
+        "3": "Spy",
+        "4": "Undertaker",
+        "5": "Chef",
+        "6": "Librarian",
+        "7": "Empath",
+        "8": "Imp"
+      }
+    },
+    "last_claim_likelihood": {
+      "candidate_id": "candidate_741",
+      "score": -7.991764022337821,
+      "alignment_accuracy": 0.5,
+      "exact_role_accuracy": 0.25,
+      "custom_score": {
+        "total": 4,
+        "outsider_count_points": 2,
+        "minion_type_points": 0,
+        "evil_identity_points": 0,
+        "evil_specific_role_points": 0,
+        "demon_bonus_points": 0,
+        "good_specific_role_points": 2
+      },
+      "roles": {
+        "1": "Butler",
+        "2": "Virgin",
+        "3": "Poisoner",
+        "4": "Undertaker",
+        "5": "Fortune Teller",
+        "6": "Slayer",
+        "7": "Imp",
+        "8": "Soldier"
+      }
+    }
+  },
+  "last_claim_top_player_details": {
+    "3": {
+      "status": "scored",
+      "candidate_role": "Poisoner",
+      "claim_role": "Slayer",
+      "role_used_for_match": "Poisoner",
+      "group": "evil",
+      "matched": false,
+      "log_likelihood": -0.041672696400568074,
+      "event_id": 7
+    },
+    "8": {
+      "status": "scored",
+      "candidate_role": "Soldier",
+      "claim_role": "Empath",
+      "role_used_for_match": "Soldier",
+      "group": "good_non_drunk",
+      "matched": false,
+      "log_likelihood": -2.5552874465498,
+      "event_id": 20
+    },
+    "7": {
+      "status": "scored",
+      "candidate_role": "Imp",
+      "claim_role": "Slayer",
+      "role_used_for_match": "Imp",
+      "group": "evil",
+      "matched": false,
+      "log_likelihood": -0.041672696400568074,
+      "event_id": 22
+    },
+    "5": {
+      "status": "scored",
+      "candidate_role": "Fortune Teller",
+      "claim_role": "Fortune Teller",
+      "role_used_for_match": "Fortune Teller",
+      "group": "good_non_drunk",
+      "matched": true,
+      "log_likelihood": -0.0808520966290949,
+      "event_id": 48
+    },
+    "6": {
+      "status": "scored",
+      "candidate_role": "Slayer",
+      "claim_role": "Slayer",
+      "role_used_for_match": "Slayer",
+      "group": "good_non_drunk",
+      "matched": true,
+      "log_likelihood": -0.0808520966290949,
+      "event_id": 11
+    },
+    "2": {
+      "status": "scored",
+      "candidate_role": "Virgin",
+      "claim_role": "Ravenkeeper",
+      "role_used_for_match": "Virgin",
+      "group": "good_non_drunk",
+      "matched": false,
+      "log_likelihood": -2.5552874465498,
+      "event_id": 47
+    },
+    "1": {
+      "status": "scored",
+      "candidate_role": "Butler",
+      "claim_role": "Virgin",
+      "role_used_for_match": "Butler",
+      "group": "good_non_drunk",
+      "matched": false,
+      "log_likelihood": -2.5552874465498,
+      "event_id": 33
+    },
+    "4": {
+      "status": "scored",
+      "candidate_role": "Undertaker",
+      "claim_role": "Undertaker",
+      "role_used_for_match": "Undertaker",
+      "group": "good_non_drunk",
+      "matched": true,
+      "log_likelihood": -0.0808520966290949,
+      "event_id": 34
+    }
+  }
+}

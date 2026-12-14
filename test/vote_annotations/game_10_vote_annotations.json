@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "game_id": "game_10",
+  "source": "automatically inferred; training/scoring only",
+  "assumptions": [
+    "data.voters is the complete list of yes-voters",
+    "absence from data.voters means abstention",
+    "abstaining does not spend a dead player's vote token",
+    "Butler eligibility requires the recorded Master to vote yes"
+  ],
+  "votes": [
+    {
+      "event_id": 11,
+      "round_number": 1,
+      "nominee": 2,
+      "yes_voters": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "known_eligible_voters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "uncertain_eligibility": [],
+      "known_ineligible_voters": [],
+      "invalid_yes_voters": [],
+      "valid_for_training": true,
+      "warnings": []
+    },
+    {
+      "event_id": 13,
+      "round_number": 1,
+      "nominee": 5,
+      "yes_voters": [
+        3,
+        4
+      ],
+      "known_eligible_voters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "uncertain_eligibility": [],
+      "known_ineligible_voters": [],
+      "invalid_yes_voters": [],
+      "valid_for_training": true,
+      "warnings": []
+    },
+    {
+      "event_id": 20,
+      "round_number": 2,
+      "nominee": 4,
+      "yes_voters": [
+        3,
+        5
+      ],
+      "known_eligible_voters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "uncertain_eligibility": [],
+      "known_ineligible_voters": [],
+      "invalid_yes_voters": [],
+      "valid_for_training": true,
+      "warnings": []
+    }
+  ],
+  "warnings": []
+}

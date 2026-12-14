@@ -1,0 +1,165 @@
+{
+  "held_out_game_id": "game_17",
+  "training_game_ids": [
+    "game_01",
+    "game_02",
+    "game_03",
+    "game_04",
+    "game_05",
+    "game_06",
+    "game_07",
+    "game_08",
+    "game_09",
+    "game_10",
+    "game_11",
+    "game_12",
+    "game_13",
+    "game_14",
+    "game_15",
+    "game_16",
+    "game_18",
+    "game_19",
+    "game_20"
+  ],
+  "training_claim_observation_count": 247,
+  "training_last_claim_group_rates": {
+    "good_non_drunk": 0.9029126213592233,
+    "evil": 0.04081632653061224,
+    "drunk": 0.8125
+  },
+  "candidate_count": 1000,
+  "comparison": {
+    "full_claim_sequence": {
+      "candidate_id": "candidate_976",
+      "score": -51.00130397424827,
+      "alignment_accuracy": 0.75,
+      "exact_role_accuracy": 0.125,
+      "custom_score": {
+        "total": 7,
+        "outsider_count_points": 2,
+        "minion_type_points": 2,
+        "evil_identity_points": 2,
+        "evil_specific_role_points": 0,
+        "demon_bonus_points": 0,
+        "good_specific_role_points": 1
+      },
+      "roles": {
+        "1": "Fortune Teller",
+        "2": "Butler",
+        "3": "Ravenkeeper",
+        "4": "Imp",
+        "5": "Baron",
+        "6": "Saint",
+        "7": "Undertaker",
+        "8": "Drunk"
+      }
+    },
+    "last_claim_likelihood": {
+      "candidate_id": "candidate_143",
+      "score": -7.3861655637370465,
+      "alignment_accuracy": 0.75,
+      "exact_role_accuracy": 0.25,
+      "custom_score": {
+        "total": 4,
+        "outsider_count_points": 0,
+        "minion_type_points": 0,
+        "evil_identity_points": 2,
+        "evil_specific_role_points": 0,
+        "demon_bonus_points": 0,
+        "good_specific_role_points": 2
+      },
+      "roles": {
+        "1": "Mayor",
+        "2": "Washerwoman",
+        "3": "Ravenkeeper",
+        "4": "Virgin",
+        "5": "Spy",
+        "6": "Chef",
+        "7": "Recluse",
+        "8": "Imp"
+      }
+    }
+  },
+  "last_claim_top_player_details": {
+    "8": {
+      "status": "scored",
+      "candidate_role": "Imp",
+      "claim_role": "Saint",
+      "role_used_for_match": "Imp",
+      "group": "evil",
+      "matched": false,
+      "log_likelihood": -0.041672696400568074,
+      "event_id": 29
+    },
+    "3": {
+      "status": "scored",
+      "candidate_role": "Ravenkeeper",
+      "claim_role": "Ravenkeeper",
+      "role_used_for_match": "Ravenkeeper",
+      "group": "good_non_drunk",
+      "matched": true,
+      "log_likelihood": -0.10212949507637979,
+      "event_id": 23
+    },
+    "4": {
+      "status": "scored",
+      "candidate_role": "Virgin",
+      "claim_role": "Butler",
+      "role_used_for_match": "Virgin",
+      "group": "good_non_drunk",
+      "matched": false,
+      "log_likelihood": -2.3321438952355904,
+      "event_id": 4
+    },
+    "1": {
+      "status": "scored",
+      "candidate_role": "Mayor",
+      "claim_role": "Mayor",
+      "role_used_for_match": "Mayor",
+      "group": "good_non_drunk",
+      "matched": true,
+      "log_likelihood": -0.10212949507637979,
+      "event_id": 39
+    },
+    "7": {
+      "status": "scored",
+      "candidate_role": "Recluse",
+      "claim_role": "Undertaker",
+      "role_used_for_match": "Recluse",
+      "group": "good_non_drunk",
+      "matched": false,
+      "log_likelihood": -2.3321438952355904,
+      "event_id": 26
+    },
+    "5": {
+      "status": "scored",
+      "candidate_role": "Spy",
+      "claim_role": "Fortune Teller",
+      "role_used_for_match": "Spy",
+      "group": "evil",
+      "matched": false,
+      "log_likelihood": -0.041672696400568074,
+      "event_id": 21
+    },
+    "2": {
+      "status": "scored",
+      "candidate_role": "Washerwoman",
+      "claim_role": "Monk",
+      "role_used_for_match": "Washerwoman",
+      "group": "good_non_drunk",
+      "matched": false,
+      "log_likelihood": -2.3321438952355904,
+      "event_id": 30
+    },
+    "6": {
+      "status": "scored",
+      "candidate_role": "Chef",
+      "claim_role": "Chef",
+      "role_used_for_match": "Chef",
+      "group": "good_non_drunk",
+      "matched": true,
+      "log_likelihood": -0.10212949507637979,
+      "event_id": 44
+    }
+  }
+}

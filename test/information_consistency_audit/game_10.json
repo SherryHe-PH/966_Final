@@ -1,0 +1,74 @@
+{
+  "game_id": "game_10",
+  "purpose": "answer-key-world checker audit only; not inference",
+  "setup_validation": "Valid Trouble Brewing setup.",
+  "poison_targets_used": {
+    "1": 1
+  },
+  "checked_report_count": 5,
+  "status_counts": {
+    "consistent": 1,
+    "inconsistent": 0,
+    "unknown": 4
+  },
+  "inconsistent_reports": [],
+  "results": [
+    {
+      "status": "consistent",
+      "event_id": 3,
+      "reporter": 3,
+      "ability": "Fortune Teller",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [
+        1
+      ],
+      "reason": "Reported value 1 is possible. Information attributed to night 1 using ordered_same_ability_reports. Poisoner targeted seat 1, not reporter 3, on night 1."
+    },
+    {
+      "status": "unknown",
+      "event_id": 4,
+      "reporter": 2,
+      "ability": "Investigator",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Poisoner, not Investigator; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 6,
+      "reporter": 1,
+      "ability": "Washerwoman",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [],
+      "reason": "The ability owner was poisoned on the information night, so the result may be false. Reporter was targeted on information night 1."
+    },
+    {
+      "status": "unknown",
+      "event_id": 17,
+      "reporter": 6,
+      "ability": "Monk",
+      "reported_value": null,
+      "information_night": 2,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Reporter is the Drunk and believes they are this Townsfolk role; their information may be false."
+    },
+    {
+      "status": "unknown",
+      "event_id": 18,
+      "reporter": 3,
+      "ability": "Fortune Teller",
+      "reported_value": 1,
+      "information_night": 2,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Poison status is unresolved. Candidate has an active Poisoner but no target recorded for night 2."
+    }
+  ]
+}

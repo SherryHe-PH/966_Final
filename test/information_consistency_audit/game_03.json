@@ -1,0 +1,268 @@
+{
+  "game_id": "game_03",
+  "purpose": "answer-key-world checker audit only; not inference",
+  "setup_validation": "Valid Trouble Brewing setup.",
+  "poison_targets_used": {},
+  "checked_report_count": 21,
+  "status_counts": {
+    "consistent": 3,
+    "inconsistent": 1,
+    "unknown": 17
+  },
+  "inconsistent_reports": [
+    {
+      "event_id": 54,
+      "reporter": 4,
+      "ability": "Undertaker",
+      "reported_value": null,
+      "information_night": 3,
+      "attribution_method": "undertaker_executed_player",
+      "possible_values": [
+        0
+      ],
+      "reason": "Reported character Spy is not possible for executed player 1; candidate allows ('Drunk',). No active Poisoner in the candidate on night 3."
+    }
+  ],
+  "results": [
+    {
+      "status": "unknown",
+      "event_id": 1,
+      "reporter": 3,
+      "ability": "Fortune Teller",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Chef, not Fortune Teller; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 4,
+      "reporter": 8,
+      "ability": "Slayer",
+      "reported_value": null,
+      "information_night": null,
+      "attribution_method": null,
+      "possible_values": [],
+      "reason": "No automatic timing rule for Slayer."
+    },
+    {
+      "status": "unknown",
+      "event_id": 6,
+      "reporter": 7,
+      "ability": "Slayer",
+      "reported_value": null,
+      "information_night": null,
+      "attribution_method": null,
+      "possible_values": [],
+      "reason": "No automatic timing rule for Slayer."
+    },
+    {
+      "status": "unknown",
+      "event_id": 8,
+      "reporter": 3,
+      "ability": "Slayer",
+      "reported_value": null,
+      "information_night": null,
+      "attribution_method": null,
+      "possible_values": [],
+      "reason": "No automatic timing rule for Slayer."
+    },
+    {
+      "status": "unknown",
+      "event_id": 10,
+      "reporter": 5,
+      "ability": "Slayer",
+      "reported_value": null,
+      "information_night": null,
+      "attribution_method": null,
+      "possible_values": [],
+      "reason": "No automatic timing rule for Slayer."
+    },
+    {
+      "status": "unknown",
+      "event_id": 12,
+      "reporter": 6,
+      "ability": "Slayer",
+      "reported_value": null,
+      "information_night": null,
+      "attribution_method": null,
+      "possible_values": [],
+      "reason": "No automatic timing rule for Slayer."
+    },
+    {
+      "status": "unknown",
+      "event_id": 14,
+      "reporter": 2,
+      "ability": "Slayer",
+      "reported_value": null,
+      "information_night": null,
+      "attribution_method": null,
+      "possible_values": [],
+      "reason": "No automatic timing rule for Slayer."
+    },
+    {
+      "status": "unknown",
+      "event_id": 16,
+      "reporter": 2,
+      "ability": "Empath",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Imp, not Empath; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 19,
+      "reporter": 5,
+      "ability": "Chef",
+      "reported_value": 0,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Fortune Teller, not Chef; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 21,
+      "reporter": 8,
+      "ability": "Empath",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Scarlet Woman, not Empath; this may be a bluff."
+    },
+    {
+      "status": "consistent",
+      "event_id": 35,
+      "reporter": 4,
+      "ability": "Undertaker",
+      "reported_value": null,
+      "information_night": 2,
+      "attribution_method": "undertaker_executed_player",
+      "possible_values": [
+        1
+      ],
+      "reason": "Reported character Slayer is possible for executed player 7. No active Poisoner in the candidate on night 2."
+    },
+    {
+      "status": "unknown",
+      "event_id": 36,
+      "reporter": 8,
+      "ability": "Empath",
+      "reported_value": 1,
+      "information_night": 2,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Scarlet Woman, not Empath; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 37,
+      "reporter": 4,
+      "ability": "Washerwoman",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [],
+      "reason": "Relayed reports are currently checked only for Chef."
+    },
+    {
+      "status": "unknown",
+      "event_id": 40,
+      "reporter": 3,
+      "ability": "Fortune Teller",
+      "reported_value": 0,
+      "information_night": 2,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Relayed reports are currently checked only for Chef."
+    },
+    {
+      "status": "unknown",
+      "event_id": 41,
+      "reporter": 2,
+      "ability": "Empath",
+      "reported_value": 1,
+      "information_night": 2,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Imp, not Empath; this may be a bluff."
+    },
+    {
+      "status": "consistent",
+      "event_id": 49,
+      "reporter": 5,
+      "ability": "Fortune Teller",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [
+        1
+      ],
+      "reason": "Reported value 1 is possible. Information attributed to night 1 using ordered_same_ability_reports. No active Poisoner in the candidate on night 1."
+    },
+    {
+      "status": "consistent",
+      "event_id": 50,
+      "reporter": 5,
+      "ability": "Fortune Teller",
+      "reported_value": 0,
+      "information_night": 2,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [
+        0,
+        1
+      ],
+      "reason": "Reported value 0 is possible. Information attributed to night 2 using ordered_same_ability_reports. No active Poisoner in the candidate on night 2."
+    },
+    {
+      "status": "unknown",
+      "event_id": 51,
+      "reporter": 5,
+      "ability": "Fortune Teller",
+      "reported_value": 1,
+      "information_night": 3,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Could not calculate possible information values."
+    },
+    {
+      "status": "unknown",
+      "event_id": 52,
+      "reporter": 8,
+      "ability": "Empath",
+      "reported_value": 0,
+      "information_night": 3,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Imp, not Empath; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 53,
+      "reporter": 2,
+      "ability": "Ravenkeeper",
+      "reported_value": null,
+      "information_night": 3,
+      "attribution_method": "ravenkeeper_night_death",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Imp, not Ravenkeeper; this may be a bluff."
+    },
+    {
+      "status": "inconsistent",
+      "event_id": 54,
+      "reporter": 4,
+      "ability": "Undertaker",
+      "reported_value": null,
+      "information_night": 3,
+      "attribution_method": "undertaker_executed_player",
+      "possible_values": [
+        0
+      ],
+      "reason": "Reported character Spy is not possible for executed player 1; candidate allows ('Drunk',). No active Poisoner in the candidate on night 3."
+    }
+  ]
+}

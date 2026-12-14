@@ -1,0 +1,159 @@
+{
+  "held_out_game_id": "game_10",
+  "training_game_ids": [
+    "game_01",
+    "game_02",
+    "game_03",
+    "game_04",
+    "game_05",
+    "game_06",
+    "game_07",
+    "game_08",
+    "game_09",
+    "game_11",
+    "game_12",
+    "game_13",
+    "game_14",
+    "game_15",
+    "game_16",
+    "game_17",
+    "game_18",
+    "game_19",
+    "game_20"
+  ],
+  "training_claim_observation_count": 255,
+  "guided_sampler": {
+    "temperature": 3.0,
+    "uniform_mix": 0.15
+  },
+  "uniform": {
+    "candidate_count": 260,
+    "exact_initial_role_assignment_included": false,
+    "exact_roles_and_drunk_beliefs_included": false,
+    "mean_true_role_seat_coverage": 1.0,
+    "true_role_seat_coverage": {
+      "1": true,
+      "2": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "6": true
+    },
+    "mean_true_alignment_seat_coverage": 1.0,
+    "true_alignment_seat_coverage": {
+      "1": true,
+      "2": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "6": true
+    },
+    "true_evil_seat_count": 2,
+    "true_evil_seat_candidate_coverage": 1.0,
+    "true_good_seat_candidate_coverage": 1.0,
+    "top_candidate_id": "candidate_085",
+    "top_candidate_score": -16.87173896400677,
+    "top_role_accuracy": 0.16666666666666666,
+    "top_alignment_accuracy": 0.3333333333333333,
+    "top_role_correct_by_seat": {
+      "1": false,
+      "2": false,
+      "3": false,
+      "4": false,
+      "5": true,
+      "6": false
+    },
+    "top_alignment_correct_by_seat": {
+      "1": true,
+      "2": false,
+      "3": false,
+      "4": false,
+      "5": true,
+      "6": false
+    },
+    "top_candidate_roles": {
+      "1": "Recluse",
+      "2": "Empath",
+      "3": "Imp",
+      "4": "Ravenkeeper",
+      "5": "Soldier",
+      "6": "Spy"
+    },
+    "true_roles": {
+      "1": "Washerwoman",
+      "2": "Poisoner",
+      "3": "Fortune Teller",
+      "4": "Imp",
+      "5": "Soldier",
+      "6": "Drunk"
+    },
+    "true_drunk_beliefs": {
+      "6": "Monk"
+    }
+  },
+  "guided": {
+    "candidate_count": 260,
+    "exact_initial_role_assignment_included": false,
+    "exact_roles_and_drunk_beliefs_included": false,
+    "mean_true_role_seat_coverage": 1.0,
+    "true_role_seat_coverage": {
+      "1": true,
+      "2": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "6": true
+    },
+    "mean_true_alignment_seat_coverage": 1.0,
+    "true_alignment_seat_coverage": {
+      "1": true,
+      "2": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "6": true
+    },
+    "true_evil_seat_count": 2,
+    "true_evil_seat_candidate_coverage": 1.0,
+    "true_good_seat_candidate_coverage": 1.0,
+    "top_candidate_id": "guided_00253",
+    "top_candidate_score": -16.664317652049615,
+    "top_role_accuracy": 0.16666666666666666,
+    "top_alignment_accuracy": 0.6666666666666666,
+    "top_role_correct_by_seat": {
+      "1": false,
+      "2": false,
+      "3": false,
+      "4": true,
+      "5": false,
+      "6": false
+    },
+    "top_alignment_correct_by_seat": {
+      "1": true,
+      "2": false,
+      "3": true,
+      "4": true,
+      "5": true,
+      "6": false
+    },
+    "top_candidate_roles": {
+      "1": "Empath",
+      "2": "Undertaker",
+      "3": "Recluse",
+      "4": "Imp",
+      "5": "Investigator",
+      "6": "Spy"
+    },
+    "true_roles": {
+      "1": "Washerwoman",
+      "2": "Poisoner",
+      "3": "Fortune Teller",
+      "4": "Imp",
+      "5": "Soldier",
+      "6": "Drunk"
+    },
+    "true_drunk_beliefs": {
+      "6": "Monk"
+    }
+  }
+}

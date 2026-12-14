@@ -1,0 +1,190 @@
+game_id,player,initial_role,alignment_group,history_type,direct_affirmative_claim_count,exact_character_claim_count,broad_category_claim_count,reported_claim_count,role_reported_by_someone_else,last_exact_claim_event_id,last_exact_claim_round,last_exact_claimed_role,actual_role_at_last_exact_claim,last_claim_matches_actual_role,drunk_believed_character,last_claim_matches_drunk_belief,reported_about_player_before_last_direct_claim
+game_01,1,Drunk,drunk,no_direct_role_claim,0,0,0,1,True,,,,,,Fortune Teller,,
+game_01,2,Chef,good_non_drunk,two_or_more_exact_claims,3,3,0,0,False,73,5,Chef,Chef,True,,,False
+game_01,3,Soldier,good_non_drunk,two_or_more_exact_claims,2,2,0,0,False,41,3,Soldier,Soldier,True,,,False
+game_01,4,Recluse,good_non_drunk,no_direct_role_claim,0,0,0,0,False,,,,,,,,
+game_01,5,Empath,good_non_drunk,one_exact_claim,1,1,0,0,False,27,2,Empath,Empath,True,,,False
+game_01,6,Mayor,good_non_drunk,two_or_more_exact_claims,2,2,0,0,False,69,5,Mayor,Mayor,True,,,False
+game_01,7,Washerwoman,good_non_drunk,two_or_more_exact_claims,2,2,0,0,False,53,4,Washerwoman,Washerwoman,True,,,False
+game_01,8,Scarlet Woman,evil,one_exact_claim,1,1,0,0,False,24,2,Saint,Scarlet Woman,False,,,False
+game_01,9,Virgin,good_non_drunk,no_direct_role_claim,0,0,0,0,False,,,,,,,,
+game_01,10,Poisoner,evil,one_exact_claim,1,1,0,0,False,40,3,Slayer,Poisoner,False,,,False
+game_01,11,Monk,good_non_drunk,two_or_more_exact_claims,2,2,0,1,True,66,5,Monk,Monk,True,,,True
+game_01,12,Imp,evil,two_or_more_exact_claims,2,2,0,0,False,22,2,Librarian,Imp,False,,,False
+game_02,1,Ravenkeeper,good_non_drunk,two_or_more_exact_claims,2,2,0,0,False,57,4,Ravenkeeper,Ravenkeeper,True,,,False
+game_02,2,Fortune Teller,good_non_drunk,one_exact_claim,1,1,0,0,False,30,2,Fortune Teller,Fortune Teller,True,,,False
+game_02,3,Monk,good_non_drunk,one_exact_claim,1,1,0,0,False,50,3,Monk,Monk,True,,,False
+game_02,4,Scarlet Woman,evil,one_exact_claim,2,1,1,1,True,12,1,Saint,Imp,False,,,True
+game_02,5,Recluse,good_non_drunk,one_exact_claim,1,1,0,0,False,9,1,Recluse,Recluse,True,,,False
+game_02,6,Empath,good_non_drunk,one_exact_claim,1,1,0,0,False,28,2,Empath,Empath,True,,,False
+game_02,7,Poisoner,evil,one_exact_claim,2,1,1,0,False,7,1,Saint,Poisoner,False,,,False
+game_02,8,Imp,evil,one_exact_claim,2,1,1,0,False,8,1,Butler,Imp,False,,,False
+game_02,9,Librarian,good_non_drunk,one_exact_claim,1,1,0,0,False,21,1,Librarian,Librarian,True,,,False
+game_02,10,Drunk,drunk,only_broad_category_claims,1,0,1,0,False,,,,,,Chef,,
+game_02,11,Undertaker,good_non_drunk,no_direct_role_claim,0,0,0,0,False,,,,,,,,
+game_02,12,Slayer,good_non_drunk,two_or_more_exact_claims,2,2,0,0,False,51,3,Slayer,Slayer,True,,,False
+game_03,1,Drunk,drunk,one_exact_claim,1,1,0,2,True,33,2,Virgin,Drunk,False,Virgin,True,True
+game_03,2,Imp,evil,two_or_more_exact_claims,3,3,0,0,False,47,3,Ravenkeeper,Imp,False,,,False
+game_03,3,Chef,good_non_drunk,two_or_more_exact_claims,2,2,0,0,False,7,1,Slayer,Chef,False,,,False
+game_03,4,Undertaker,good_non_drunk,one_exact_claim,1,1,0,0,False,34,2,Undertaker,Undertaker,True,,,False
+game_03,5,Fortune Teller,good_non_drunk,two_or_more_exact_claims,3,3,0,0,False,48,3,Fortune Teller,Fortune Teller,True,,,False
+game_03,6,Washerwoman,good_non_drunk,one_exact_claim,1,1,0,0,False,11,1,Slayer,Washerwoman,False,,,False
+game_03,7,Slayer,good_non_drunk,two_or_more_exact_claims,2,2,0,0,False,22,1,Slayer,Slayer,True,,,False
+game_03,8,Scarlet Woman,evil,two_or_more_exact_claims,2,2,0,0,False,20,1,Empath,Scarlet Woman,False,,,False
+game_04,1,Drunk,drunk,one_exact_claim,1,1,0,0,False,7,1,Librarian,Drunk,False,Librarian,True,False
+game_04,2,Recluse,good_non_drunk,no_direct_role_claim,0,0,0,1,True,,,,,,,,
+game_04,3,Empath,good_non_drunk,one_exact_claim,1,1,0,0,False,30,3,Empath,Empath,True,,,False
+game_04,4,Spy,evil,one_exact_claim,1,1,0,0,False,0,1,Chef,Spy,False,,,False
+game_04,5,Investigator,good_non_drunk,one_exact_claim,1,1,0,0,False,2,1,Investigator,Investigator,True,,,False
+game_04,6,Washerwoman,good_non_drunk,one_exact_claim,1,1,0,0,False,5,1,Washerwoman,Washerwoman,True,,,False
+game_04,7,Scarlet Woman,evil,one_exact_claim,1,1,0,0,False,14,2,Slayer,Scarlet Woman,False,,,False
+game_04,8,Virgin,good_non_drunk,one_exact_claim,1,1,0,0,False,9,1,Virgin,Virgin,True,,,False
+game_04,9,Fortune Teller,good_non_drunk,one_exact_claim,1,1,0,0,False,15,2,Fortune Teller,Fortune Teller,True,,,False
+game_04,10,Mayor,good_non_drunk,one_exact_claim,1,1,0,0,False,19,2,Mayor,Mayor,True,,,False
+game_04,11,Imp,evil,one_exact_claim,1,1,0,0,False,27,3,Undertaker,Imp,False,,,False
+game_04,12,Soldier,good_non_drunk,two_or_more_exact_claims,2,2,0,0,False,47,5,Soldier,Soldier,True,,,False
+game_05,1,Chef,good_non_drunk,no_direct_role_claim,0,0,0,0,False,,,,,,,,
+game_05,2,Drunk,drunk,one_exact_claim,1,1,0,0,False,0,1,Investigator,Drunk,False,Investigator,True,False
+game_05,3,Imp,evil,one_exact_claim,1,1,0,0,False,4,1,Recluse,Imp,False,,,False
+game_05,4,Undertaker,good_non_drunk,no_direct_role_claim,0,0,0,0,False,,,,,,,,
+game_05,5,Virgin,good_non_drunk,no_direct_role_claim,0,0,0,0,False,,,,,,,,
+game_05,6,Empath,good_non_drunk,one_exact_claim,1,1,0,0,False,5,1,Empath,Empath,True,,,False
+game_05,7,Scarlet Woman,evil,one_exact_claim,1,1,0,0,False,2,1,Librarian,Scarlet Woman,False,,,False
+game_05,8,Fortune Teller,good_non_drunk,one_exact_claim,1,1,0,0,False,18,3,Fortune Teller,Fortune Teller,True,,,False
+game_06,1,Washerwoman,good_non_drunk,one_exact_claim,1,1,0,0,False,10,1,Washerwoman,Washerwoman,True,,,False
+game_06,2,Poisoner,evil,one_exact_claim,1,1,0,0,False,8,1,Empath,Poisoner,False,,,False
+game_06,3,Empath,good_non_drunk,two_or_more_exact_claims,2,2,0,0,False,22,2,Empath,Empath,True,,,False
+game_06,4,Imp,evil,two_or_more_exact_claims,2,2,0,0,False,45,4,Saint,Imp,False,,,False
+game_06,5,Recluse,good_non_drunk,one_exact_claim,1,1,0,0,False,0,1,Recluse,Recluse,True,,,False
+game_06,6,Slayer,good_non_drunk,two_or_more_exact_claims,2,2,0,0,False,35,3,Slayer,Slayer,True,,,False
+game_06,7,Librarian,good_non_drunk,two_or_more_exact_claims,2,2,0,0,False,20,2,Librarian,Librarian,True,,,False
+game_06,8,Fortune Teller,good_non_drunk,one_exact_claim,1,1,0,0,False,18,2,Fortune Teller,Fortune Teller,True,,,False
+game_07,1,Monk,good_non_drunk,two_or_more_exact_claims,3,3,0,1,True,43,3,Monk,Monk,True,,,True
+game_07,2,Butler,good_non_drunk,one_exact_claim,1,1,0,0,False,14,1,Butler,Butler,True,,,False
+game_07,3,Washerwoman,good_non_drunk,only_broad_category_claims,1,0,1,0,False,,,,,,,,
+game_07,4,Drunk,drunk,one_exact_claim,1,1,0,1,True,8,1,Investigator,Drunk,False,Investigator,True,True
+game_07,5,Fortune Teller,good_non_drunk,no_direct_role_claim,0,0,0,1,True,,,,,,,,
+game_07,6,Baron,evil,two_or_more_exact_claims,3,2,1,0,False,30,2,Recluse,Baron,False,,,False
+game_07,7,Saint,good_non_drunk,no_direct_role_claim,0,0,0,1,True,,,,,,,,
+game_07,8,Imp,evil,one_exact_claim,1,1,0,2,True,41,3,Undertaker,Imp,False,,,True
+game_08,1,Undertaker,good_non_drunk,two_or_more_exact_claims,2,2,0,0,False,26,3,Undertaker,Undertaker,True,,,False
+game_08,2,Drunk,drunk,two_or_more_exact_claims,2,2,0,0,False,6,1,Chef,Drunk,False,Chef,True,False
+game_08,3,Mayor,good_non_drunk,two_or_more_exact_claims,2,2,0,0,False,38,4,Mayor,Mayor,True,,,False
+game_08,4,Slayer,good_non_drunk,one_exact_claim,1,1,0,0,False,8,1,Virgin,Slayer,False,,,False
+game_08,5,Virgin,good_non_drunk,one_exact_claim,1,1,0,0,False,5,1,Virgin,Virgin,True,,,False
+game_08,6,Monk,good_non_drunk,no_direct_role_claim,0,0,0,0,False,,,,,,,,
+game_08,7,Imp,evil,two_or_more_exact_claims,3,3,0,0,False,29,3,Empath,Imp,False,,,False
+game_08,8,Scarlet Woman,evil,one_exact_claim,2,1,1,0,False,9,1,Recluse,Scarlet Woman,False,,,False
+game_09,1,Undertaker,good_non_drunk,two_or_more_exact_claims,2,2,0,0,False,32,3,Undertaker,Undertaker,True,,,False
+game_09,2,Chef,good_non_drunk,one_exact_claim,2,1,1,0,False,22,2,Chef,Chef,True,,,False
+game_09,3,Mayor,good_non_drunk,one_exact_claim,1,1,0,0,False,20,2,Mayor,Mayor,True,,,False
+game_09,4,Drunk,drunk,one_exact_claim,1,1,0,1,True,17,2,Empath,Drunk,False,Empath,True,False
+game_09,5,Virgin,good_non_drunk,one_exact_claim,1,1,0,0,False,2,1,Virgin,Virgin,True,,,False
+game_09,6,Imp,evil,one_exact_claim,1,1,0,0,False,12,2,Fortune Teller,Imp,False,,,False
+game_09,7,Spy,evil,one_exact_claim,1,1,0,1,True,3,1,Fortune Teller,Spy,False,,,False
+game_09,8,Washerwoman,good_non_drunk,one_exact_claim,2,1,1,0,False,15,2,Washerwoman,Washerwoman,True,,,False
+game_10,1,Washerwoman,good_non_drunk,one_exact_claim,1,1,0,0,False,5,1,Washerwoman,Washerwoman,True,,,False
+game_10,2,Poisoner,evil,one_exact_claim,1,1,0,0,False,0,1,Investigator,Poisoner,False,,,False
+game_10,3,Fortune Teller,good_non_drunk,one_exact_claim,1,1,0,0,False,2,1,Fortune Teller,Fortune Teller,True,,,False
+game_10,4,Imp,evil,one_exact_claim,1,1,0,0,False,1,1,Ravenkeeper,Imp,False,,,False
+game_10,5,Soldier,good_non_drunk,one_exact_claim,1,1,0,1,True,9,1,Soldier,Soldier,True,,,True
+game_10,6,Drunk,drunk,one_exact_claim,1,1,0,0,False,8,1,Monk,Drunk,False,Monk,True,False
+game_11,1,Washerwoman,good_non_drunk,no_direct_role_claim,0,0,0,0,False,,,,,,,,
+game_11,2,Virgin,good_non_drunk,two_or_more_exact_claims,2,2,0,0,False,8,1,Slayer,Virgin,False,,,False
+game_11,3,Saint,good_non_drunk,one_exact_claim,1,1,0,0,False,3,1,Saint,Saint,True,,,False
+game_11,4,Slayer,good_non_drunk,one_exact_claim,1,1,0,0,False,24,2,Slayer,Slayer,True,,,False
+game_11,5,Chef,good_non_drunk,two_or_more_exact_claims,3,3,0,0,False,36,3,Chef,Chef,True,,,False
+game_11,6,Drunk,drunk,two_or_more_exact_claims,2,2,0,0,False,20,2,Washerwoman,Drunk,False,Fortune Teller,False,False
+game_11,7,Imp,evil,one_exact_claim,1,1,0,0,False,11,1,Butler,Imp,False,,,False
+game_11,8,Undertaker,good_non_drunk,two_or_more_exact_claims,2,2,0,0,False,38,3,Undertaker,Undertaker,True,,,False
+game_11,9,Spy,evil,two_or_more_exact_claims,3,3,0,0,False,41,3,Librarian,Spy,False,,,False
+game_12,1,Slayer,good_non_drunk,one_exact_claim,1,1,0,0,False,6,1,Slayer,Slayer,True,,,False
+game_12,2,Monk,good_non_drunk,two_or_more_exact_claims,2,2,0,1,True,32,3,Monk,Monk,True,,,True
+game_12,3,Washerwoman,good_non_drunk,one_exact_claim,1,1,0,0,False,3,1,Washerwoman,Washerwoman,True,,,False
+game_12,4,Chef,good_non_drunk,one_exact_claim,1,1,0,0,False,7,1,Chef,Chef,True,,,False
+game_12,5,Saint,good_non_drunk,one_exact_claim,1,1,0,0,False,0,1,Saint,Saint,True,,,False
+game_12,6,Imp,evil,one_exact_claim,1,1,0,0,False,9,1,Empath,Imp,False,,,False
+game_12,7,Drunk,drunk,one_exact_claim,2,1,1,0,False,11,1,Virgin,Drunk,False,Virgin,True,False
+game_12,8,Poisoner,evil,one_exact_claim,1,1,0,0,False,13,1,Mayor,Poisoner,False,,,False
+game_12,9,Undertaker,good_non_drunk,one_exact_claim,1,1,0,0,False,23,2,Undertaker,Undertaker,True,,,False
+game_13,1,Slayer,good_non_drunk,no_direct_role_claim,0,0,0,0,False,,,,,,,,
+game_13,2,Soldier,good_non_drunk,two_or_more_exact_claims,2,2,0,0,False,9,1,Slayer,Soldier,False,,,False
+game_13,3,Recluse,good_non_drunk,one_exact_claim,1,1,0,0,False,5,1,Recluse,Recluse,True,,,False
+game_13,4,Saint,good_non_drunk,one_exact_claim,1,1,0,0,False,6,1,Saint,Saint,True,,,False
+game_13,5,Chef,good_non_drunk,one_exact_claim,2,1,1,0,False,1,1,Chef,Chef,True,,,False
+game_13,6,Virgin,good_non_drunk,one_exact_claim,1,1,0,0,False,12,1,Virgin,Virgin,True,,,False
+game_13,7,Fortune Teller,good_non_drunk,one_exact_claim,1,1,0,0,False,3,1,Fortune Teller,Fortune Teller,True,,,False
+game_13,8,Imp,evil,one_exact_claim,1,1,0,0,False,7,1,Undertaker,Imp,False,,,False
+game_13,9,Scarlet Woman,evil,one_exact_claim,1,1,0,0,False,24,3,Mayor,Imp,False,,,False
+game_14,1,Undertaker,good_non_drunk,two_or_more_exact_claims,2,2,0,0,False,12,1,Undertaker,Undertaker,True,,,False
+game_14,2,Ravenkeeper,good_non_drunk,no_direct_role_claim,0,0,0,0,False,,,,,,,,
+game_14,3,Chef,good_non_drunk,one_exact_claim,1,1,0,0,False,0,1,Chef,Chef,True,,,False
+game_14,4,Imp,evil,one_exact_claim,1,1,0,0,False,11,1,Slayer,Imp,False,,,False
+game_14,5,Drunk,drunk,one_exact_claim,1,1,0,0,False,3,1,Fortune Teller,Drunk,False,Fortune Teller,True,False
+game_14,6,Empath,good_non_drunk,two_or_more_exact_claims,2,2,0,0,False,19,2,Empath,Empath,True,,,False
+game_14,7,Spy,evil,one_exact_claim,1,1,0,0,False,6,1,Saint,Spy,False,,,False
+game_14,8,Recluse,good_non_drunk,one_exact_claim,1,1,0,0,False,2,1,Recluse,Recluse,True,,,False
+game_14,9,Librarian,good_non_drunk,one_exact_claim,1,1,0,0,False,7,1,Librarian,Librarian,True,,,False
+game_15,1,Undertaker,good_non_drunk,two_or_more_exact_claims,3,3,0,0,False,48,3,Undertaker,Undertaker,True,,,False
+game_15,2,Ravenkeeper,good_non_drunk,two_or_more_exact_claims,2,2,0,0,False,35,2,Saint,Ravenkeeper,False,,,False
+game_15,3,Saint,good_non_drunk,two_or_more_exact_claims,2,2,0,0,False,47,3,Saint,Saint,True,,,False
+game_15,4,Monk,good_non_drunk,one_exact_claim,1,1,0,0,False,28,2,Monk,Monk,True,,,False
+game_15,5,Baron,evil,one_exact_claim,1,1,0,0,False,36,2,Saint,Baron,False,,,False
+game_15,6,Imp,evil,two_or_more_exact_claims,2,2,0,0,False,16,1,Fortune Teller,Imp,False,,,False
+game_15,7,Butler,good_non_drunk,one_exact_claim,1,1,0,0,False,39,2,Undertaker,Butler,False,,,False
+game_15,8,Recluse,good_non_drunk,two_or_more_exact_claims,2,2,0,0,False,31,2,Recluse,Recluse,True,,,False
+game_16,1,Fortune Teller,good_non_drunk,two_or_more_exact_claims,2,2,0,0,False,18,2,Fortune Teller,Fortune Teller,True,,,False
+game_16,2,Ravenkeeper,good_non_drunk,two_or_more_exact_claims,3,3,0,0,False,33,3,Ravenkeeper,Ravenkeeper,True,,,False
+game_16,3,Investigator,good_non_drunk,two_or_more_exact_claims,4,4,0,0,False,37,4,Ravenkeeper,Investigator,False,,,False
+game_16,4,Drunk,drunk,no_direct_role_claim,0,0,0,0,False,,,,,,Mayor,,
+game_16,5,Imp,evil,one_exact_claim,1,1,0,0,False,7,1,Empath,Imp,False,,,False
+game_16,6,Washerwoman,good_non_drunk,no_direct_role_claim,0,0,0,0,False,,,,,,,,
+game_16,7,Poisoner,evil,two_or_more_exact_claims,2,2,0,0,False,22,2,Librarian,Poisoner,False,,,False
+game_16,8,Virgin,good_non_drunk,no_direct_role_claim,0,0,0,0,False,,,,,,,,
+game_17,1,Baron,evil,two_or_more_exact_claims,2,2,0,0,False,39,2,Mayor,Baron,False,,,False
+game_17,2,Monk,good_non_drunk,one_exact_claim,2,1,1,2,True,30,2,Monk,Monk,True,,,True
+game_17,3,Ravenkeeper,good_non_drunk,two_or_more_exact_claims,2,2,0,0,False,23,2,Ravenkeeper,Ravenkeeper,True,,,False
+game_17,4,Butler,good_non_drunk,one_exact_claim,1,1,0,0,False,4,1,Butler,Butler,True,,,False
+game_17,5,Imp,evil,one_exact_claim,1,1,0,1,True,21,2,Fortune Teller,Imp,False,,,False
+game_17,6,Chef,good_non_drunk,one_exact_claim,1,1,0,0,False,44,3,Chef,Chef,True,,,False
+game_17,7,Drunk,drunk,two_or_more_exact_claims,2,2,0,1,True,26,2,Undertaker,Drunk,False,Undertaker,True,True
+game_17,8,Saint,good_non_drunk,two_or_more_exact_claims,2,2,0,1,True,29,2,Saint,Saint,True,,,True
+game_18,1,Mayor,good_non_drunk,no_direct_role_claim,0,0,0,0,False,,,,,,,,
+game_18,2,Washerwoman,good_non_drunk,one_exact_claim,1,1,0,0,False,20,2,Washerwoman,Washerwoman,True,,,False
+game_18,3,Imp,evil,one_exact_claim,1,1,0,0,False,35,3,Fortune Teller,Imp,False,,,False
+game_18,4,Scarlet Woman,evil,one_exact_claim,1,1,0,0,False,29,3,Fortune Teller,Imp,False,,,False
+game_18,5,Butler,good_non_drunk,one_exact_claim,2,1,1,0,False,51,4,Butler,Butler,True,,,False
+game_18,6,Ravenkeeper,good_non_drunk,two_or_more_exact_claims,2,2,0,0,False,17,2,Ravenkeeper,Ravenkeeper,True,,,False
+game_18,7,Undertaker,good_non_drunk,one_exact_claim,1,1,0,0,False,32,3,Undertaker,Undertaker,True,,,False
+game_18,8,Chef,good_non_drunk,no_direct_role_claim,0,0,0,1,True,,,,,,,,
+game_18,9,Drunk,drunk,one_exact_claim,1,1,0,0,False,28,3,Investigator,Drunk,False,Investigator,True,False
+game_18,10,Librarian,good_non_drunk,one_exact_claim,1,1,0,0,False,5,1,Librarian,Librarian,True,,,False
+game_18,11,Poisoner,evil,one_exact_claim,1,1,0,0,False,0,1,Recluse,Poisoner,False,,,False
+game_18,12,Empath,good_non_drunk,no_direct_role_claim,0,0,0,1,True,,,,,,,,
+game_19,1,Empath,good_non_drunk,no_direct_role_claim,0,0,0,0,False,,,,,,,,
+game_19,2,Recluse,good_non_drunk,one_exact_claim,1,1,0,0,False,0,1,Recluse,Recluse,True,,,False
+game_19,3,Poisoner,evil,one_exact_claim,1,1,0,0,False,23,3,Fortune Teller,Poisoner,False,,,False
+game_19,4,Soldier,good_non_drunk,one_exact_claim,1,1,0,0,False,27,3,Soldier,Soldier,True,,,False
+game_19,5,Chef,good_non_drunk,one_exact_claim,1,1,0,0,False,14,2,Chef,Chef,True,,,False
+game_19,6,Scarlet Woman,evil,one_exact_claim,1,1,0,0,False,28,3,Slayer,Scarlet Woman,False,,,False
+game_19,7,Virgin,good_non_drunk,one_exact_claim,1,1,0,0,False,1,1,Virgin,Virgin,True,,,False
+game_19,8,Imp,evil,two_or_more_exact_claims,2,2,0,0,False,40,4,Ravenkeeper,Imp,False,,,False
+game_19,9,Librarian,good_non_drunk,one_exact_claim,1,1,0,0,False,17,2,Librarian,Librarian,True,,,False
+game_19,10,Undertaker,good_non_drunk,one_exact_claim,1,1,0,0,False,37,4,Undertaker,Undertaker,True,,,False
+game_19,11,Saint,good_non_drunk,one_exact_claim,2,1,1,0,False,3,1,Saint,Saint,True,,,False
+game_19,12,Mayor,good_non_drunk,no_direct_role_claim,0,0,0,1,True,,,,,,,,
+game_20,1,Virgin,good_non_drunk,one_exact_claim,2,1,1,0,False,16,1,Virgin,Virgin,True,,,False
+game_20,2,Fortune Teller,good_non_drunk,one_exact_claim,2,1,1,0,False,36,2,Fortune Teller,Fortune Teller,True,,,False
+game_20,3,Librarian,good_non_drunk,one_exact_claim,1,1,0,0,False,2,1,Librarian,Librarian,True,,,False
+game_20,4,Imp,evil,one_exact_claim,1,1,0,0,False,32,2,Soldier,Imp,False,,,False
+game_20,5,Chef,good_non_drunk,one_exact_claim,1,1,0,0,False,4,1,Chef,Chef,True,,,False
+game_20,6,Scarlet Woman,evil,one_exact_claim,1,1,0,0,False,20,1,Ravenkeeper,Scarlet Woman,False,,,False
+game_20,7,Drunk,drunk,one_exact_claim,1,1,0,0,False,6,1,Washerwoman,Drunk,False,Washerwoman,True,False
+game_20,8,Slayer,good_non_drunk,one_exact_claim,1,1,0,0,False,18,1,Slayer,Slayer,True,,,False
+game_20,9,Poisoner,evil,one_exact_claim,1,1,0,0,False,17,1,Saint,Poisoner,False,,,False
+game_20,10,Mayor,good_non_drunk,one_exact_claim,1,1,0,0,False,8,1,Mayor,Mayor,True,,,False
+game_20,11,Spy,evil,two_or_more_exact_claims,2,2,0,0,False,40,2,Undertaker,Spy,False,,,False
+game_20,12,Investigator,good_non_drunk,one_exact_claim,1,1,0,0,False,9,1,Investigator,Investigator,True,,,False
+game_20,13,Undertaker,good_non_drunk,no_direct_role_claim,0,0,0,0,False,,,,,,,,
+game_20,14,Empath,good_non_drunk,two_or_more_exact_claims,2,2,0,0,False,33,2,Empath,Empath,True,,,False
+game_20,15,Recluse,good_non_drunk,one_exact_claim,1,1,0,0,False,13,1,Recluse,Recluse,True,,,False

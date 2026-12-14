@@ -1,3 +1,0 @@
-# Posterior inference and role rankings
-def infer(transcript, player_count, behavior_model):
-    ...

@@ -1,0 +1,167 @@
+{
+  "game_id": "game_06",
+  "purpose": "answer-key-world checker audit only; not inference",
+  "setup_validation": "Valid Trouble Brewing setup.",
+  "poison_targets_used": {
+    "1": 6,
+    "2": 3,
+    "3": 3,
+    "4": 3
+  },
+  "checked_report_count": 13,
+  "status_counts": {
+    "consistent": 2,
+    "inconsistent": 0,
+    "unknown": 11
+  },
+  "inconsistent_reports": [],
+  "results": [
+    {
+      "status": "unknown",
+      "event_id": 2,
+      "reporter": 7,
+      "ability": "Fortune Teller",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Librarian, not Fortune Teller; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 5,
+      "reporter": 3,
+      "ability": "Slayer",
+      "reported_value": null,
+      "information_night": null,
+      "attribution_method": null,
+      "possible_values": [],
+      "reason": "No automatic timing rule for Slayer."
+    },
+    {
+      "status": "unknown",
+      "event_id": 7,
+      "reporter": 6,
+      "ability": "Slayer",
+      "reported_value": null,
+      "information_night": null,
+      "attribution_method": null,
+      "possible_values": [],
+      "reason": "No automatic timing rule for Slayer."
+    },
+    {
+      "status": "unknown",
+      "event_id": 9,
+      "reporter": 2,
+      "ability": "Empath",
+      "reported_value": 2,
+      "information_night": 1,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Poisoner, not Empath; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 11,
+      "reporter": 1,
+      "ability": "Washerwoman",
+      "reported_value": null,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [],
+      "reason": "Washerwoman report gives no shown character. The seats may have been intentionally withheld."
+    },
+    {
+      "status": "unknown",
+      "event_id": 17,
+      "reporter": 2,
+      "ability": "Empath",
+      "reported_value": 1,
+      "information_night": 2,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Poisoner, not Empath; this may be a bluff."
+    },
+    {
+      "status": "consistent",
+      "event_id": 19,
+      "reporter": 1,
+      "ability": "Washerwoman",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [
+        1
+      ],
+      "reason": "Reported value 1 is possible. Information attributed to night 1 using first_night_only. Poisoner targeted seat 6, not reporter 1, on night 1."
+    },
+    {
+      "status": "unknown",
+      "event_id": 21,
+      "reporter": 7,
+      "ability": "Librarian",
+      "reported_value": null,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [],
+      "reason": "Librarian report gives no shown character. The seats may have been intentionally withheld."
+    },
+    {
+      "status": "consistent",
+      "event_id": 23,
+      "reporter": 3,
+      "ability": "Empath",
+      "reported_value": 2,
+      "information_night": 1,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [
+        2
+      ],
+      "reason": "Reported value 2 is possible. Information attributed to night 1 using ordered_same_ability_reports. Poisoner targeted seat 6, not reporter 3, on night 1."
+    },
+    {
+      "status": "unknown",
+      "event_id": 24,
+      "reporter": 3,
+      "ability": "Empath",
+      "reported_value": 1,
+      "information_night": 2,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "The ability owner was poisoned on the information night, so the result may be false. Reporter was targeted on information night 2."
+    },
+    {
+      "status": "unknown",
+      "event_id": 34,
+      "reporter": 3,
+      "ability": "Empath",
+      "reported_value": 0,
+      "information_night": 3,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "The ability owner was poisoned on the information night, so the result may be false. Reporter was targeted on information night 3."
+    },
+    {
+      "status": "unknown",
+      "event_id": 42,
+      "reporter": 2,
+      "ability": "Empath",
+      "reported_value": 1,
+      "information_night": 4,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Poisoner, not Empath; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 43,
+      "reporter": 3,
+      "ability": "Empath",
+      "reported_value": 1,
+      "information_night": 4,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "The ability owner was poisoned on the information night, so the result may be false. Reporter was targeted on information night 4."
+    }
+  ]
+}

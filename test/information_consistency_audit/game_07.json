@@ -1,0 +1,131 @@
+{
+  "game_id": "game_07",
+  "purpose": "answer-key-world checker audit only; not inference",
+  "setup_validation": "Valid Trouble Brewing setup.",
+  "poison_targets_used": {},
+  "checked_report_count": 10,
+  "status_counts": {
+    "consistent": 2,
+    "inconsistent": 0,
+    "unknown": 8
+  },
+  "inconsistent_reports": [],
+  "results": [
+    {
+      "status": "unknown",
+      "event_id": 6,
+      "reporter": 6,
+      "ability": "Investigator",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [],
+      "reason": "Relayed reports are currently checked only for Chef."
+    },
+    {
+      "status": "unknown",
+      "event_id": 7,
+      "reporter": 6,
+      "ability": "Investigator",
+      "reported_value": 1,
+      "information_night": null,
+      "attribution_method": null,
+      "possible_values": [],
+      "reason": "Investigator report has unknown character 'Minion'."
+    },
+    {
+      "status": "unknown",
+      "event_id": 9,
+      "reporter": 4,
+      "ability": "Investigator",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [],
+      "reason": "Reporter is the Drunk and believes they are this Townsfolk role; their information may be false."
+    },
+    {
+      "status": "unknown",
+      "event_id": 19,
+      "reporter": 2,
+      "ability": "Butler",
+      "reported_value": null,
+      "information_night": null,
+      "attribution_method": null,
+      "possible_values": [],
+      "reason": "No automatic timing rule for Butler."
+    },
+    {
+      "status": "unknown",
+      "event_id": 28,
+      "reporter": 1,
+      "ability": "Undertaker",
+      "reported_value": null,
+      "information_night": 2,
+      "attribution_method": "undertaker_executed_player",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Monk, not Undertaker; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 33,
+      "reporter": 1,
+      "ability": "Washerwoman",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [],
+      "reason": "Relayed reports are currently checked only for Chef."
+    },
+    {
+      "status": "unknown",
+      "event_id": 42,
+      "reporter": 8,
+      "ability": "Undertaker",
+      "reported_value": null,
+      "information_night": 3,
+      "attribution_method": "undertaker_executed_player",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Imp, not Undertaker; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 44,
+      "reporter": 3,
+      "ability": "Washerwoman",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [],
+      "reason": "Relayed reports are currently checked only for Chef."
+    },
+    {
+      "status": "consistent",
+      "event_id": 45,
+      "reporter": 5,
+      "ability": "Fortune Teller",
+      "reported_value": 0,
+      "information_night": 2,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [
+        0,
+        1
+      ],
+      "reason": "Reported value 0 is possible. Information attributed to night 2 using ordered_same_ability_reports. No active Poisoner in the candidate on night 2."
+    },
+    {
+      "status": "consistent",
+      "event_id": 46,
+      "reporter": 5,
+      "ability": "Fortune Teller",
+      "reported_value": 0,
+      "information_night": 3,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [
+        0,
+        1
+      ],
+      "reason": "Reported value 0 is possible. Information attributed to night 3 using ordered_same_ability_reports. No active Poisoner in the candidate on night 3."
+    }
+  ]
+}

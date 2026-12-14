@@ -1,0 +1,1366 @@
+{
+  "held_out_game_id": "game_04",
+  "training_game_ids": [
+    "game_01",
+    "game_02",
+    "game_03",
+    "game_05",
+    "game_06",
+    "game_07",
+    "game_08",
+    "game_09",
+    "game_10",
+    "game_11",
+    "game_12",
+    "game_13",
+    "game_14",
+    "game_15",
+    "game_16",
+    "game_17",
+    "game_18",
+    "game_19",
+    "game_20"
+  ],
+  "training_claim_observation_count": 249,
+  "role_setup_count": 300,
+  "hidden_variants_per_setup": 2,
+  "candidate_pool_size": 526,
+  "inconsistency_penalty": -2.0,
+  "reward_ablation": {
+    "0.0": {
+      "candidate_count": 526,
+      "top_candidate_id": "candidate_083_hidden_01",
+      "top_total_score": -30.723966928904687,
+      "top_claim_log_likelihood": -28.723966928904687,
+      "top_consistency_reward": 0.0,
+      "top_inconsistency_penalty": -2.0,
+      "top_information_counts": {
+        "consistent": 0,
+        "inconsistent": 1,
+        "unknown": 13
+      },
+      "top_roles": {
+        "1": "Librarian",
+        "2": "Monk",
+        "3": "Butler",
+        "4": "Drunk",
+        "5": "Spy",
+        "6": "Empath",
+        "7": "Scarlet Woman",
+        "8": "Virgin",
+        "9": "Investigator",
+        "10": "Imp",
+        "11": "Mayor",
+        "12": "Ravenkeeper"
+      },
+      "true_role_map": {
+        "1": "Drunk",
+        "2": "Recluse",
+        "3": "Empath",
+        "4": "Spy",
+        "5": "Investigator",
+        "6": "Washerwoman",
+        "7": "Scarlet Woman",
+        "8": "Virgin",
+        "9": "Fortune Teller",
+        "10": "Mayor",
+        "11": "Imp",
+        "12": "Soldier"
+      },
+      "top_role_accuracy": 0.16666666666666666,
+      "top_alignment_accuracy": 0.6666666666666666,
+      "exact_role_correct_by_seat": {
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false,
+        "5": false,
+        "6": false,
+        "7": true,
+        "8": true,
+        "9": false,
+        "10": false,
+        "11": false,
+        "12": false
+      },
+      "alignment_correct_by_seat": {
+        "1": true,
+        "2": true,
+        "3": true,
+        "4": false,
+        "5": false,
+        "6": true,
+        "7": true,
+        "8": true,
+        "9": true,
+        "10": false,
+        "11": false,
+        "12": true
+      },
+      "predicted_outsider_count": 2,
+      "true_outsider_count": 2,
+      "custom_score": {
+        "total": 9,
+        "outsider_count_points": 2,
+        "minion_type_points": 2,
+        "minion_types_exact_match": true,
+        "evil_identification_points": 2,
+        "evil_specific_role_points": 2,
+        "demon_bonus_points": 0,
+        "good_specific_role_points": 1
+      },
+      "top_candidates": [
+        {
+          "candidate_id": "candidate_083_hidden_01",
+          "total_score": -30.723966928904687,
+          "claim_log_likelihood": -28.723966928904687,
+          "consistency_reward": 0.0,
+          "inconsistency_penalty": -2.0,
+          "information_counts": {
+            "consistent": 0,
+            "inconsistent": 1,
+            "unknown": 13
+          },
+          "custom_score": {
+            "total": 9,
+            "outsider_count_points": 2,
+            "minion_type_points": 2,
+            "minion_types_exact_match": true,
+            "evil_identification_points": 2,
+            "evil_specific_role_points": 2,
+            "demon_bonus_points": 0,
+            "good_specific_role_points": 1
+          },
+          "initial_roles": {
+            "1": "Librarian",
+            "2": "Monk",
+            "3": "Butler",
+            "4": "Drunk",
+            "5": "Spy",
+            "6": "Empath",
+            "7": "Scarlet Woman",
+            "8": "Virgin",
+            "9": "Investigator",
+            "10": "Imp",
+            "11": "Mayor",
+            "12": "Ravenkeeper"
+          }
+        },
+        {
+          "candidate_id": "candidate_166_hidden_01",
+          "total_score": -35.10105400757893,
+          "claim_log_likelihood": -35.10105400757893,
+          "consistency_reward": 0.0,
+          "inconsistency_penalty": -0.0,
+          "information_counts": {
+            "consistent": 0,
+            "inconsistent": 0,
+            "unknown": 14
+          },
+          "custom_score": {
+            "total": 7,
+            "outsider_count_points": 2,
+            "minion_type_points": 0,
+            "minion_types_exact_match": false,
+            "evil_identification_points": 2,
+            "evil_specific_role_points": 2,
+            "demon_bonus_points": 0,
+            "good_specific_role_points": 1
+          },
+          "initial_roles": {
+            "1": "Mayor",
+            "2": "Poisoner",
+            "3": "Drunk",
+            "4": "Butler",
+            "5": "Undertaker",
+            "6": "Empath",
+            "7": "Scarlet Woman",
+            "8": "Virgin",
+            "9": "Soldier",
+            "10": "Imp",
+            "11": "Ravenkeeper",
+            "12": "Fortune Teller"
+          }
+        },
+        {
+          "candidate_id": "candidate_166_hidden_02",
+          "total_score": -35.10105400757893,
+          "claim_log_likelihood": -35.10105400757893,
+          "consistency_reward": 0.0,
+          "inconsistency_penalty": -0.0,
+          "information_counts": {
+            "consistent": 0,
+            "inconsistent": 0,
+            "unknown": 14
+          },
+          "custom_score": {
+            "total": 7,
+            "outsider_count_points": 2,
+            "minion_type_points": 0,
+            "minion_types_exact_match": false,
+            "evil_identification_points": 2,
+            "evil_specific_role_points": 2,
+            "demon_bonus_points": 0,
+            "good_specific_role_points": 1
+          },
+          "initial_roles": {
+            "1": "Mayor",
+            "2": "Poisoner",
+            "3": "Drunk",
+            "4": "Butler",
+            "5": "Undertaker",
+            "6": "Empath",
+            "7": "Scarlet Woman",
+            "8": "Virgin",
+            "9": "Soldier",
+            "10": "Imp",
+            "11": "Ravenkeeper",
+            "12": "Fortune Teller"
+          }
+        },
+        {
+          "candidate_id": "candidate_021_hidden_01",
+          "total_score": -35.655566292467206,
+          "claim_log_likelihood": -31.655566292467206,
+          "consistency_reward": 0.0,
+          "inconsistency_penalty": -4.0,
+          "information_counts": {
+            "consistent": 1,
+            "inconsistent": 2,
+            "unknown": 11
+          },
+          "custom_score": {
+            "total": 5,
+            "outsider_count_points": 2,
+            "minion_type_points": 0,
+            "minion_types_exact_match": false,
+            "evil_identification_points": 0,
+            "evil_specific_role_points": 0,
+            "demon_bonus_points": 0,
+            "good_specific_role_points": 3
+          },
+          "initial_roles": {
+            "1": "Empath",
+            "2": "Scarlet Woman",
+            "3": "Drunk",
+            "4": "Chef",
+            "5": "Ravenkeeper",
+            "6": "Washerwoman",
+            "7": "Saint",
+            "8": "Virgin",
+            "9": "Imp",
+            "10": "Mayor",
+            "11": "Undertaker",
+            "12": "Poisoner"
+          }
+        },
+        {
+          "candidate_id": "candidate_021_hidden_02",
+          "total_score": -35.655566292467206,
+          "claim_log_likelihood": -31.655566292467206,
+          "consistency_reward": 0.0,
+          "inconsistency_penalty": -4.0,
+          "information_counts": {
+            "consistent": 1,
+            "inconsistent": 2,
+            "unknown": 11
+          },
+          "custom_score": {
+            "total": 5,
+            "outsider_count_points": 2,
+            "minion_type_points": 0,
+            "minion_types_exact_match": false,
+            "evil_identification_points": 0,
+            "evil_specific_role_points": 0,
+            "demon_bonus_points": 0,
+            "good_specific_role_points": 3
+          },
+          "initial_roles": {
+            "1": "Empath",
+            "2": "Scarlet Woman",
+            "3": "Drunk",
+            "4": "Chef",
+            "5": "Ravenkeeper",
+            "6": "Washerwoman",
+            "7": "Saint",
+            "8": "Virgin",
+            "9": "Imp",
+            "10": "Mayor",
+            "11": "Undertaker",
+            "12": "Poisoner"
+          }
+        },
+        {
+          "candidate_id": "candidate_275_hidden_01",
+          "total_score": -36.48880263701002,
+          "claim_log_likelihood": -34.48880263701002,
+          "consistency_reward": 0.0,
+          "inconsistency_penalty": -2.0,
+          "information_counts": {
+            "consistent": 0,
+            "inconsistent": 1,
+            "unknown": 13
+          },
+          "custom_score": {
+            "total": 4,
+            "outsider_count_points": 2,
+            "minion_type_points": 0,
+            "minion_types_exact_match": false,
+            "evil_identification_points": 0,
+            "evil_specific_role_points": 0,
+            "demon_bonus_points": 0,
+            "good_specific_role_points": 2
+          },
+          "initial_roles": {
+            "1": "Scarlet Woman",
+            "2": "Recluse",
+            "3": "Investigator",
+            "4": "Drunk",
+            "5": "Chef",
+            "6": "Poisoner",
+            "7": "Mayor",
+            "8": "Virgin",
+            "9": "Imp",
+            "10": "Washerwoman",
+            "11": "Undertaker",
+            "12": "Ravenkeeper"
+          }
+        },
+        {
+          "candidate_id": "candidate_275_hidden_02",
+          "total_score": -36.48880263701002,
+          "claim_log_likelihood": -34.48880263701002,
+          "consistency_reward": 0.0,
+          "inconsistency_penalty": -2.0,
+          "information_counts": {
+            "consistent": 0,
+            "inconsistent": 1,
+            "unknown": 13
+          },
+          "custom_score": {
+            "total": 4,
+            "outsider_count_points": 2,
+            "minion_type_points": 0,
+            "minion_types_exact_match": false,
+            "evil_identification_points": 0,
+            "evil_specific_role_points": 0,
+            "demon_bonus_points": 0,
+            "good_specific_role_points": 2
+          },
+          "initial_roles": {
+            "1": "Scarlet Woman",
+            "2": "Recluse",
+            "3": "Investigator",
+            "4": "Drunk",
+            "5": "Chef",
+            "6": "Poisoner",
+            "7": "Mayor",
+            "8": "Virgin",
+            "9": "Imp",
+            "10": "Washerwoman",
+            "11": "Undertaker",
+            "12": "Ravenkeeper"
+          }
+        },
+        {
+          "candidate_id": "candidate_298_hidden_01",
+          "total_score": -36.825919912453976,
+          "claim_log_likelihood": -34.825919912453976,
+          "consistency_reward": 0.0,
+          "inconsistency_penalty": -2.0,
+          "information_counts": {
+            "consistent": 0,
+            "inconsistent": 1,
+            "unknown": 13
+          },
+          "custom_score": {
+            "total": 2,
+            "outsider_count_points": 0,
+            "minion_type_points": 0,
+            "minion_types_exact_match": false,
+            "evil_identification_points": 0,
+            "evil_specific_role_points": 0,
+            "demon_bonus_points": 0,
+            "good_specific_role_points": 2
+          },
+          "initial_roles": {
+            "1": "Scarlet Woman",
+            "2": "Saint",
+            "3": "Drunk",
+            "4": "Fortune Teller",
+            "5": "Soldier",
+            "6": "Washerwoman",
+            "7": "Butler",
+            "8": "Virgin",
+            "9": "Recluse",
+            "10": "Imp",
+            "11": "Slayer",
+            "12": "Baron"
+          }
+        },
+        {
+          "candidate_id": "candidate_298_hidden_02",
+          "total_score": -36.825919912453976,
+          "claim_log_likelihood": -34.825919912453976,
+          "consistency_reward": 0.0,
+          "inconsistency_penalty": -2.0,
+          "information_counts": {
+            "consistent": 0,
+            "inconsistent": 1,
+            "unknown": 13
+          },
+          "custom_score": {
+            "total": 2,
+            "outsider_count_points": 0,
+            "minion_type_points": 0,
+            "minion_types_exact_match": false,
+            "evil_identification_points": 0,
+            "evil_specific_role_points": 0,
+            "demon_bonus_points": 0,
+            "good_specific_role_points": 2
+          },
+          "initial_roles": {
+            "1": "Scarlet Woman",
+            "2": "Saint",
+            "3": "Drunk",
+            "4": "Fortune Teller",
+            "5": "Soldier",
+            "6": "Washerwoman",
+            "7": "Butler",
+            "8": "Virgin",
+            "9": "Recluse",
+            "10": "Imp",
+            "11": "Slayer",
+            "12": "Baron"
+          }
+        },
+        {
+          "candidate_id": "candidate_264_hidden_01",
+          "total_score": -37.34004309766621,
+          "claim_log_likelihood": -37.34004309766621,
+          "consistency_reward": 0.0,
+          "inconsistency_penalty": -0.0,
+          "information_counts": {
+            "consistent": 0,
+            "inconsistent": 0,
+            "unknown": 14
+          },
+          "custom_score": {
+            "total": 9,
+            "outsider_count_points": 2,
+            "minion_type_points": 0,
+            "minion_types_exact_match": false,
+            "evil_identification_points": 2,
+            "evil_specific_role_points": 2,
+            "demon_bonus_points": 0,
+            "good_specific_role_points": 3
+          },
+          "initial_roles": {
+            "1": "Empath",
+            "2": "Recluse",
+            "3": "Soldier",
+            "4": "Butler",
+            "5": "Investigator",
+            "6": "Fortune Teller",
+            "7": "Scarlet Woman",
+            "8": "Virgin",
+            "9": "Imp",
+            "10": "Poisoner",
+            "11": "Washerwoman",
+            "12": "Slayer"
+          }
+        }
+      ]
+    },
+    "0.25": {
+      "candidate_count": 526,
+      "top_candidate_id": "candidate_083_hidden_01",
+      "top_total_score": -30.723966928904687,
+      "top_claim_log_likelihood": -28.723966928904687,
+      "top_consistency_reward": 0.0,
+      "top_inconsistency_penalty": -2.0,
+      "top_information_counts": {
+        "consistent": 0,
+        "inconsistent": 1,
+        "unknown": 13
+      },
+      "top_roles": {
+        "1": "Librarian",
+        "2": "Monk",
+        "3": "Butler",
+        "4": "Drunk",
+        "5": "Spy",
+        "6": "Empath",
+        "7": "Scarlet Woman",
+        "8": "Virgin",
+        "9": "Investigator",
+        "10": "Imp",
+        "11": "Mayor",
+        "12": "Ravenkeeper"
+      },
+      "true_role_map": {
+        "1": "Drunk",
+        "2": "Recluse",
+        "3": "Empath",
+        "4": "Spy",
+        "5": "Investigator",
+        "6": "Washerwoman",
+        "7": "Scarlet Woman",
+        "8": "Virgin",
+        "9": "Fortune Teller",
+        "10": "Mayor",
+        "11": "Imp",
+        "12": "Soldier"
+      },
+      "top_role_accuracy": 0.16666666666666666,
+      "top_alignment_accuracy": 0.6666666666666666,
+      "exact_role_correct_by_seat": {
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false,
+        "5": false,
+        "6": false,
+        "7": true,
+        "8": true,
+        "9": false,
+        "10": false,
+        "11": false,
+        "12": false
+      },
+      "alignment_correct_by_seat": {
+        "1": true,
+        "2": true,
+        "3": true,
+        "4": false,
+        "5": false,
+        "6": true,
+        "7": true,
+        "8": true,
+        "9": true,
+        "10": false,
+        "11": false,
+        "12": true
+      },
+      "predicted_outsider_count": 2,
+      "true_outsider_count": 2,
+      "custom_score": {
+        "total": 9,
+        "outsider_count_points": 2,
+        "minion_type_points": 2,
+        "minion_types_exact_match": true,
+        "evil_identification_points": 2,
+        "evil_specific_role_points": 2,
+        "demon_bonus_points": 0,
+        "good_specific_role_points": 1
+      },
+      "top_candidates": [
+        {
+          "candidate_id": "candidate_083_hidden_01",
+          "total_score": -30.723966928904687,
+          "claim_log_likelihood": -28.723966928904687,
+          "consistency_reward": 0.0,
+          "inconsistency_penalty": -2.0,
+          "information_counts": {
+            "consistent": 0,
+            "inconsistent": 1,
+            "unknown": 13
+          },
+          "custom_score": {
+            "total": 9,
+            "outsider_count_points": 2,
+            "minion_type_points": 2,
+            "minion_types_exact_match": true,
+            "evil_identification_points": 2,
+            "evil_specific_role_points": 2,
+            "demon_bonus_points": 0,
+            "good_specific_role_points": 1
+          },
+          "initial_roles": {
+            "1": "Librarian",
+            "2": "Monk",
+            "3": "Butler",
+            "4": "Drunk",
+            "5": "Spy",
+            "6": "Empath",
+            "7": "Scarlet Woman",
+            "8": "Virgin",
+            "9": "Investigator",
+            "10": "Imp",
+            "11": "Mayor",
+            "12": "Ravenkeeper"
+          }
+        },
+        {
+          "candidate_id": "candidate_166_hidden_01",
+          "total_score": -35.10105400757893,
+          "claim_log_likelihood": -35.10105400757893,
+          "consistency_reward": 0.0,
+          "inconsistency_penalty": -0.0,
+          "information_counts": {
+            "consistent": 0,
+            "inconsistent": 0,
+            "unknown": 14
+          },
+          "custom_score": {
+            "total": 7,
+            "outsider_count_points": 2,
+            "minion_type_points": 0,
+            "minion_types_exact_match": false,
+            "evil_identification_points": 2,
+            "evil_specific_role_points": 2,
+            "demon_bonus_points": 0,
+            "good_specific_role_points": 1
+          },
+          "initial_roles": {
+            "1": "Mayor",
+            "2": "Poisoner",
+            "3": "Drunk",
+            "4": "Butler",
+            "5": "Undertaker",
+            "6": "Empath",
+            "7": "Scarlet Woman",
+            "8": "Virgin",
+            "9": "Soldier",
+            "10": "Imp",
+            "11": "Ravenkeeper",
+            "12": "Fortune Teller"
+          }
+        },
+        {
+          "candidate_id": "candidate_166_hidden_02",
+          "total_score": -35.10105400757893,
+          "claim_log_likelihood": -35.10105400757893,
+          "consistency_reward": 0.0,
+          "inconsistency_penalty": -0.0,
+          "information_counts": {
+            "consistent": 0,
+            "inconsistent": 0,
+            "unknown": 14
+          },
+          "custom_score": {
+            "total": 7,
+            "outsider_count_points": 2,
+            "minion_type_points": 0,
+            "minion_types_exact_match": false,
+            "evil_identification_points": 2,
+            "evil_specific_role_points": 2,
+            "demon_bonus_points": 0,
+            "good_specific_role_points": 1
+          },
+          "initial_roles": {
+            "1": "Mayor",
+            "2": "Poisoner",
+            "3": "Drunk",
+            "4": "Butler",
+            "5": "Undertaker",
+            "6": "Empath",
+            "7": "Scarlet Woman",
+            "8": "Virgin",
+            "9": "Soldier",
+            "10": "Imp",
+            "11": "Ravenkeeper",
+            "12": "Fortune Teller"
+          }
+        },
+        {
+          "candidate_id": "candidate_021_hidden_01",
+          "total_score": -35.405566292467206,
+          "claim_log_likelihood": -31.655566292467206,
+          "consistency_reward": 0.25,
+          "inconsistency_penalty": -4.0,
+          "information_counts": {
+            "consistent": 1,
+            "inconsistent": 2,
+            "unknown": 11
+          },
+          "custom_score": {
+            "total": 5,
+            "outsider_count_points": 2,
+            "minion_type_points": 0,
+            "minion_types_exact_match": false,
+            "evil_identification_points": 0,
+            "evil_specific_role_points": 0,
+            "demon_bonus_points": 0,
+            "good_specific_role_points": 3
+          },
+          "initial_roles": {
+            "1": "Empath",
+            "2": "Scarlet Woman",
+            "3": "Drunk",
+            "4": "Chef",
+            "5": "Ravenkeeper",
+            "6": "Washerwoman",
+            "7": "Saint",
+            "8": "Virgin",
+            "9": "Imp",
+            "10": "Mayor",
+            "11": "Undertaker",
+            "12": "Poisoner"
+          }
+        },
+        {
+          "candidate_id": "candidate_021_hidden_02",
+          "total_score": -35.405566292467206,
+          "claim_log_likelihood": -31.655566292467206,
+          "consistency_reward": 0.25,
+          "inconsistency_penalty": -4.0,
+          "information_counts": {
+            "consistent": 1,
+            "inconsistent": 2,
+            "unknown": 11
+          },
+          "custom_score": {
+            "total": 5,
+            "outsider_count_points": 2,
+            "minion_type_points": 0,
+            "minion_types_exact_match": false,
+            "evil_identification_points": 0,
+            "evil_specific_role_points": 0,
+            "demon_bonus_points": 0,
+            "good_specific_role_points": 3
+          },
+          "initial_roles": {
+            "1": "Empath",
+            "2": "Scarlet Woman",
+            "3": "Drunk",
+            "4": "Chef",
+            "5": "Ravenkeeper",
+            "6": "Washerwoman",
+            "7": "Saint",
+            "8": "Virgin",
+            "9": "Imp",
+            "10": "Mayor",
+            "11": "Undertaker",
+            "12": "Poisoner"
+          }
+        },
+        {
+          "candidate_id": "candidate_275_hidden_01",
+          "total_score": -36.48880263701002,
+          "claim_log_likelihood": -34.48880263701002,
+          "consistency_reward": 0.0,
+          "inconsistency_penalty": -2.0,
+          "information_counts": {
+            "consistent": 0,
+            "inconsistent": 1,
+            "unknown": 13
+          },
+          "custom_score": {
+            "total": 4,
+            "outsider_count_points": 2,
+            "minion_type_points": 0,
+            "minion_types_exact_match": false,
+            "evil_identification_points": 0,
+            "evil_specific_role_points": 0,
+            "demon_bonus_points": 0,
+            "good_specific_role_points": 2
+          },
+          "initial_roles": {
+            "1": "Scarlet Woman",
+            "2": "Recluse",
+            "3": "Investigator",
+            "4": "Drunk",
+            "5": "Chef",
+            "6": "Poisoner",
+            "7": "Mayor",
+            "8": "Virgin",
+            "9": "Imp",
+            "10": "Washerwoman",
+            "11": "Undertaker",
+            "12": "Ravenkeeper"
+          }
+        },
+        {
+          "candidate_id": "candidate_275_hidden_02",
+          "total_score": -36.48880263701002,
+          "claim_log_likelihood": -34.48880263701002,
+          "consistency_reward": 0.0,
+          "inconsistency_penalty": -2.0,
+          "information_counts": {
+            "consistent": 0,
+            "inconsistent": 1,
+            "unknown": 13
+          },
+          "custom_score": {
+            "total": 4,
+            "outsider_count_points": 2,
+            "minion_type_points": 0,
+            "minion_types_exact_match": false,
+            "evil_identification_points": 0,
+            "evil_specific_role_points": 0,
+            "demon_bonus_points": 0,
+            "good_specific_role_points": 2
+          },
+          "initial_roles": {
+            "1": "Scarlet Woman",
+            "2": "Recluse",
+            "3": "Investigator",
+            "4": "Drunk",
+            "5": "Chef",
+            "6": "Poisoner",
+            "7": "Mayor",
+            "8": "Virgin",
+            "9": "Imp",
+            "10": "Washerwoman",
+            "11": "Undertaker",
+            "12": "Ravenkeeper"
+          }
+        },
+        {
+          "candidate_id": "candidate_298_hidden_01",
+          "total_score": -36.825919912453976,
+          "claim_log_likelihood": -34.825919912453976,
+          "consistency_reward": 0.0,
+          "inconsistency_penalty": -2.0,
+          "information_counts": {
+            "consistent": 0,
+            "inconsistent": 1,
+            "unknown": 13
+          },
+          "custom_score": {
+            "total": 2,
+            "outsider_count_points": 0,
+            "minion_type_points": 0,
+            "minion_types_exact_match": false,
+            "evil_identification_points": 0,
+            "evil_specific_role_points": 0,
+            "demon_bonus_points": 0,
+            "good_specific_role_points": 2
+          },
+          "initial_roles": {
+            "1": "Scarlet Woman",
+            "2": "Saint",
+            "3": "Drunk",
+            "4": "Fortune Teller",
+            "5": "Soldier",
+            "6": "Washerwoman",
+            "7": "Butler",
+            "8": "Virgin",
+            "9": "Recluse",
+            "10": "Imp",
+            "11": "Slayer",
+            "12": "Baron"
+          }
+        },
+        {
+          "candidate_id": "candidate_298_hidden_02",
+          "total_score": -36.825919912453976,
+          "claim_log_likelihood": -34.825919912453976,
+          "consistency_reward": 0.0,
+          "inconsistency_penalty": -2.0,
+          "information_counts": {
+            "consistent": 0,
+            "inconsistent": 1,
+            "unknown": 13
+          },
+          "custom_score": {
+            "total": 2,
+            "outsider_count_points": 0,
+            "minion_type_points": 0,
+            "minion_types_exact_match": false,
+            "evil_identification_points": 0,
+            "evil_specific_role_points": 0,
+            "demon_bonus_points": 0,
+            "good_specific_role_points": 2
+          },
+          "initial_roles": {
+            "1": "Scarlet Woman",
+            "2": "Saint",
+            "3": "Drunk",
+            "4": "Fortune Teller",
+            "5": "Soldier",
+            "6": "Washerwoman",
+            "7": "Butler",
+            "8": "Virgin",
+            "9": "Recluse",
+            "10": "Imp",
+            "11": "Slayer",
+            "12": "Baron"
+          }
+        },
+        {
+          "candidate_id": "candidate_135_hidden_01",
+          "total_score": -37.081613554653835,
+          "claim_log_likelihood": -37.831613554653835,
+          "consistency_reward": 0.75,
+          "inconsistency_penalty": -0.0,
+          "information_counts": {
+            "consistent": 3,
+            "inconsistent": 0,
+            "unknown": 11
+          },
+          "custom_score": {
+            "total": 6,
+            "outsider_count_points": 2,
+            "minion_type_points": 2,
+            "minion_types_exact_match": true,
+            "evil_identification_points": 0,
+            "evil_specific_role_points": 0,
+            "demon_bonus_points": 0,
+            "good_specific_role_points": 2
+          },
+          "initial_roles": {
+            "1": "Librarian",
+            "2": "Imp",
+            "3": "Spy",
+            "4": "Chef",
+            "5": "Investigator",
+            "6": "Scarlet Woman",
+            "7": "Empath",
+            "8": "Virgin",
+            "9": "Recluse",
+            "10": "Ravenkeeper",
+            "11": "Washerwoman",
+            "12": "Butler"
+          }
+        }
+      ]
+    },
+    "0.5": {
+      "candidate_count": 526,
+      "top_candidate_id": "candidate_083_hidden_01",
+      "top_total_score": -30.723966928904687,
+      "top_claim_log_likelihood": -28.723966928904687,
+      "top_consistency_reward": 0.0,
+      "top_inconsistency_penalty": -2.0,
+      "top_information_counts": {
+        "consistent": 0,
+        "inconsistent": 1,
+        "unknown": 13
+      },
+      "top_roles": {
+        "1": "Librarian",
+        "2": "Monk",
+        "3": "Butler",
+        "4": "Drunk",
+        "5": "Spy",
+        "6": "Empath",
+        "7": "Scarlet Woman",
+        "8": "Virgin",
+        "9": "Investigator",
+        "10": "Imp",
+        "11": "Mayor",
+        "12": "Ravenkeeper"
+      },
+      "true_role_map": {
+        "1": "Drunk",
+        "2": "Recluse",
+        "3": "Empath",
+        "4": "Spy",
+        "5": "Investigator",
+        "6": "Washerwoman",
+        "7": "Scarlet Woman",
+        "8": "Virgin",
+        "9": "Fortune Teller",
+        "10": "Mayor",
+        "11": "Imp",
+        "12": "Soldier"
+      },
+      "top_role_accuracy": 0.16666666666666666,
+      "top_alignment_accuracy": 0.6666666666666666,
+      "exact_role_correct_by_seat": {
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false,
+        "5": false,
+        "6": false,
+        "7": true,
+        "8": true,
+        "9": false,
+        "10": false,
+        "11": false,
+        "12": false
+      },
+      "alignment_correct_by_seat": {
+        "1": true,
+        "2": true,
+        "3": true,
+        "4": false,
+        "5": false,
+        "6": true,
+        "7": true,
+        "8": true,
+        "9": true,
+        "10": false,
+        "11": false,
+        "12": true
+      },
+      "predicted_outsider_count": 2,
+      "true_outsider_count": 2,
+      "custom_score": {
+        "total": 9,
+        "outsider_count_points": 2,
+        "minion_type_points": 2,
+        "minion_types_exact_match": true,
+        "evil_identification_points": 2,
+        "evil_specific_role_points": 2,
+        "demon_bonus_points": 0,
+        "good_specific_role_points": 1
+      },
+      "top_candidates": [
+        {
+          "candidate_id": "candidate_083_hidden_01",
+          "total_score": -30.723966928904687,
+          "claim_log_likelihood": -28.723966928904687,
+          "consistency_reward": 0.0,
+          "inconsistency_penalty": -2.0,
+          "information_counts": {
+            "consistent": 0,
+            "inconsistent": 1,
+            "unknown": 13
+          },
+          "custom_score": {
+            "total": 9,
+            "outsider_count_points": 2,
+            "minion_type_points": 2,
+            "minion_types_exact_match": true,
+            "evil_identification_points": 2,
+            "evil_specific_role_points": 2,
+            "demon_bonus_points": 0,
+            "good_specific_role_points": 1
+          },
+          "initial_roles": {
+            "1": "Librarian",
+            "2": "Monk",
+            "3": "Butler",
+            "4": "Drunk",
+            "5": "Spy",
+            "6": "Empath",
+            "7": "Scarlet Woman",
+            "8": "Virgin",
+            "9": "Investigator",
+            "10": "Imp",
+            "11": "Mayor",
+            "12": "Ravenkeeper"
+          }
+        },
+        {
+          "candidate_id": "candidate_166_hidden_01",
+          "total_score": -35.10105400757893,
+          "claim_log_likelihood": -35.10105400757893,
+          "consistency_reward": 0.0,
+          "inconsistency_penalty": -0.0,
+          "information_counts": {
+            "consistent": 0,
+            "inconsistent": 0,
+            "unknown": 14
+          },
+          "custom_score": {
+            "total": 7,
+            "outsider_count_points": 2,
+            "minion_type_points": 0,
+            "minion_types_exact_match": false,
+            "evil_identification_points": 2,
+            "evil_specific_role_points": 2,
+            "demon_bonus_points": 0,
+            "good_specific_role_points": 1
+          },
+          "initial_roles": {
+            "1": "Mayor",
+            "2": "Poisoner",
+            "3": "Drunk",
+            "4": "Butler",
+            "5": "Undertaker",
+            "6": "Empath",
+            "7": "Scarlet Woman",
+            "8": "Virgin",
+            "9": "Soldier",
+            "10": "Imp",
+            "11": "Ravenkeeper",
+            "12": "Fortune Teller"
+          }
+        },
+        {
+          "candidate_id": "candidate_166_hidden_02",
+          "total_score": -35.10105400757893,
+          "claim_log_likelihood": -35.10105400757893,
+          "consistency_reward": 0.0,
+          "inconsistency_penalty": -0.0,
+          "information_counts": {
+            "consistent": 0,
+            "inconsistent": 0,
+            "unknown": 14
+          },
+          "custom_score": {
+            "total": 7,
+            "outsider_count_points": 2,
+            "minion_type_points": 0,
+            "minion_types_exact_match": false,
+            "evil_identification_points": 2,
+            "evil_specific_role_points": 2,
+            "demon_bonus_points": 0,
+            "good_specific_role_points": 1
+          },
+          "initial_roles": {
+            "1": "Mayor",
+            "2": "Poisoner",
+            "3": "Drunk",
+            "4": "Butler",
+            "5": "Undertaker",
+            "6": "Empath",
+            "7": "Scarlet Woman",
+            "8": "Virgin",
+            "9": "Soldier",
+            "10": "Imp",
+            "11": "Ravenkeeper",
+            "12": "Fortune Teller"
+          }
+        },
+        {
+          "candidate_id": "candidate_021_hidden_01",
+          "total_score": -35.155566292467206,
+          "claim_log_likelihood": -31.655566292467206,
+          "consistency_reward": 0.5,
+          "inconsistency_penalty": -4.0,
+          "information_counts": {
+            "consistent": 1,
+            "inconsistent": 2,
+            "unknown": 11
+          },
+          "custom_score": {
+            "total": 5,
+            "outsider_count_points": 2,
+            "minion_type_points": 0,
+            "minion_types_exact_match": false,
+            "evil_identification_points": 0,
+            "evil_specific_role_points": 0,
+            "demon_bonus_points": 0,
+            "good_specific_role_points": 3
+          },
+          "initial_roles": {
+            "1": "Empath",
+            "2": "Scarlet Woman",
+            "3": "Drunk",
+            "4": "Chef",
+            "5": "Ravenkeeper",
+            "6": "Washerwoman",
+            "7": "Saint",
+            "8": "Virgin",
+            "9": "Imp",
+            "10": "Mayor",
+            "11": "Undertaker",
+            "12": "Poisoner"
+          }
+        },
+        {
+          "candidate_id": "candidate_021_hidden_02",
+          "total_score": -35.155566292467206,
+          "claim_log_likelihood": -31.655566292467206,
+          "consistency_reward": 0.5,
+          "inconsistency_penalty": -4.0,
+          "information_counts": {
+            "consistent": 1,
+            "inconsistent": 2,
+            "unknown": 11
+          },
+          "custom_score": {
+            "total": 5,
+            "outsider_count_points": 2,
+            "minion_type_points": 0,
+            "minion_types_exact_match": false,
+            "evil_identification_points": 0,
+            "evil_specific_role_points": 0,
+            "demon_bonus_points": 0,
+            "good_specific_role_points": 3
+          },
+          "initial_roles": {
+            "1": "Empath",
+            "2": "Scarlet Woman",
+            "3": "Drunk",
+            "4": "Chef",
+            "5": "Ravenkeeper",
+            "6": "Washerwoman",
+            "7": "Saint",
+            "8": "Virgin",
+            "9": "Imp",
+            "10": "Mayor",
+            "11": "Undertaker",
+            "12": "Poisoner"
+          }
+        },
+        {
+          "candidate_id": "candidate_135_hidden_01",
+          "total_score": -36.331613554653835,
+          "claim_log_likelihood": -37.831613554653835,
+          "consistency_reward": 1.5,
+          "inconsistency_penalty": -0.0,
+          "information_counts": {
+            "consistent": 3,
+            "inconsistent": 0,
+            "unknown": 11
+          },
+          "custom_score": {
+            "total": 6,
+            "outsider_count_points": 2,
+            "minion_type_points": 2,
+            "minion_types_exact_match": true,
+            "evil_identification_points": 0,
+            "evil_specific_role_points": 0,
+            "demon_bonus_points": 0,
+            "good_specific_role_points": 2
+          },
+          "initial_roles": {
+            "1": "Librarian",
+            "2": "Imp",
+            "3": "Spy",
+            "4": "Chef",
+            "5": "Investigator",
+            "6": "Scarlet Woman",
+            "7": "Empath",
+            "8": "Virgin",
+            "9": "Recluse",
+            "10": "Ravenkeeper",
+            "11": "Washerwoman",
+            "12": "Butler"
+          }
+        },
+        {
+          "candidate_id": "candidate_275_hidden_01",
+          "total_score": -36.48880263701002,
+          "claim_log_likelihood": -34.48880263701002,
+          "consistency_reward": 0.0,
+          "inconsistency_penalty": -2.0,
+          "information_counts": {
+            "consistent": 0,
+            "inconsistent": 1,
+            "unknown": 13
+          },
+          "custom_score": {
+            "total": 4,
+            "outsider_count_points": 2,
+            "minion_type_points": 0,
+            "minion_types_exact_match": false,
+            "evil_identification_points": 0,
+            "evil_specific_role_points": 0,
+            "demon_bonus_points": 0,
+            "good_specific_role_points": 2
+          },
+          "initial_roles": {
+            "1": "Scarlet Woman",
+            "2": "Recluse",
+            "3": "Investigator",
+            "4": "Drunk",
+            "5": "Chef",
+            "6": "Poisoner",
+            "7": "Mayor",
+            "8": "Virgin",
+            "9": "Imp",
+            "10": "Washerwoman",
+            "11": "Undertaker",
+            "12": "Ravenkeeper"
+          }
+        },
+        {
+          "candidate_id": "candidate_275_hidden_02",
+          "total_score": -36.48880263701002,
+          "claim_log_likelihood": -34.48880263701002,
+          "consistency_reward": 0.0,
+          "inconsistency_penalty": -2.0,
+          "information_counts": {
+            "consistent": 0,
+            "inconsistent": 1,
+            "unknown": 13
+          },
+          "custom_score": {
+            "total": 4,
+            "outsider_count_points": 2,
+            "minion_type_points": 0,
+            "minion_types_exact_match": false,
+            "evil_identification_points": 0,
+            "evil_specific_role_points": 0,
+            "demon_bonus_points": 0,
+            "good_specific_role_points": 2
+          },
+          "initial_roles": {
+            "1": "Scarlet Woman",
+            "2": "Recluse",
+            "3": "Investigator",
+            "4": "Drunk",
+            "5": "Chef",
+            "6": "Poisoner",
+            "7": "Mayor",
+            "8": "Virgin",
+            "9": "Imp",
+            "10": "Washerwoman",
+            "11": "Undertaker",
+            "12": "Ravenkeeper"
+          }
+        },
+        {
+          "candidate_id": "candidate_298_hidden_01",
+          "total_score": -36.825919912453976,
+          "claim_log_likelihood": -34.825919912453976,
+          "consistency_reward": 0.0,
+          "inconsistency_penalty": -2.0,
+          "information_counts": {
+            "consistent": 0,
+            "inconsistent": 1,
+            "unknown": 13
+          },
+          "custom_score": {
+            "total": 2,
+            "outsider_count_points": 0,
+            "minion_type_points": 0,
+            "minion_types_exact_match": false,
+            "evil_identification_points": 0,
+            "evil_specific_role_points": 0,
+            "demon_bonus_points": 0,
+            "good_specific_role_points": 2
+          },
+          "initial_roles": {
+            "1": "Scarlet Woman",
+            "2": "Saint",
+            "3": "Drunk",
+            "4": "Fortune Teller",
+            "5": "Soldier",
+            "6": "Washerwoman",
+            "7": "Butler",
+            "8": "Virgin",
+            "9": "Recluse",
+            "10": "Imp",
+            "11": "Slayer",
+            "12": "Baron"
+          }
+        },
+        {
+          "candidate_id": "candidate_298_hidden_02",
+          "total_score": -36.825919912453976,
+          "claim_log_likelihood": -34.825919912453976,
+          "consistency_reward": 0.0,
+          "inconsistency_penalty": -2.0,
+          "information_counts": {
+            "consistent": 0,
+            "inconsistent": 1,
+            "unknown": 13
+          },
+          "custom_score": {
+            "total": 2,
+            "outsider_count_points": 0,
+            "minion_type_points": 0,
+            "minion_types_exact_match": false,
+            "evil_identification_points": 0,
+            "evil_specific_role_points": 0,
+            "demon_bonus_points": 0,
+            "good_specific_role_points": 2
+          },
+          "initial_roles": {
+            "1": "Scarlet Woman",
+            "2": "Saint",
+            "3": "Drunk",
+            "4": "Fortune Teller",
+            "5": "Soldier",
+            "6": "Washerwoman",
+            "7": "Butler",
+            "8": "Virgin",
+            "9": "Recluse",
+            "10": "Imp",
+            "11": "Slayer",
+            "12": "Baron"
+          }
+        }
+      ]
+    }
+  }
+}

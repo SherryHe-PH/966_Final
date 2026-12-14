@@ -1,0 +1,196 @@
+{
+  "game_id": "game_20",
+  "purpose": "answer-key-world checker audit only; not inference",
+  "setup_validation": "Valid Trouble Brewing setup.",
+  "poison_targets_used": {
+    "1": 1,
+    "2": 2,
+    "3": 2
+  },
+  "checked_report_count": 15,
+  "status_counts": {
+    "consistent": 5,
+    "inconsistent": 0,
+    "unknown": 10
+  },
+  "inconsistent_reports": [],
+  "results": [
+    {
+      "status": "consistent",
+      "event_id": 3,
+      "reporter": 3,
+      "ability": "Librarian",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [
+        1
+      ],
+      "reason": "Reported value 1 is possible. Information attributed to night 1 using first_night_only. Poisoner targeted seat 1, not reporter 3, on night 1."
+    },
+    {
+      "status": "consistent",
+      "event_id": 5,
+      "reporter": 5,
+      "ability": "Chef",
+      "reported_value": 0,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [
+        0
+      ],
+      "reason": "Reported value 0 is possible. Information attributed to night 1 using first_night_only. Poisoner targeted seat 1, not reporter 5, on night 1."
+    },
+    {
+      "status": "unknown",
+      "event_id": 7,
+      "reporter": 7,
+      "ability": "Washerwoman",
+      "reported_value": null,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [],
+      "reason": "Reporter is the Drunk and believes they are this Townsfolk role; their information may be false."
+    },
+    {
+      "status": "unknown",
+      "event_id": 10,
+      "reporter": 12,
+      "ability": "Investigator",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [],
+      "reason": "Investigator report gives a character but no player seat(s) to check."
+    },
+    {
+      "status": "consistent",
+      "event_id": 12,
+      "reporter": 14,
+      "ability": "Empath",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [
+        0,
+        1
+      ],
+      "reason": "Reported value 1 is possible. Information attributed to night 1 using ordered_same_ability_reports. Poisoner targeted seat 1, not reporter 14, on night 1."
+    },
+    {
+      "status": "unknown",
+      "event_id": 14,
+      "reporter": 7,
+      "ability": "Washerwoman",
+      "reported_value": 1,
+      "information_night": null,
+      "attribution_method": null,
+      "possible_values": [],
+      "reason": "More Washerwoman reports were recorded than can be attributed to distinct applicable nights."
+    },
+    {
+      "status": "unknown",
+      "event_id": 15,
+      "reporter": 9,
+      "ability": "Investigator",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Poisoner, not Investigator; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 19,
+      "reporter": 8,
+      "ability": "Slayer",
+      "reported_value": null,
+      "information_night": null,
+      "attribution_method": null,
+      "possible_values": [],
+      "reason": "No automatic timing rule for Slayer."
+    },
+    {
+      "status": "unknown",
+      "event_id": 35,
+      "reporter": 11,
+      "ability": "Monk",
+      "reported_value": null,
+      "information_night": 2,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Spy, not Monk; this may be a bluff."
+    },
+    {
+      "status": "consistent",
+      "event_id": 37,
+      "reporter": 2,
+      "ability": "Fortune Teller",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [
+        0,
+        1
+      ],
+      "reason": "Reported value 1 is possible. Information attributed to night 1 using ordered_same_ability_reports. Poisoner targeted seat 1, not reporter 2, on night 1."
+    },
+    {
+      "status": "unknown",
+      "event_id": 38,
+      "reporter": 2,
+      "ability": "Fortune Teller",
+      "reported_value": 0,
+      "information_night": 2,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "The ability owner was poisoned on the information night, so the result may be false. Reporter was targeted on information night 2."
+    },
+    {
+      "status": "consistent",
+      "event_id": 52,
+      "reporter": 13,
+      "ability": "Undertaker",
+      "reported_value": null,
+      "information_night": 3,
+      "attribution_method": "undertaker_executed_player",
+      "possible_values": [
+        1
+      ],
+      "reason": "Reported character Virgin is possible for executed player 1. Poisoner targeted seat 2, not reporter 13, on night 3."
+    },
+    {
+      "status": "unknown",
+      "event_id": 53,
+      "reporter": 11,
+      "ability": "Monk",
+      "reported_value": null,
+      "information_night": 3,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Spy, not Monk; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 54,
+      "reporter": 2,
+      "ability": "Fortune Teller",
+      "reported_value": 0,
+      "information_night": 3,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "The ability owner was poisoned on the information night, so the result may be false. Reporter was targeted on information night 3."
+    },
+    {
+      "status": "unknown",
+      "event_id": 60,
+      "reporter": 2,
+      "ability": "Fortune Teller",
+      "reported_value": 1,
+      "information_night": 4,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Poison status is unresolved. Candidate has an active Poisoner but no target recorded for night 4."
+    }
+  ]
+}

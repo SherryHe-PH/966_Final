@@ -1,0 +1,122 @@
+{
+  "game_id": "game_05",
+  "purpose": "answer-key-world checker audit only; not inference",
+  "setup_validation": "Valid Trouble Brewing setup.",
+  "poison_targets_used": {},
+  "checked_report_count": 9,
+  "status_counts": {
+    "consistent": 4,
+    "inconsistent": 0,
+    "unknown": 5
+  },
+  "inconsistent_reports": [],
+  "results": [
+    {
+      "status": "unknown",
+      "event_id": 1,
+      "reporter": 2,
+      "ability": "Investigator",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [],
+      "reason": "Reporter is the Drunk and believes they are this Townsfolk role; their information may be false."
+    },
+    {
+      "status": "unknown",
+      "event_id": 3,
+      "reporter": 7,
+      "ability": "Librarian",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Scarlet Woman, not Librarian; this may be a bluff."
+    },
+    {
+      "status": "consistent",
+      "event_id": 6,
+      "reporter": 6,
+      "ability": "Empath",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [
+        1
+      ],
+      "reason": "Reported value 1 is possible. Information attributed to night 1 using ordered_same_ability_reports. No active Poisoner in the candidate on night 1."
+    },
+    {
+      "status": "unknown",
+      "event_id": 7,
+      "reporter": 8,
+      "ability": "Chef",
+      "reported_value": 0,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [],
+      "reason": "Relayed Chef report has no source_player, so its information owner cannot be identified."
+    },
+    {
+      "status": "consistent",
+      "event_id": 12,
+      "reporter": 6,
+      "ability": "Empath",
+      "reported_value": 1,
+      "information_night": 2,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [
+        1
+      ],
+      "reason": "Reported value 1 is possible. Information attributed to night 2 using ordered_same_ability_reports. No active Poisoner in the candidate on night 2."
+    },
+    {
+      "status": "unknown",
+      "event_id": 19,
+      "reporter": 8,
+      "ability": "Fortune Teller",
+      "reported_value": 0,
+      "information_night": 2,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Could not calculate possible information values."
+    },
+    {
+      "status": "unknown",
+      "event_id": 20,
+      "reporter": 8,
+      "ability": "Fortune Teller",
+      "reported_value": 1,
+      "information_night": 3,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Could not calculate possible information values."
+    },
+    {
+      "status": "consistent",
+      "event_id": 23,
+      "reporter": 4,
+      "ability": "Undertaker",
+      "reported_value": null,
+      "information_night": 2,
+      "attribution_method": "undertaker_executed_player",
+      "possible_values": [
+        1
+      ],
+      "reason": "Reported character Chef is possible for executed player 1. No active Poisoner in the candidate on night 2."
+    },
+    {
+      "status": "consistent",
+      "event_id": 24,
+      "reporter": 4,
+      "ability": "Undertaker",
+      "reported_value": null,
+      "information_night": 3,
+      "attribution_method": "undertaker_executed_player",
+      "possible_values": [
+        1
+      ],
+      "reason": "Reported character Imp is possible for executed player 3. No active Poisoner in the candidate on night 3."
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "game_id": "game_19",
+  "purpose": "answer-key-world checker audit only; not inference",
+  "setup_validation": "Valid Trouble Brewing setup.",
+  "poison_targets_used": {
+    "1": 7,
+    "2": 4,
+    "3": 4,
+    "4": 10
+  },
+  "checked_report_count": 15,
+  "status_counts": {
+    "consistent": 5,
+    "inconsistent": 0,
+    "unknown": 10
+  },
+  "inconsistent_reports": [],
+  "results": [
+    {
+      "status": "unknown",
+      "event_id": 12,
+      "reporter": 8,
+      "ability": "Fortune Teller",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Imp, not Fortune Teller; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 13,
+      "reporter": 8,
+      "ability": "Fortune Teller",
+      "reported_value": 1,
+      "information_night": 2,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Imp, not Fortune Teller; this may be a bluff."
+    },
+    {
+      "status": "consistent",
+      "event_id": 15,
+      "reporter": 5,
+      "ability": "Chef",
+      "reported_value": 0,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [
+        0,
+        1
+      ],
+      "reason": "Reported value 0 is possible. Information attributed to night 1 using first_night_only. Poisoner targeted seat 7, not reporter 5, on night 1."
+    },
+    {
+      "status": "unknown",
+      "event_id": 16,
+      "reporter": 5,
+      "ability": "Undertaker",
+      "reported_value": null,
+      "information_night": 2,
+      "attribution_method": "undertaker_executed_player",
+      "possible_values": [],
+      "reason": "Relayed reports are currently checked only for Chef."
+    },
+    {
+      "status": "consistent",
+      "event_id": 18,
+      "reporter": 9,
+      "ability": "Librarian",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [
+        1
+      ],
+      "reason": "Reported value 1 is possible. Information attributed to night 1 using first_night_only. Poisoner targeted seat 7, not reporter 9, on night 1."
+    },
+    {
+      "status": "unknown",
+      "event_id": 24,
+      "reporter": 3,
+      "ability": "Fortune Teller",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Poisoner, not Fortune Teller; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 25,
+      "reporter": 3,
+      "ability": "Fortune Teller",
+      "reported_value": 0,
+      "information_night": 2,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Poisoner, not Fortune Teller; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 26,
+      "reporter": 3,
+      "ability": "Fortune Teller",
+      "reported_value": 0,
+      "information_night": 3,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Poisoner, not Fortune Teller; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 32,
+      "reporter": 6,
+      "ability": "Slayer",
+      "reported_value": null,
+      "information_night": null,
+      "attribution_method": null,
+      "possible_values": [],
+      "reason": "No automatic timing rule for Slayer."
+    },
+    {
+      "status": "unknown",
+      "event_id": 36,
+      "reporter": 3,
+      "ability": "Fortune Teller",
+      "reported_value": 1,
+      "information_night": 4,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Imp, not Fortune Teller; this may be a bluff."
+    },
+    {
+      "status": "consistent",
+      "event_id": 38,
+      "reporter": 10,
+      "ability": "Undertaker",
+      "reported_value": null,
+      "information_night": 2,
+      "attribution_method": "undertaker_executed_player",
+      "possible_values": [
+        1
+      ],
+      "reason": "Reported character Chef is possible for executed player 5. Poisoner targeted seat 4, not reporter 10, on night 2."
+    },
+    {
+      "status": "consistent",
+      "event_id": 39,
+      "reporter": 10,
+      "ability": "Undertaker",
+      "reported_value": null,
+      "information_night": 4,
+      "attribution_method": "undertaker_executed_player",
+      "possible_values": [
+        1
+      ],
+      "reason": "Reported character Scarlet Woman is possible for executed player 6. No active Poisoner in the candidate on night 4."
+    },
+    {
+      "status": "unknown",
+      "event_id": 41,
+      "reporter": 8,
+      "ability": "Ravenkeeper",
+      "reported_value": null,
+      "information_night": 4,
+      "attribution_method": "ravenkeeper_night_death",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Imp, not Ravenkeeper; this may be a bluff."
+    },
+    {
+      "status": "consistent",
+      "event_id": 42,
+      "reporter": 1,
+      "ability": "Empath",
+      "reported_value": 1,
+      "information_night": 4,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [
+        0,
+        1
+      ],
+      "reason": "Reported value 1 is possible. Information attributed to night 4 using ordered_same_ability_reports. No active Poisoner in the candidate on night 4."
+    },
+    {
+      "status": "unknown",
+      "event_id": 48,
+      "reporter": 3,
+      "ability": "Fortune Teller",
+      "reported_value": 0,
+      "information_night": 5,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Imp, not Fortune Teller; this may be a bluff."
+    }
+  ]
+}

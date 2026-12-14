@@ -1,0 +1,204 @@
+{
+  "game_id": "game_18",
+  "purpose": "answer-key-world checker audit only; not inference",
+  "setup_validation": "Valid Trouble Brewing setup.",
+  "poison_targets_used": {
+    "1": 10
+  },
+  "checked_report_count": 17,
+  "status_counts": {
+    "consistent": 0,
+    "inconsistent": 0,
+    "unknown": 17
+  },
+  "inconsistent_reports": [],
+  "results": [
+    {
+      "status": "unknown",
+      "event_id": 4,
+      "reporter": 9,
+      "ability": "Investigator",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [],
+      "reason": "Relayed reports are currently checked only for Chef."
+    },
+    {
+      "status": "unknown",
+      "event_id": 6,
+      "reporter": 10,
+      "ability": "Librarian",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [],
+      "reason": "The ability owner was poisoned on the information night, so the result may be false. Reporter was targeted on information night 1."
+    },
+    {
+      "status": "unknown",
+      "event_id": 15,
+      "reporter": 11,
+      "ability": "Chef",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [],
+      "reason": "Relayed Chef report has no source_player, so its information owner cannot be identified."
+    },
+    {
+      "status": "unknown",
+      "event_id": 16,
+      "reporter": 9,
+      "ability": "Fortune Teller",
+      "reported_value": 1,
+      "information_night": 2,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Relayed reports are currently checked only for Chef."
+    },
+    {
+      "status": "unknown",
+      "event_id": 18,
+      "reporter": 6,
+      "ability": "Ravenkeeper",
+      "reported_value": null,
+      "information_night": 2,
+      "attribution_method": "ravenkeeper_night_death",
+      "possible_values": [],
+      "reason": "Poison status is unresolved. Candidate has an active Poisoner but no target recorded for night 2."
+    },
+    {
+      "status": "unknown",
+      "event_id": 21,
+      "reporter": 2,
+      "ability": "Washerwoman",
+      "reported_value": null,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [],
+      "reason": "Washerwoman report gives no shown character. The seats may have been intentionally withheld."
+    },
+    {
+      "status": "unknown",
+      "event_id": 30,
+      "reporter": 4,
+      "ability": "Fortune Teller",
+      "reported_value": 1,
+      "information_night": 2,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Imp, not Fortune Teller; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 31,
+      "reporter": 4,
+      "ability": "Fortune Teller",
+      "reported_value": 1,
+      "information_night": 3,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Imp, not Fortune Teller; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 33,
+      "reporter": 7,
+      "ability": "Undertaker",
+      "reported_value": null,
+      "information_night": 2,
+      "attribution_method": "undertaker_executed_player",
+      "possible_values": [],
+      "reason": "Poison status is unresolved. Candidate has an active Poisoner but no target recorded for night 2."
+    },
+    {
+      "status": "unknown",
+      "event_id": 34,
+      "reporter": 7,
+      "ability": "Undertaker",
+      "reported_value": null,
+      "information_night": 3,
+      "attribution_method": "undertaker_executed_player",
+      "possible_values": [],
+      "reason": "Poison status is unresolved. Candidate has an active Poisoner but no target recorded for night 3."
+    },
+    {
+      "status": "unknown",
+      "event_id": 36,
+      "reporter": 3,
+      "ability": "Fortune Teller",
+      "reported_value": 1,
+      "information_night": 2,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Imp, not Fortune Teller; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 37,
+      "reporter": 3,
+      "ability": "Fortune Teller",
+      "reported_value": 0,
+      "information_night": 3,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Imp, not Fortune Teller; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 38,
+      "reporter": 12,
+      "ability": "Empath",
+      "reported_value": 0,
+      "information_night": 2,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Poison status is unresolved. Candidate has an active Poisoner but no target recorded for night 2."
+    },
+    {
+      "status": "unknown",
+      "event_id": 39,
+      "reporter": 12,
+      "ability": "Empath",
+      "reported_value": 0,
+      "information_night": 3,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Poison status is unresolved. Candidate has an active Poisoner but no target recorded for night 3."
+    },
+    {
+      "status": "unknown",
+      "event_id": 48,
+      "reporter": 7,
+      "ability": "Undertaker",
+      "reported_value": null,
+      "information_night": 4,
+      "attribution_method": "undertaker_executed_player",
+      "possible_values": [],
+      "reason": "Poison status is unresolved. Candidate has an active Poisoner but no target recorded for night 4."
+    },
+    {
+      "status": "unknown",
+      "event_id": 49,
+      "reporter": 4,
+      "ability": "Fortune Teller",
+      "reported_value": 1,
+      "information_night": 4,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Imp, not Fortune Teller; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 50,
+      "reporter": 12,
+      "ability": "Empath",
+      "reported_value": 0,
+      "information_night": 4,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Poison status is unresolved. Candidate has an active Poisoner but no target recorded for night 4."
+    }
+  ]
+}

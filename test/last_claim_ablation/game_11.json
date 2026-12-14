@@ -1,0 +1,167 @@
+{
+  "held_out_game_id": "game_11",
+  "training_game_ids": [
+    "game_01",
+    "game_02",
+    "game_03",
+    "game_04",
+    "game_05",
+    "game_06",
+    "game_07",
+    "game_08",
+    "game_09",
+    "game_10",
+    "game_12",
+    "game_13",
+    "game_14",
+    "game_15",
+    "game_16",
+    "game_17",
+    "game_18",
+    "game_19",
+    "game_20"
+  ],
+  "training_claim_observation_count": 244,
+  "training_last_claim_group_rates": {
+    "good_non_drunk": 0.912621359223301,
+    "evil": 0.04081632653061224,
+    "drunk": 0.875
+  },
+  "candidate_count": 1000,
+  "comparison": {
+    "full_claim_sequence": {
+      "candidate_id": "candidate_596",
+      "score": -74.17163544324227,
+      "alignment_accuracy": 0.5555555555555556,
+      "exact_role_accuracy": 0.2222222222222222,
+      "custom_score": {
+        "total": 6,
+        "outsider_count_points": 2,
+        "minion_type_points": 2,
+        "evil_identity_points": 0,
+        "evil_specific_role_points": 0,
+        "demon_bonus_points": 0,
+        "good_specific_role_points": 2
+      },
+      "roles": {
+        "1": "Recluse",
+        "2": "Virgin",
+        "3": "Monk",
+        "4": "Washerwoman",
+        "5": "Chef",
+        "6": "Imp",
+        "7": "Butler",
+        "8": "Spy",
+        "9": "Librarian"
+      }
+    },
+    "last_claim_likelihood": {
+      "candidate_id": "candidate_487",
+      "score": -5.324091038426498,
+      "alignment_accuracy": 0.7777777777777778,
+      "exact_role_accuracy": 0.4444444444444444,
+      "custom_score": {
+        "total": 12,
+        "outsider_count_points": 2,
+        "minion_type_points": 0,
+        "evil_identity_points": 2,
+        "evil_specific_role_points": 2,
+        "demon_bonus_points": 3,
+        "good_specific_role_points": 3
+      },
+      "roles": {
+        "1": "Monk",
+        "2": "Virgin",
+        "3": "Saint",
+        "4": "Scarlet Woman",
+        "5": "Chef",
+        "6": "Washerwoman",
+        "7": "Imp",
+        "8": "Recluse",
+        "9": "Librarian"
+      }
+    }
+  },
+  "last_claim_top_player_details": {
+    "5": {
+      "status": "scored",
+      "candidate_role": "Chef",
+      "claim_role": "Chef",
+      "role_used_for_match": "Chef",
+      "group": "good_non_drunk",
+      "matched": true,
+      "log_likelihood": -0.09143420595963184,
+      "event_id": 36
+    },
+    "9": {
+      "status": "scored",
+      "candidate_role": "Librarian",
+      "claim_role": "Librarian",
+      "role_used_for_match": "Librarian",
+      "group": "good_non_drunk",
+      "matched": true,
+      "log_likelihood": -0.09143420595963184,
+      "event_id": 41
+    },
+    "2": {
+      "status": "scored",
+      "candidate_role": "Virgin",
+      "claim_role": "Slayer",
+      "role_used_for_match": "Virgin",
+      "group": "good_non_drunk",
+      "matched": false,
+      "log_likelihood": -2.4375044108934167,
+      "event_id": 8
+    },
+    "3": {
+      "status": "scored",
+      "candidate_role": "Saint",
+      "claim_role": "Saint",
+      "role_used_for_match": "Saint",
+      "group": "good_non_drunk",
+      "matched": true,
+      "log_likelihood": -0.09143420595963184,
+      "event_id": 3
+    },
+    "7": {
+      "status": "scored",
+      "candidate_role": "Imp",
+      "claim_role": "Butler",
+      "role_used_for_match": "Imp",
+      "group": "evil",
+      "matched": false,
+      "log_likelihood": -0.041672696400568074,
+      "event_id": 11
+    },
+    "6": {
+      "status": "scored",
+      "candidate_role": "Washerwoman",
+      "claim_role": "Washerwoman",
+      "role_used_for_match": "Washerwoman",
+      "group": "good_non_drunk",
+      "matched": true,
+      "log_likelihood": -0.09143420595963184,
+      "event_id": 20
+    },
+    "8": {
+      "status": "scored",
+      "candidate_role": "Recluse",
+      "claim_role": "Undertaker",
+      "role_used_for_match": "Recluse",
+      "group": "good_non_drunk",
+      "matched": false,
+      "log_likelihood": -2.4375044108934167,
+      "event_id": 38
+    },
+    "4": {
+      "status": "scored",
+      "candidate_role": "Scarlet Woman",
+      "claim_role": "Slayer",
+      "role_used_for_match": "Scarlet Woman",
+      "group": "evil",
+      "matched": false,
+      "log_likelihood": -0.041672696400568074,
+      "event_id": 24
+    }
+  }
+}

@@ -1,0 +1,239 @@
+{
+  "held_out_game_id": "game_20",
+  "training_game_ids": [
+    "game_01",
+    "game_02",
+    "game_03",
+    "game_04",
+    "game_05",
+    "game_06",
+    "game_07",
+    "game_08",
+    "game_09",
+    "game_10",
+    "game_11",
+    "game_12",
+    "game_13",
+    "game_14",
+    "game_15",
+    "game_16",
+    "game_17",
+    "game_18",
+    "game_19"
+  ],
+  "training_claim_observation_count": 243,
+  "training_last_claim_group_rates": {
+    "good_non_drunk": 0.898989898989899,
+    "evil": 0.0425531914893617,
+    "drunk": 0.8125
+  },
+  "candidate_count": 1000,
+  "comparison": {
+    "full_claim_sequence": {
+      "candidate_id": "candidate_580",
+      "score": -53.59560822336846,
+      "alignment_accuracy": 0.7333333333333333,
+      "exact_role_accuracy": 0.13333333333333333,
+      "custom_score": {
+        "total": 10,
+        "outsider_count_points": 2,
+        "minion_type_points": 2,
+        "evil_identity_points": 4,
+        "evil_specific_role_points": 0,
+        "demon_bonus_points": 0,
+        "good_specific_role_points": 2
+      },
+      "roles": {
+        "1": "Washerwoman",
+        "2": "Soldier",
+        "3": "Mayor",
+        "4": "Spy",
+        "5": "Virgin",
+        "6": "Ravenkeeper",
+        "7": "Librarian",
+        "8": "Fortune Teller",
+        "9": "Scarlet Woman",
+        "10": "Poisoner",
+        "11": "Recluse",
+        "12": "Investigator",
+        "13": "Butler",
+        "14": "Empath",
+        "15": "Imp"
+      }
+    },
+    "last_claim_likelihood": {
+      "candidate_id": "candidate_413",
+      "score": -13.73652458864314,
+      "alignment_accuracy": 0.4666666666666667,
+      "exact_role_accuracy": 0.2,
+      "custom_score": {
+        "total": 7,
+        "outsider_count_points": 2,
+        "minion_type_points": 2,
+        "evil_identity_points": 0,
+        "evil_specific_role_points": 0,
+        "demon_bonus_points": 0,
+        "good_specific_role_points": 3
+      },
+      "roles": {
+        "1": "Imp",
+        "2": "Poisoner",
+        "3": "Spy",
+        "4": "Monk",
+        "5": "Soldier",
+        "6": "Ravenkeeper",
+        "7": "Drunk",
+        "8": "Scarlet Woman",
+        "9": "Librarian",
+        "10": "Washerwoman",
+        "11": "Undertaker",
+        "12": "Virgin",
+        "13": "Fortune Teller",
+        "14": "Empath",
+        "15": "Recluse"
+      }
+    }
+  },
+  "last_claim_top_player_details": {
+    "3": {
+      "status": "scored",
+      "candidate_role": "Spy",
+      "claim_role": "Librarian",
+      "role_used_for_match": "Spy",
+      "group": "evil",
+      "matched": false,
+      "log_likelihood": -0.04348511193973878,
+      "event_id": 2
+    },
+    "5": {
+      "status": "scored",
+      "candidate_role": "Soldier",
+      "claim_role": "Chef",
+      "role_used_for_match": "Soldier",
+      "group": "good_non_drunk",
+      "matched": false,
+      "log_likelihood": -2.2925347571405443,
+      "event_id": 4
+    },
+    "7": {
+      "status": "scored",
+      "candidate_role": "Drunk",
+      "claim_role": "Washerwoman",
+      "role_used_for_match": "Slayer",
+      "group": "drunk",
+      "matched": false,
+      "log_likelihood": -1.6739764335716716,
+      "event_id": 6
+    },
+    "10": {
+      "status": "scored",
+      "candidate_role": "Washerwoman",
+      "claim_role": "Mayor",
+      "role_used_for_match": "Washerwoman",
+      "group": "good_non_drunk",
+      "matched": false,
+      "log_likelihood": -2.2925347571405443,
+      "event_id": 8
+    },
+    "12": {
+      "status": "scored",
+      "candidate_role": "Virgin",
+      "claim_role": "Investigator",
+      "role_used_for_match": "Virgin",
+      "group": "good_non_drunk",
+      "matched": false,
+      "log_likelihood": -2.2925347571405443,
+      "event_id": 9
+    },
+    "14": {
+      "status": "scored",
+      "candidate_role": "Empath",
+      "claim_role": "Empath",
+      "role_used_for_match": "Empath",
+      "group": "good_non_drunk",
+      "matched": true,
+      "log_likelihood": -0.10648348040245006,
+      "event_id": 33
+    },
+    "15": {
+      "status": "scored",
+      "candidate_role": "Recluse",
+      "claim_role": "Recluse",
+      "role_used_for_match": "Recluse",
+      "group": "good_non_drunk",
+      "matched": true,
+      "log_likelihood": -0.10648348040245006,
+      "event_id": 13
+    },
+    "1": {
+      "status": "scored",
+      "candidate_role": "Imp",
+      "claim_role": "Virgin",
+      "role_used_for_match": "Imp",
+      "group": "evil",
+      "matched": false,
+      "log_likelihood": -0.04348511193973878,
+      "event_id": 16
+    },
+    "9": {
+      "status": "scored",
+      "candidate_role": "Librarian",
+      "claim_role": "Saint",
+      "role_used_for_match": "Librarian",
+      "group": "good_non_drunk",
+      "matched": false,
+      "log_likelihood": -2.2925347571405443,
+      "event_id": 17
+    },
+    "8": {
+      "status": "scored",
+      "candidate_role": "Scarlet Woman",
+      "claim_role": "Slayer",
+      "role_used_for_match": "Scarlet Woman",
+      "group": "evil",
+      "matched": false,
+      "log_likelihood": -0.04348511193973878,
+      "event_id": 18
+    },
+    "6": {
+      "status": "scored",
+      "candidate_role": "Ravenkeeper",
+      "claim_role": "Ravenkeeper",
+      "role_used_for_match": "Ravenkeeper",
+      "group": "good_non_drunk",
+      "matched": true,
+      "log_likelihood": -0.10648348040245006,
+      "event_id": 20
+    },
+    "4": {
+      "status": "scored",
+      "candidate_role": "Monk",
+      "claim_role": "Soldier",
+      "role_used_for_match": "Monk",
+      "group": "good_non_drunk",
+      "matched": false,
+      "log_likelihood": -2.2925347571405443,
+      "event_id": 32
+    },
+    "11": {
+      "status": "scored",
+      "candidate_role": "Undertaker",
+      "claim_role": "Undertaker",
+      "role_used_for_match": "Undertaker",
+      "group": "good_non_drunk",
+      "matched": true,
+      "log_likelihood": -0.10648348040245006,
+      "event_id": 40
+    },
+    "2": {
+      "status": "scored",
+      "candidate_role": "Poisoner",
+      "claim_role": "Fortune Teller",
+      "role_used_for_match": "Poisoner",
+      "group": "evil",
+      "matched": false,
+      "log_likelihood": -0.04348511193973878,
+      "event_id": 36
+    }
+  }
+}

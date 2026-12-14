@@ -1,0 +1,236 @@
+{
+  "game_id": "game_02",
+  "purpose": "answer-key-world checker audit only; not inference",
+  "setup_validation": "Valid Trouble Brewing setup.",
+  "poison_targets_used": {
+    "1": 9,
+    "2": 11,
+    "3": 12
+  },
+  "checked_report_count": 19,
+  "status_counts": {
+    "consistent": 5,
+    "inconsistent": 0,
+    "unknown": 14
+  },
+  "inconsistent_reports": [],
+  "results": [
+    {
+      "status": "unknown",
+      "event_id": 1,
+      "reporter": 1,
+      "ability": "Fortune Teller",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Ravenkeeper, not Fortune Teller; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 15,
+      "reporter": 8,
+      "ability": "Librarian",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [],
+      "reason": "Relayed reports are currently checked only for Chef."
+    },
+    {
+      "status": "unknown",
+      "event_id": 22,
+      "reporter": 9,
+      "ability": "Librarian",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [],
+      "reason": "The ability owner was poisoned on the information night, so the result may be false. Reporter was targeted on information night 1."
+    },
+    {
+      "status": "unknown",
+      "event_id": 27,
+      "reporter": 1,
+      "ability": "Fortune Teller",
+      "reported_value": 1,
+      "information_night": 2,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Ravenkeeper, not Fortune Teller; this may be a bluff."
+    },
+    {
+      "status": "consistent",
+      "event_id": 29,
+      "reporter": 6,
+      "ability": "Empath",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [
+        1,
+        2
+      ],
+      "reason": "Reported value 1 is possible. Information attributed to night 1 using ordered_same_ability_reports. Poisoner targeted seat 9, not reporter 6, on night 1."
+    },
+    {
+      "status": "consistent",
+      "event_id": 30,
+      "reporter": 6,
+      "ability": "Empath",
+      "reported_value": 1,
+      "information_night": 2,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [
+        1,
+        2
+      ],
+      "reason": "Reported value 1 is possible. Information attributed to night 2 using ordered_same_ability_reports. Poisoner targeted seat 11, not reporter 6, on night 2."
+    },
+    {
+      "status": "unknown",
+      "event_id": 32,
+      "reporter": 2,
+      "ability": "Fortune Teller",
+      "reported_value": 0,
+      "information_night": 1,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Could not calculate possible information values."
+    },
+    {
+      "status": "unknown",
+      "event_id": 33,
+      "reporter": 2,
+      "ability": "Fortune Teller",
+      "reported_value": 0,
+      "information_night": 2,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Could not calculate possible information values."
+    },
+    {
+      "status": "unknown",
+      "event_id": 37,
+      "reporter": 12,
+      "ability": "Chef",
+      "reported_value": 0,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [],
+      "reason": "Relayed Chef report has no source_player, so its information owner cannot be identified."
+    },
+    {
+      "status": "unknown",
+      "event_id": 42,
+      "reporter": 12,
+      "ability": "Chef",
+      "reported_value": 0,
+      "information_night": null,
+      "attribution_method": null,
+      "possible_values": [],
+      "reason": "More Chef reports were recorded than can be attributed to distinct applicable nights."
+    },
+    {
+      "status": "unknown",
+      "event_id": 47,
+      "reporter": 2,
+      "ability": "Fortune Teller",
+      "reported_value": 1,
+      "information_night": 3,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Could not calculate possible information values."
+    },
+    {
+      "status": "consistent",
+      "event_id": 48,
+      "reporter": 11,
+      "ability": "Undertaker",
+      "reported_value": null,
+      "information_night": 3,
+      "attribution_method": "undertaker_executed_player",
+      "possible_values": [
+        1
+      ],
+      "reason": "Reported character Empath is possible for executed player 6. Poisoner targeted seat 12, not reporter 11, on night 3."
+    },
+    {
+      "status": "unknown",
+      "event_id": 54,
+      "reporter": 12,
+      "ability": "Slayer",
+      "reported_value": null,
+      "information_night": null,
+      "attribution_method": null,
+      "possible_values": [],
+      "reason": "No automatic timing rule for Slayer."
+    },
+    {
+      "status": "unknown",
+      "event_id": 58,
+      "reporter": 11,
+      "ability": "Undertaker",
+      "reported_value": null,
+      "information_night": 4,
+      "attribution_method": "undertaker_executed_player",
+      "possible_values": [],
+      "reason": "Poison status is unresolved. Candidate has an active Poisoner but no target recorded for night 4."
+    },
+    {
+      "status": "consistent",
+      "event_id": 60,
+      "reporter": 3,
+      "ability": "Monk",
+      "reported_value": null,
+      "information_night": 2,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "This is a legal Monk protection claim. The transcript does not establish whether the protection prevented a Demon attack."
+    },
+    {
+      "status": "consistent",
+      "event_id": 61,
+      "reporter": 3,
+      "ability": "Monk",
+      "reported_value": null,
+      "information_night": 3,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "This is a legal Monk protection claim. The transcript does not establish whether the protection prevented a Demon attack."
+    },
+    {
+      "status": "unknown",
+      "event_id": 62,
+      "reporter": 3,
+      "ability": "Monk",
+      "reported_value": null,
+      "information_night": 4,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Poison status is unresolved. Candidate has an active Poisoner but no target recorded for night 4."
+    },
+    {
+      "status": "unknown",
+      "event_id": 63,
+      "reporter": 2,
+      "ability": "Fortune Teller",
+      "reported_value": 0,
+      "information_night": 4,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Poison status is unresolved. Candidate has an active Poisoner but no target recorded for night 4."
+    },
+    {
+      "status": "unknown",
+      "event_id": 69,
+      "reporter": 2,
+      "ability": "Fortune Teller",
+      "reported_value": 0,
+      "information_night": 5,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Poison status is unresolved. Candidate has an active Poisoner but no target recorded for night 5."
+    }
+  ]
+}

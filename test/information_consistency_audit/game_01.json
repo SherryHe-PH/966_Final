@@ -1,0 +1,298 @@
+{
+  "game_id": "game_01",
+  "purpose": "answer-key-world checker audit only; not inference",
+  "setup_validation": "Valid Trouble Brewing setup.",
+  "poison_targets_used": {
+    "1": 11,
+    "2": 6,
+    "3": 6,
+    "4": 5,
+    "5": 6,
+    "6": 6
+  },
+  "checked_report_count": 24,
+  "status_counts": {
+    "consistent": 5,
+    "inconsistent": 0,
+    "unknown": 19
+  },
+  "inconsistent_reports": [],
+  "results": [
+    {
+      "status": "unknown",
+      "event_id": 1,
+      "reporter": 7,
+      "ability": "Chef",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Washerwoman, not Chef; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 4,
+      "reporter": 12,
+      "ability": "Fortune Teller",
+      "reported_value": 0,
+      "information_night": 1,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Imp, not Fortune Teller; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 6,
+      "reporter": 2,
+      "ability": "Fortune Teller",
+      "reported_value": 0,
+      "information_night": 1,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Chef, not Fortune Teller; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 9,
+      "reporter": 6,
+      "ability": "Empath",
+      "reported_value": 0,
+      "information_night": 1,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Mayor, not Empath; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 11,
+      "reporter": 7,
+      "ability": "Fortune Teller",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Relayed reports are currently checked only for Chef."
+    },
+    {
+      "status": "unknown",
+      "event_id": 12,
+      "reporter": 2,
+      "ability": "Chef",
+      "reported_value": 0,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [],
+      "reason": "Relayed Chef report has no source_player, so its information owner cannot be identified."
+    },
+    {
+      "status": "unknown",
+      "event_id": 19,
+      "reporter": 12,
+      "ability": "Fortune Teller",
+      "reported_value": 0,
+      "information_night": 2,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Imp, not Fortune Teller; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 20,
+      "reporter": 7,
+      "ability": "Fortune Teller",
+      "reported_value": 0,
+      "information_night": 2,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Relayed reports are currently checked only for Chef."
+    },
+    {
+      "status": "unknown",
+      "event_id": 21,
+      "reporter": 6,
+      "ability": "Empath",
+      "reported_value": 0,
+      "information_night": 2,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Mayor, not Empath; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 23,
+      "reporter": 12,
+      "ability": "Librarian",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Imp, not Librarian; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 25,
+      "reporter": 6,
+      "ability": "Empath",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "explicit_night",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Mayor, not Empath; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 26,
+      "reporter": 6,
+      "ability": "Empath",
+      "reported_value": 1,
+      "information_night": 2,
+      "attribution_method": "explicit_night",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Mayor, not Empath; this may be a bluff."
+    },
+    {
+      "status": "consistent",
+      "event_id": 28,
+      "reporter": 5,
+      "ability": "Empath",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "explicit_night",
+      "possible_values": [
+        0,
+        1
+      ],
+      "reason": "Reported value 1 is possible. Information attributed to night 1 using explicit_night. Poisoner targeted seat 11, not reporter 5, on night 1."
+    },
+    {
+      "status": "consistent",
+      "event_id": 29,
+      "reporter": 5,
+      "ability": "Empath",
+      "reported_value": 1,
+      "information_night": 2,
+      "attribution_method": "explicit_night",
+      "possible_values": [
+        0,
+        1
+      ],
+      "reason": "Reported value 1 is possible. Information attributed to night 2 using explicit_night. Poisoner targeted seat 6, not reporter 5, on night 2."
+    },
+    {
+      "status": "unknown",
+      "event_id": 31,
+      "reporter": 7,
+      "ability": "Chef",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Imp, not Chef; this may be a bluff."
+    },
+    {
+      "status": "consistent",
+      "event_id": 39,
+      "reporter": 5,
+      "ability": "Empath",
+      "reported_value": 0,
+      "information_night": 3,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [
+        0
+      ],
+      "reason": "Reported value 0 is possible. Information attributed to night 3 using ordered_same_ability_reports. Poisoner targeted seat 6, not reporter 5, on night 3."
+    },
+    {
+      "status": "unknown",
+      "event_id": 44,
+      "reporter": 2,
+      "ability": "Investigator",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Chef, not Investigator; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 54,
+      "reporter": 7,
+      "ability": "Washerwoman",
+      "reported_value": null,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [],
+      "reason": "Washerwoman report gives no shown character. The seats may have been intentionally withheld."
+    },
+    {
+      "status": "unknown",
+      "event_id": 55,
+      "reporter": 5,
+      "ability": "Empath",
+      "reported_value": 1,
+      "information_night": 4,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "The ability owner was poisoned on the information night, so the result may be false. Reporter was targeted on information night 4."
+    },
+    {
+      "status": "unknown",
+      "event_id": 56,
+      "reporter": 10,
+      "ability": "Slayer",
+      "reported_value": null,
+      "information_night": null,
+      "attribution_method": null,
+      "possible_values": [],
+      "reason": "No automatic timing rule for Slayer."
+    },
+    {
+      "status": "unknown",
+      "event_id": 67,
+      "reporter": 11,
+      "ability": "Monk",
+      "reported_value": null,
+      "information_night": 5,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Bundled Monk protected_players_by_night must be expanded into one report per night."
+    },
+    {
+      "status": "consistent",
+      "event_id": 68,
+      "reporter": 5,
+      "ability": "Empath",
+      "reported_value": 1,
+      "information_night": 5,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [
+        1
+      ],
+      "reason": "Reported value 1 is possible. Information attributed to night 5 using ordered_same_ability_reports. Poisoner targeted seat 6, not reporter 5, on night 5."
+    },
+    {
+      "status": "unknown",
+      "event_id": 70,
+      "reporter": 6,
+      "ability": "Washerwoman",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [],
+      "reason": "Relayed reports are currently checked only for Chef."
+    },
+    {
+      "status": "consistent",
+      "event_id": 74,
+      "reporter": 2,
+      "ability": "Chef",
+      "reported_value": 0,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [
+        0
+      ],
+      "reason": "Reported value 0 is possible. Information attributed to night 1 using first_night_only. Poisoner targeted seat 11, not reporter 2, on night 1."
+    }
+  ]
+}

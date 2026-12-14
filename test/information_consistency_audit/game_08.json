@@ -1,0 +1,81 @@
+{
+  "game_id": "game_08",
+  "purpose": "answer-key-world checker audit only; not inference",
+  "setup_validation": "Valid Trouble Brewing setup.",
+  "poison_targets_used": {},
+  "checked_report_count": 6,
+  "status_counts": {
+    "consistent": 0,
+    "inconsistent": 0,
+    "unknown": 6
+  },
+  "inconsistent_reports": [],
+  "results": [
+    {
+      "status": "unknown",
+      "event_id": 7,
+      "reporter": 2,
+      "ability": "Chef",
+      "reported_value": 0,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [],
+      "reason": "Reporter is the Drunk and believes they are this Townsfolk role; their information may be false."
+    },
+    {
+      "status": "unknown",
+      "event_id": 10,
+      "reporter": 4,
+      "ability": "Slayer",
+      "reported_value": null,
+      "information_night": null,
+      "attribution_method": null,
+      "possible_values": [],
+      "reason": "No automatic timing rule for Slayer."
+    },
+    {
+      "status": "unknown",
+      "event_id": 27,
+      "reporter": 1,
+      "ability": "Undertaker",
+      "reported_value": null,
+      "information_night": null,
+      "attribution_method": null,
+      "possible_values": [],
+      "reason": "Could not identify exactly one public execution for the Undertaker's reported executed_player."
+    },
+    {
+      "status": "unknown",
+      "event_id": 30,
+      "reporter": 7,
+      "ability": "Empath",
+      "reported_value": 2,
+      "information_night": 1,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Imp, not Empath; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 31,
+      "reporter": 7,
+      "ability": "Empath",
+      "reported_value": 2,
+      "information_night": 2,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Imp, not Empath; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 32,
+      "reporter": 7,
+      "ability": "Empath",
+      "reported_value": 2,
+      "information_night": 3,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Imp, not Empath; this may be a bluff."
+    }
+  ]
+}

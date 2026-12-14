@@ -1,0 +1,193 @@
+{
+  "game_id": "game_15",
+  "purpose": "answer-key-world checker audit only; not inference",
+  "setup_validation": "Valid Trouble Brewing setup.",
+  "poison_targets_used": {},
+  "checked_report_count": 16,
+  "status_counts": {
+    "consistent": 2,
+    "inconsistent": 0,
+    "unknown": 14
+  },
+  "inconsistent_reports": [],
+  "results": [
+    {
+      "status": "unknown",
+      "event_id": 1,
+      "reporter": 8,
+      "ability": "Fortune Teller",
+      "reported_value": 0,
+      "information_night": 1,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Recluse, not Fortune Teller; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 3,
+      "reporter": 6,
+      "ability": "Fortune Teller",
+      "reported_value": 0,
+      "information_night": 1,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Imp, not Fortune Teller; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 5,
+      "reporter": 2,
+      "ability": "Fortune Teller",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Ravenkeeper, not Fortune Teller; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 7,
+      "reporter": 3,
+      "ability": "Empath",
+      "reported_value": 2,
+      "information_night": 1,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Saint, not Empath; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 10,
+      "reporter": 1,
+      "ability": "Investigator",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Undertaker, not Investigator; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 11,
+      "reporter": 3,
+      "ability": "Investigator",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [],
+      "reason": "Relayed reports are currently checked only for Chef."
+    },
+    {
+      "status": "unknown",
+      "event_id": 12,
+      "reporter": 3,
+      "ability": "Investigator",
+      "reported_value": 1,
+      "information_night": null,
+      "attribution_method": null,
+      "possible_values": [],
+      "reason": "Relayed reports are currently checked only for Chef."
+    },
+    {
+      "status": "unknown",
+      "event_id": 17,
+      "reporter": 6,
+      "ability": "Fortune Teller",
+      "reported_value": 1,
+      "information_night": null,
+      "attribution_method": null,
+      "possible_values": [],
+      "reason": "More Fortune Teller reports were recorded than can be attributed to distinct applicable nights."
+    },
+    {
+      "status": "consistent",
+      "event_id": 29,
+      "reporter": 4,
+      "ability": "Monk",
+      "reported_value": null,
+      "information_night": 2,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "This is a legal Monk protection claim. The public log also records no night kill, which is compatible with protection but does not prove the Monk caused it: the Demon may have chosen a dead player or otherwise caused no death."
+    },
+    {
+      "status": "unknown",
+      "event_id": 30,
+      "reporter": 6,
+      "ability": "Fortune Teller",
+      "reported_value": 1,
+      "information_night": 2,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Imp, not Fortune Teller; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 34,
+      "reporter": 3,
+      "ability": "Empath",
+      "reported_value": 2,
+      "information_night": 2,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Saint, not Empath; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 38,
+      "reporter": 1,
+      "ability": "Librarian",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Undertaker, not Librarian; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 40,
+      "reporter": 7,
+      "ability": "Undertaker",
+      "reported_value": null,
+      "information_night": 2,
+      "attribution_method": "undertaker_executed_player",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Butler, not Undertaker; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 46,
+      "reporter": 6,
+      "ability": "Fortune Teller",
+      "reported_value": 1,
+      "information_night": 3,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Imp, not Fortune Teller; this may be a bluff."
+    },
+    {
+      "status": "consistent",
+      "event_id": 49,
+      "reporter": 1,
+      "ability": "Undertaker",
+      "reported_value": null,
+      "information_night": 2,
+      "attribution_method": "undertaker_executed_player",
+      "possible_values": [
+        1
+      ],
+      "reason": "Reported character Baron is possible for executed player 8. No active Poisoner in the candidate on night 2."
+    },
+    {
+      "status": "unknown",
+      "event_id": 52,
+      "reporter": 7,
+      "ability": "Butler",
+      "reported_value": null,
+      "information_night": null,
+      "attribution_method": null,
+      "possible_values": [],
+      "reason": "No automatic timing rule for Butler."
+    }
+  ]
+}

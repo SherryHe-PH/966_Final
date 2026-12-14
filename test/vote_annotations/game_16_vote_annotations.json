@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "game_id": "game_16",
+  "source": "automatically inferred; training/scoring only",
+  "assumptions": [
+    "data.voters is the complete list of yes-voters",
+    "absence from data.voters means abstention",
+    "abstaining does not spend a dead player's vote token",
+    "Butler eligibility requires the recorded Master to vote yes"
+  ],
+  "votes": [
+    {
+      "event_id": 13,
+      "round_number": 1,
+      "nominee": 1,
+      "yes_voters": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "known_eligible_voters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "uncertain_eligibility": [],
+      "known_ineligible_voters": [],
+      "invalid_yes_voters": [],
+      "valid_for_training": true,
+      "warnings": []
+    },
+    {
+      "event_id": 27,
+      "round_number": 2,
+      "nominee": 2,
+      "yes_voters": [
+        1,
+        4,
+        5
+      ],
+      "known_eligible_voters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "uncertain_eligibility": [],
+      "known_ineligible_voters": [],
+      "invalid_yes_voters": [],
+      "valid_for_training": true,
+      "warnings": []
+    },
+    {
+      "event_id": 29,
+      "round_number": 2,
+      "nominee": 7,
+      "yes_voters": [
+        3
+      ],
+      "known_eligible_voters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "uncertain_eligibility": [],
+      "known_ineligible_voters": [],
+      "invalid_yes_voters": [],
+      "valid_for_training": true,
+      "warnings": []
+    },
+    {
+      "event_id": 41,
+      "round_number": 4,
+      "nominee": 4,
+      "yes_voters": [
+        3,
+        6,
+        7,
+        8
+      ],
+      "known_eligible_voters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "uncertain_eligibility": [],
+      "known_ineligible_voters": [],
+      "invalid_yes_voters": [],
+      "valid_for_training": true,
+      "warnings": []
+    },
+    {
+      "event_id": 43,
+      "round_number": 4,
+      "nominee": 7,
+      "yes_voters": [
+        1,
+        2,
+        4,
+        7
+      ],
+      "known_eligible_voters": [
+        1,
+        2,
+        4,
+        5,
+        7
+      ],
+      "uncertain_eligibility": [],
+      "known_ineligible_voters": [
+        3,
+        6,
+        8
+      ],
+      "invalid_yes_voters": [],
+      "valid_for_training": true,
+      "warnings": []
+    }
+  ],
+  "warnings": []
+}

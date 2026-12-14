@@ -1,0 +1,263 @@
+{
+  "schema_version": 1,
+  "game_id": "game_07",
+  "source": "automatically inferred; training/scoring only",
+  "assumptions": [
+    "data.voters is the complete list of yes-voters",
+    "absence from data.voters means abstention",
+    "abstaining does not spend a dead player's vote token",
+    "Butler eligibility requires the recorded Master to vote yes"
+  ],
+  "votes": [
+    {
+      "event_id": 17,
+      "round_number": 1,
+      "nominee": 3,
+      "yes_voters": [
+        1,
+        4,
+        5,
+        6,
+        8
+      ],
+      "known_eligible_voters": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "uncertain_eligibility": [
+        2
+      ],
+      "known_ineligible_voters": [],
+      "invalid_yes_voters": [],
+      "valid_for_training": true,
+      "warnings": []
+    },
+    {
+      "event_id": 20,
+      "round_number": 1,
+      "nominee": 2,
+      "yes_voters": [
+        1,
+        5,
+        6,
+        7
+      ],
+      "known_eligible_voters": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "uncertain_eligibility": [
+        2
+      ],
+      "known_ineligible_voters": [],
+      "invalid_yes_voters": [],
+      "valid_for_training": true,
+      "warnings": []
+    },
+    {
+      "event_id": 22,
+      "round_number": 1,
+      "nominee": 6,
+      "yes_voters": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "known_eligible_voters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "uncertain_eligibility": [],
+      "known_ineligible_voters": [],
+      "invalid_yes_voters": [],
+      "valid_for_training": true,
+      "warnings": [
+        "Butler 2 is listed as a yes-voter, but their Master is not recorded for this day."
+      ]
+    },
+    {
+      "event_id": 36,
+      "round_number": 2,
+      "nominee": 5,
+      "yes_voters": [
+        1,
+        3,
+        4,
+        5,
+        7,
+        8
+      ],
+      "known_eligible_voters": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "uncertain_eligibility": [
+        2
+      ],
+      "known_ineligible_voters": [],
+      "invalid_yes_voters": [],
+      "valid_for_training": true,
+      "warnings": []
+    },
+    {
+      "event_id": 48,
+      "round_number": 3,
+      "nominee": 8,
+      "yes_voters": [
+        1,
+        7
+      ],
+      "known_eligible_voters": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "uncertain_eligibility": [
+        2
+      ],
+      "known_ineligible_voters": [],
+      "invalid_yes_voters": [],
+      "valid_for_training": true,
+      "warnings": []
+    },
+    {
+      "event_id": 50,
+      "round_number": 3,
+      "nominee": 7,
+      "yes_voters": [
+        1,
+        5,
+        6,
+        8
+      ],
+      "known_eligible_voters": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "uncertain_eligibility": [
+        2
+      ],
+      "known_ineligible_voters": [],
+      "invalid_yes_voters": [],
+      "valid_for_training": true,
+      "warnings": []
+    },
+    {
+      "event_id": 52,
+      "round_number": 3,
+      "nominee": 3,
+      "yes_voters": [
+        2,
+        3,
+        4,
+        7
+      ],
+      "known_eligible_voters": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        8
+      ],
+      "uncertain_eligibility": [],
+      "known_ineligible_voters": [
+        5,
+        6
+      ],
+      "invalid_yes_voters": [],
+      "valid_for_training": true,
+      "warnings": [
+        "Butler 2 is listed as a yes-voter, but their Master is not recorded for this day."
+      ]
+    },
+    {
+      "event_id": 56,
+      "round_number": 4,
+      "nominee": 8,
+      "yes_voters": [
+        4,
+        7
+      ],
+      "known_eligible_voters": [
+        1,
+        4,
+        7,
+        8
+      ],
+      "uncertain_eligibility": [],
+      "known_ineligible_voters": [
+        2,
+        3,
+        5,
+        6
+      ],
+      "invalid_yes_voters": [],
+      "valid_for_training": true,
+      "warnings": []
+    },
+    {
+      "event_id": 58,
+      "round_number": 4,
+      "nominee": 7,
+      "yes_voters": [
+        1,
+        4,
+        8
+      ],
+      "known_eligible_voters": [
+        1,
+        4,
+        7,
+        8
+      ],
+      "uncertain_eligibility": [],
+      "known_ineligible_voters": [
+        2,
+        3,
+        5,
+        6
+      ],
+      "invalid_yes_voters": [],
+      "valid_for_training": true,
+      "warnings": []
+    }
+  ],
+  "warnings": [
+    "Event 22: Butler 2 is listed as a yes-voter, but their Master is not recorded for this day.",
+    "Event 52: Butler 2 is listed as a yes-voter, but their Master is not recorded for this day."
+  ]
+}

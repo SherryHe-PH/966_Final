@@ -1,0 +1,804 @@
+{
+  "held_out_game_id": "game_06",
+  "training_game_ids": [
+    "game_01",
+    "game_02",
+    "game_03",
+    "game_04",
+    "game_05",
+    "game_07",
+    "game_08",
+    "game_09",
+    "game_10",
+    "game_11",
+    "game_12",
+    "game_13",
+    "game_14",
+    "game_15",
+    "game_16",
+    "game_17",
+    "game_18",
+    "game_19",
+    "game_20"
+  ],
+  "training_claim_observation_count": 249,
+  "candidate_pool_size": 462,
+  "memo_beta": 1.5,
+  "memo_weights": [
+    0.0,
+    0.1,
+    0.25,
+    0.5
+  ],
+  "evaluation_type": "Held-out answer key used only after ranking for metrics.",
+  "reward_ablation": {
+    "0.0": {
+      "top_candidate_id": "candidate_299",
+      "top_score": -28.498435457158603,
+      "top_baseline_score": -28.498435457158603,
+      "top_claim_log_likelihood": -28.498435457158603,
+      "top_consistency_reward": 0.0,
+      "top_inconsistency_penalty": -0.0,
+      "top_memo_log_likelihood": -7.611306223862018,
+      "top_alignment_accuracy": 0.75,
+      "top_exact_role_accuracy": 0.125,
+      "top_custom_score": {
+        "total": 3,
+        "outsider_count_points": 0,
+        "minion_type_points": 0,
+        "evil_identity_points": 2,
+        "evil_specific_role_points": 0,
+        "demon_bonus_points": 0,
+        "good_specific_role_points": 1
+      },
+      "top_roles": {
+        "1": "Empath",
+        "2": "Baron",
+        "3": "Virgin",
+        "4": "Saint",
+        "5": "Recluse",
+        "6": "Soldier",
+        "7": "Butler",
+        "8": "Imp"
+      },
+      "top_ten": [
+        {
+          "candidate_id": "candidate_299",
+          "score": -28.498435457158603,
+          "baseline_score": -28.498435457158603,
+          "memo_log_likelihood": -7.611306223862018,
+          "roles": {
+            "1": "Empath",
+            "2": "Baron",
+            "3": "Virgin",
+            "4": "Saint",
+            "5": "Recluse",
+            "6": "Soldier",
+            "7": "Butler",
+            "8": "Imp"
+          }
+        },
+        {
+          "candidate_id": "candidate_153",
+          "score": -30.428685401047154,
+          "baseline_score": -30.428685401047154,
+          "memo_log_likelihood": -7.611306223862018,
+          "roles": {
+            "1": "Mayor",
+            "2": "Empath",
+            "3": "Scarlet Woman",
+            "4": "Saint",
+            "5": "Virgin",
+            "6": "Washerwoman",
+            "7": "Soldier",
+            "8": "Imp"
+          }
+        },
+        {
+          "candidate_id": "candidate_273",
+          "score": -30.698897070446233,
+          "baseline_score": -30.698897070446233,
+          "memo_log_likelihood": -9.111306223862018,
+          "roles": {
+            "1": "Empath",
+            "2": "Drunk",
+            "3": "Imp",
+            "4": "Butler",
+            "5": "Recluse",
+            "6": "Chef",
+            "7": "Baron",
+            "8": "Virgin"
+          }
+        },
+        {
+          "candidate_id": "candidate_284",
+          "score": -30.882086965409687,
+          "baseline_score": -30.882086965409687,
+          "memo_log_likelihood": -7.611306223862018,
+          "roles": {
+            "1": "Spy",
+            "2": "Imp",
+            "3": "Washerwoman",
+            "4": "Saint",
+            "5": "Empath",
+            "6": "Slayer",
+            "7": "Fortune Teller",
+            "8": "Virgin"
+          }
+        },
+        {
+          "candidate_id": "candidate_100",
+          "score": -31.472746870545972,
+          "baseline_score": -31.472746870545972,
+          "memo_log_likelihood": -9.111306223862018,
+          "roles": {
+            "1": "Empath",
+            "2": "Mayor",
+            "3": "Butler",
+            "4": "Imp",
+            "5": "Soldier",
+            "6": "Fortune Teller",
+            "7": "Librarian",
+            "8": "Poisoner"
+          }
+        },
+        {
+          "candidate_id": "candidate_100",
+          "score": -31.472746870545972,
+          "baseline_score": -31.472746870545972,
+          "memo_log_likelihood": -9.111306223862018,
+          "roles": {
+            "1": "Empath",
+            "2": "Mayor",
+            "3": "Butler",
+            "4": "Imp",
+            "5": "Soldier",
+            "6": "Fortune Teller",
+            "7": "Librarian",
+            "8": "Poisoner"
+          }
+        },
+        {
+          "candidate_id": "candidate_076",
+          "score": -32.17993125738848,
+          "baseline_score": -32.17993125738848,
+          "memo_log_likelihood": -9.111306223862018,
+          "roles": {
+            "1": "Investigator",
+            "2": "Imp",
+            "3": "Mayor",
+            "4": "Saint",
+            "5": "Ravenkeeper",
+            "6": "Scarlet Woman",
+            "7": "Monk",
+            "8": "Librarian"
+          }
+        },
+        {
+          "candidate_id": "candidate_087",
+          "score": -32.18779232177819,
+          "baseline_score": -32.18779232177819,
+          "memo_log_likelihood": -9.111306223862018,
+          "roles": {
+            "1": "Drunk",
+            "2": "Slayer",
+            "3": "Imp",
+            "4": "Undertaker",
+            "5": "Soldier",
+            "6": "Virgin",
+            "7": "Librarian",
+            "8": "Scarlet Woman"
+          }
+        },
+        {
+          "candidate_id": "candidate_268",
+          "score": -32.23583594759374,
+          "baseline_score": -32.23583594759374,
+          "memo_log_likelihood": -9.111306223862018,
+          "roles": {
+            "1": "Washerwoman",
+            "2": "Undertaker",
+            "3": "Slayer",
+            "4": "Butler",
+            "5": "Imp",
+            "6": "Scarlet Woman",
+            "7": "Ravenkeeper",
+            "8": "Investigator"
+          }
+        },
+        {
+          "candidate_id": "candidate_284",
+          "score": -33.382086965409684,
+          "baseline_score": -33.382086965409684,
+          "memo_log_likelihood": -7.611306223862018,
+          "roles": {
+            "1": "Spy",
+            "2": "Imp",
+            "3": "Washerwoman",
+            "4": "Saint",
+            "5": "Empath",
+            "6": "Slayer",
+            "7": "Fortune Teller",
+            "8": "Virgin"
+          }
+        }
+      ]
+    },
+    "0.1": {
+      "top_candidate_id": "candidate_299",
+      "top_score": -29.259566079544804,
+      "top_baseline_score": -28.498435457158603,
+      "top_claim_log_likelihood": -28.498435457158603,
+      "top_consistency_reward": 0.0,
+      "top_inconsistency_penalty": -0.0,
+      "top_memo_log_likelihood": -7.611306223862018,
+      "top_alignment_accuracy": 0.75,
+      "top_exact_role_accuracy": 0.125,
+      "top_custom_score": {
+        "total": 3,
+        "outsider_count_points": 0,
+        "minion_type_points": 0,
+        "evil_identity_points": 2,
+        "evil_specific_role_points": 0,
+        "demon_bonus_points": 0,
+        "good_specific_role_points": 1
+      },
+      "top_roles": {
+        "1": "Empath",
+        "2": "Baron",
+        "3": "Virgin",
+        "4": "Saint",
+        "5": "Recluse",
+        "6": "Soldier",
+        "7": "Butler",
+        "8": "Imp"
+      },
+      "top_ten": [
+        {
+          "candidate_id": "candidate_299",
+          "score": -29.259566079544804,
+          "baseline_score": -28.498435457158603,
+          "memo_log_likelihood": -7.611306223862018,
+          "roles": {
+            "1": "Empath",
+            "2": "Baron",
+            "3": "Virgin",
+            "4": "Saint",
+            "5": "Recluse",
+            "6": "Soldier",
+            "7": "Butler",
+            "8": "Imp"
+          }
+        },
+        {
+          "candidate_id": "candidate_153",
+          "score": -31.189816023433355,
+          "baseline_score": -30.428685401047154,
+          "memo_log_likelihood": -7.611306223862018,
+          "roles": {
+            "1": "Mayor",
+            "2": "Empath",
+            "3": "Scarlet Woman",
+            "4": "Saint",
+            "5": "Virgin",
+            "6": "Washerwoman",
+            "7": "Soldier",
+            "8": "Imp"
+          }
+        },
+        {
+          "candidate_id": "candidate_273",
+          "score": -31.610027692832436,
+          "baseline_score": -30.698897070446233,
+          "memo_log_likelihood": -9.111306223862018,
+          "roles": {
+            "1": "Empath",
+            "2": "Drunk",
+            "3": "Imp",
+            "4": "Butler",
+            "5": "Recluse",
+            "6": "Chef",
+            "7": "Baron",
+            "8": "Virgin"
+          }
+        },
+        {
+          "candidate_id": "candidate_284",
+          "score": -31.64321758779589,
+          "baseline_score": -30.882086965409687,
+          "memo_log_likelihood": -7.611306223862018,
+          "roles": {
+            "1": "Spy",
+            "2": "Imp",
+            "3": "Washerwoman",
+            "4": "Saint",
+            "5": "Empath",
+            "6": "Slayer",
+            "7": "Fortune Teller",
+            "8": "Virgin"
+          }
+        },
+        {
+          "candidate_id": "candidate_100",
+          "score": -32.38387749293217,
+          "baseline_score": -31.472746870545972,
+          "memo_log_likelihood": -9.111306223862018,
+          "roles": {
+            "1": "Empath",
+            "2": "Mayor",
+            "3": "Butler",
+            "4": "Imp",
+            "5": "Soldier",
+            "6": "Fortune Teller",
+            "7": "Librarian",
+            "8": "Poisoner"
+          }
+        },
+        {
+          "candidate_id": "candidate_100",
+          "score": -32.38387749293217,
+          "baseline_score": -31.472746870545972,
+          "memo_log_likelihood": -9.111306223862018,
+          "roles": {
+            "1": "Empath",
+            "2": "Mayor",
+            "3": "Butler",
+            "4": "Imp",
+            "5": "Soldier",
+            "6": "Fortune Teller",
+            "7": "Librarian",
+            "8": "Poisoner"
+          }
+        },
+        {
+          "candidate_id": "candidate_076",
+          "score": -33.091061879774685,
+          "baseline_score": -32.17993125738848,
+          "memo_log_likelihood": -9.111306223862018,
+          "roles": {
+            "1": "Investigator",
+            "2": "Imp",
+            "3": "Mayor",
+            "4": "Saint",
+            "5": "Ravenkeeper",
+            "6": "Scarlet Woman",
+            "7": "Monk",
+            "8": "Librarian"
+          }
+        },
+        {
+          "candidate_id": "candidate_087",
+          "score": -33.09892294416439,
+          "baseline_score": -32.18779232177819,
+          "memo_log_likelihood": -9.111306223862018,
+          "roles": {
+            "1": "Drunk",
+            "2": "Slayer",
+            "3": "Imp",
+            "4": "Undertaker",
+            "5": "Soldier",
+            "6": "Virgin",
+            "7": "Librarian",
+            "8": "Scarlet Woman"
+          }
+        },
+        {
+          "candidate_id": "candidate_268",
+          "score": -33.146966569979945,
+          "baseline_score": -32.23583594759374,
+          "memo_log_likelihood": -9.111306223862018,
+          "roles": {
+            "1": "Washerwoman",
+            "2": "Undertaker",
+            "3": "Slayer",
+            "4": "Butler",
+            "5": "Imp",
+            "6": "Scarlet Woman",
+            "7": "Ravenkeeper",
+            "8": "Investigator"
+          }
+        },
+        {
+          "candidate_id": "candidate_284",
+          "score": -34.14321758779589,
+          "baseline_score": -33.382086965409684,
+          "memo_log_likelihood": -7.611306223862018,
+          "roles": {
+            "1": "Spy",
+            "2": "Imp",
+            "3": "Washerwoman",
+            "4": "Saint",
+            "5": "Empath",
+            "6": "Slayer",
+            "7": "Fortune Teller",
+            "8": "Virgin"
+          }
+        }
+      ]
+    },
+    "0.25": {
+      "top_candidate_id": "candidate_299",
+      "top_score": -30.401262013124107,
+      "top_baseline_score": -28.498435457158603,
+      "top_claim_log_likelihood": -28.498435457158603,
+      "top_consistency_reward": 0.0,
+      "top_inconsistency_penalty": -0.0,
+      "top_memo_log_likelihood": -7.611306223862018,
+      "top_alignment_accuracy": 0.75,
+      "top_exact_role_accuracy": 0.125,
+      "top_custom_score": {
+        "total": 3,
+        "outsider_count_points": 0,
+        "minion_type_points": 0,
+        "evil_identity_points": 2,
+        "evil_specific_role_points": 0,
+        "demon_bonus_points": 0,
+        "good_specific_role_points": 1
+      },
+      "top_roles": {
+        "1": "Empath",
+        "2": "Baron",
+        "3": "Virgin",
+        "4": "Saint",
+        "5": "Recluse",
+        "6": "Soldier",
+        "7": "Butler",
+        "8": "Imp"
+      },
+      "top_ten": [
+        {
+          "candidate_id": "candidate_299",
+          "score": -30.401262013124107,
+          "baseline_score": -28.498435457158603,
+          "memo_log_likelihood": -7.611306223862018,
+          "roles": {
+            "1": "Empath",
+            "2": "Baron",
+            "3": "Virgin",
+            "4": "Saint",
+            "5": "Recluse",
+            "6": "Soldier",
+            "7": "Butler",
+            "8": "Imp"
+          }
+        },
+        {
+          "candidate_id": "candidate_153",
+          "score": -32.33151195701266,
+          "baseline_score": -30.428685401047154,
+          "memo_log_likelihood": -7.611306223862018,
+          "roles": {
+            "1": "Mayor",
+            "2": "Empath",
+            "3": "Scarlet Woman",
+            "4": "Saint",
+            "5": "Virgin",
+            "6": "Washerwoman",
+            "7": "Soldier",
+            "8": "Imp"
+          }
+        },
+        {
+          "candidate_id": "candidate_284",
+          "score": -32.784913521375195,
+          "baseline_score": -30.882086965409687,
+          "memo_log_likelihood": -7.611306223862018,
+          "roles": {
+            "1": "Spy",
+            "2": "Imp",
+            "3": "Washerwoman",
+            "4": "Saint",
+            "5": "Empath",
+            "6": "Slayer",
+            "7": "Fortune Teller",
+            "8": "Virgin"
+          }
+        },
+        {
+          "candidate_id": "candidate_273",
+          "score": -32.97672362641174,
+          "baseline_score": -30.698897070446233,
+          "memo_log_likelihood": -9.111306223862018,
+          "roles": {
+            "1": "Empath",
+            "2": "Drunk",
+            "3": "Imp",
+            "4": "Butler",
+            "5": "Recluse",
+            "6": "Chef",
+            "7": "Baron",
+            "8": "Virgin"
+          }
+        },
+        {
+          "candidate_id": "candidate_100",
+          "score": -33.75057342651148,
+          "baseline_score": -31.472746870545972,
+          "memo_log_likelihood": -9.111306223862018,
+          "roles": {
+            "1": "Empath",
+            "2": "Mayor",
+            "3": "Butler",
+            "4": "Imp",
+            "5": "Soldier",
+            "6": "Fortune Teller",
+            "7": "Librarian",
+            "8": "Poisoner"
+          }
+        },
+        {
+          "candidate_id": "candidate_100",
+          "score": -33.75057342651148,
+          "baseline_score": -31.472746870545972,
+          "memo_log_likelihood": -9.111306223862018,
+          "roles": {
+            "1": "Empath",
+            "2": "Mayor",
+            "3": "Butler",
+            "4": "Imp",
+            "5": "Soldier",
+            "6": "Fortune Teller",
+            "7": "Librarian",
+            "8": "Poisoner"
+          }
+        },
+        {
+          "candidate_id": "candidate_076",
+          "score": -34.457757813353986,
+          "baseline_score": -32.17993125738848,
+          "memo_log_likelihood": -9.111306223862018,
+          "roles": {
+            "1": "Investigator",
+            "2": "Imp",
+            "3": "Mayor",
+            "4": "Saint",
+            "5": "Ravenkeeper",
+            "6": "Scarlet Woman",
+            "7": "Monk",
+            "8": "Librarian"
+          }
+        },
+        {
+          "candidate_id": "candidate_087",
+          "score": -34.465618877743694,
+          "baseline_score": -32.18779232177819,
+          "memo_log_likelihood": -9.111306223862018,
+          "roles": {
+            "1": "Drunk",
+            "2": "Slayer",
+            "3": "Imp",
+            "4": "Undertaker",
+            "5": "Soldier",
+            "6": "Virgin",
+            "7": "Librarian",
+            "8": "Scarlet Woman"
+          }
+        },
+        {
+          "candidate_id": "candidate_268",
+          "score": -34.513662503559246,
+          "baseline_score": -32.23583594759374,
+          "memo_log_likelihood": -9.111306223862018,
+          "roles": {
+            "1": "Washerwoman",
+            "2": "Undertaker",
+            "3": "Slayer",
+            "4": "Butler",
+            "5": "Imp",
+            "6": "Scarlet Woman",
+            "7": "Ravenkeeper",
+            "8": "Investigator"
+          }
+        },
+        {
+          "candidate_id": "candidate_284",
+          "score": -35.28491352137519,
+          "baseline_score": -33.382086965409684,
+          "memo_log_likelihood": -7.611306223862018,
+          "roles": {
+            "1": "Spy",
+            "2": "Imp",
+            "3": "Washerwoman",
+            "4": "Saint",
+            "5": "Empath",
+            "6": "Slayer",
+            "7": "Fortune Teller",
+            "8": "Virgin"
+          }
+        }
+      ]
+    },
+    "0.5": {
+      "top_candidate_id": "candidate_299",
+      "top_score": -32.304088569089615,
+      "top_baseline_score": -28.498435457158603,
+      "top_claim_log_likelihood": -28.498435457158603,
+      "top_consistency_reward": 0.0,
+      "top_inconsistency_penalty": -0.0,
+      "top_memo_log_likelihood": -7.611306223862018,
+      "top_alignment_accuracy": 0.75,
+      "top_exact_role_accuracy": 0.125,
+      "top_custom_score": {
+        "total": 3,
+        "outsider_count_points": 0,
+        "minion_type_points": 0,
+        "evil_identity_points": 2,
+        "evil_specific_role_points": 0,
+        "demon_bonus_points": 0,
+        "good_specific_role_points": 1
+      },
+      "top_roles": {
+        "1": "Empath",
+        "2": "Baron",
+        "3": "Virgin",
+        "4": "Saint",
+        "5": "Recluse",
+        "6": "Soldier",
+        "7": "Butler",
+        "8": "Imp"
+      },
+      "top_ten": [
+        {
+          "candidate_id": "candidate_299",
+          "score": -32.304088569089615,
+          "baseline_score": -28.498435457158603,
+          "memo_log_likelihood": -7.611306223862018,
+          "roles": {
+            "1": "Empath",
+            "2": "Baron",
+            "3": "Virgin",
+            "4": "Saint",
+            "5": "Recluse",
+            "6": "Soldier",
+            "7": "Butler",
+            "8": "Imp"
+          }
+        },
+        {
+          "candidate_id": "candidate_153",
+          "score": -34.23433851297816,
+          "baseline_score": -30.428685401047154,
+          "memo_log_likelihood": -7.611306223862018,
+          "roles": {
+            "1": "Mayor",
+            "2": "Empath",
+            "3": "Scarlet Woman",
+            "4": "Saint",
+            "5": "Virgin",
+            "6": "Washerwoman",
+            "7": "Soldier",
+            "8": "Imp"
+          }
+        },
+        {
+          "candidate_id": "candidate_284",
+          "score": -34.6877400773407,
+          "baseline_score": -30.882086965409687,
+          "memo_log_likelihood": -7.611306223862018,
+          "roles": {
+            "1": "Spy",
+            "2": "Imp",
+            "3": "Washerwoman",
+            "4": "Saint",
+            "5": "Empath",
+            "6": "Slayer",
+            "7": "Fortune Teller",
+            "8": "Virgin"
+          }
+        },
+        {
+          "candidate_id": "candidate_273",
+          "score": -35.254550182377244,
+          "baseline_score": -30.698897070446233,
+          "memo_log_likelihood": -9.111306223862018,
+          "roles": {
+            "1": "Empath",
+            "2": "Drunk",
+            "3": "Imp",
+            "4": "Butler",
+            "5": "Recluse",
+            "6": "Chef",
+            "7": "Baron",
+            "8": "Virgin"
+          }
+        },
+        {
+          "candidate_id": "candidate_100",
+          "score": -36.028399982476984,
+          "baseline_score": -31.472746870545972,
+          "memo_log_likelihood": -9.111306223862018,
+          "roles": {
+            "1": "Empath",
+            "2": "Mayor",
+            "3": "Butler",
+            "4": "Imp",
+            "5": "Soldier",
+            "6": "Fortune Teller",
+            "7": "Librarian",
+            "8": "Poisoner"
+          }
+        },
+        {
+          "candidate_id": "candidate_100",
+          "score": -36.028399982476984,
+          "baseline_score": -31.472746870545972,
+          "memo_log_likelihood": -9.111306223862018,
+          "roles": {
+            "1": "Empath",
+            "2": "Mayor",
+            "3": "Butler",
+            "4": "Imp",
+            "5": "Soldier",
+            "6": "Fortune Teller",
+            "7": "Librarian",
+            "8": "Poisoner"
+          }
+        },
+        {
+          "candidate_id": "candidate_076",
+          "score": -36.73558436931949,
+          "baseline_score": -32.17993125738848,
+          "memo_log_likelihood": -9.111306223862018,
+          "roles": {
+            "1": "Investigator",
+            "2": "Imp",
+            "3": "Mayor",
+            "4": "Saint",
+            "5": "Ravenkeeper",
+            "6": "Scarlet Woman",
+            "7": "Monk",
+            "8": "Librarian"
+          }
+        },
+        {
+          "candidate_id": "candidate_087",
+          "score": -36.7434454337092,
+          "baseline_score": -32.18779232177819,
+          "memo_log_likelihood": -9.111306223862018,
+          "roles": {
+            "1": "Drunk",
+            "2": "Slayer",
+            "3": "Imp",
+            "4": "Undertaker",
+            "5": "Soldier",
+            "6": "Virgin",
+            "7": "Librarian",
+            "8": "Scarlet Woman"
+          }
+        },
+        {
+          "candidate_id": "candidate_268",
+          "score": -36.79148905952475,
+          "baseline_score": -32.23583594759374,
+          "memo_log_likelihood": -9.111306223862018,
+          "roles": {
+            "1": "Washerwoman",
+            "2": "Undertaker",
+            "3": "Slayer",
+            "4": "Butler",
+            "5": "Imp",
+            "6": "Scarlet Woman",
+            "7": "Ravenkeeper",
+            "8": "Investigator"
+          }
+        },
+        {
+          "candidate_id": "candidate_284",
+          "score": -37.18774007734069,
+          "baseline_score": -33.382086965409684,
+          "memo_log_likelihood": -7.611306223862018,
+          "roles": {
+            "1": "Spy",
+            "2": "Imp",
+            "3": "Washerwoman",
+            "4": "Saint",
+            "5": "Empath",
+            "6": "Slayer",
+            "7": "Fortune Teller",
+            "8": "Virgin"
+          }
+        }
+      ]
+    }
+  }
+}

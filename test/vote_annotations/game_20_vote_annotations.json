@@ -1,0 +1,557 @@
+{
+  "schema_version": 1,
+  "game_id": "game_20",
+  "source": "automatically inferred; training/scoring only",
+  "assumptions": [
+    "data.voters is the complete list of yes-voters",
+    "absence from data.voters means abstention",
+    "abstaining does not spend a dead player's vote token",
+    "Butler eligibility requires the recorded Master to vote yes"
+  ],
+  "votes": [
+    {
+      "event_id": 22,
+      "round_number": 1,
+      "nominee": 1,
+      "yes_voters": [
+        3,
+        4,
+        6,
+        7,
+        8,
+        13,
+        14
+      ],
+      "known_eligible_voters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "uncertain_eligibility": [],
+      "known_ineligible_voters": [],
+      "invalid_yes_voters": [],
+      "valid_for_training": true,
+      "warnings": []
+    },
+    {
+      "event_id": 24,
+      "round_number": 1,
+      "nominee": 3,
+      "yes_voters": [
+        1,
+        4,
+        9,
+        11,
+        13,
+        15
+      ],
+      "known_eligible_voters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "uncertain_eligibility": [],
+      "known_ineligible_voters": [],
+      "invalid_yes_voters": [],
+      "valid_for_training": true,
+      "warnings": []
+    },
+    {
+      "event_id": 26,
+      "round_number": 1,
+      "nominee": 15,
+      "yes_voters": [
+        1,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        15
+      ],
+      "known_eligible_voters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "uncertain_eligibility": [],
+      "known_ineligible_voters": [],
+      "invalid_yes_voters": [],
+      "valid_for_training": true,
+      "warnings": []
+    },
+    {
+      "event_id": 28,
+      "round_number": 1,
+      "nominee": 13,
+      "yes_voters": [
+        2,
+        15
+      ],
+      "known_eligible_voters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "uncertain_eligibility": [],
+      "known_ineligible_voters": [],
+      "invalid_yes_voters": [],
+      "valid_for_training": true,
+      "warnings": []
+    },
+    {
+      "event_id": 42,
+      "round_number": 2,
+      "nominee": 1,
+      "yes_voters": [
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        13
+      ],
+      "known_eligible_voters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "uncertain_eligibility": [],
+      "known_ineligible_voters": [],
+      "invalid_yes_voters": [],
+      "valid_for_training": true,
+      "warnings": []
+    },
+    {
+      "event_id": 44,
+      "round_number": 2,
+      "nominee": 4,
+      "yes_voters": [
+        5
+      ],
+      "known_eligible_voters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "uncertain_eligibility": [],
+      "known_ineligible_voters": [],
+      "invalid_yes_voters": [],
+      "valid_for_training": true,
+      "warnings": []
+    },
+    {
+      "event_id": 46,
+      "round_number": 2,
+      "nominee": 5,
+      "yes_voters": [
+        4
+      ],
+      "known_eligible_voters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "uncertain_eligibility": [],
+      "known_ineligible_voters": [],
+      "invalid_yes_voters": [],
+      "valid_for_training": true,
+      "warnings": []
+    },
+    {
+      "event_id": 48,
+      "round_number": 2,
+      "nominee": 11,
+      "yes_voters": [
+        2,
+        10
+      ],
+      "known_eligible_voters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "uncertain_eligibility": [],
+      "known_ineligible_voters": [],
+      "invalid_yes_voters": [],
+      "valid_for_training": true,
+      "warnings": []
+    },
+    {
+      "event_id": 56,
+      "round_number": 3,
+      "nominee": 9,
+      "yes_voters": [
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13
+      ],
+      "known_eligible_voters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "uncertain_eligibility": [],
+      "known_ineligible_voters": [],
+      "invalid_yes_voters": [],
+      "valid_for_training": true,
+      "warnings": []
+    },
+    {
+      "event_id": 62,
+      "round_number": 4,
+      "nominee": 12,
+      "yes_voters": [
+        3,
+        6,
+        7
+      ],
+      "known_eligible_voters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15
+      ],
+      "uncertain_eligibility": [],
+      "known_ineligible_voters": [
+        11
+      ],
+      "invalid_yes_voters": [],
+      "valid_for_training": true,
+      "warnings": []
+    },
+    {
+      "event_id": 64,
+      "round_number": 4,
+      "nominee": 6,
+      "yes_voters": [
+        1,
+        2,
+        8,
+        10,
+        12
+      ],
+      "known_eligible_voters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15
+      ],
+      "uncertain_eligibility": [],
+      "known_ineligible_voters": [
+        11
+      ],
+      "invalid_yes_voters": [],
+      "valid_for_training": true,
+      "warnings": []
+    },
+    {
+      "event_id": 66,
+      "round_number": 4,
+      "nominee": 2,
+      "yes_voters": [
+        6,
+        7
+      ],
+      "known_eligible_voters": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15
+      ],
+      "uncertain_eligibility": [],
+      "known_ineligible_voters": [
+        1,
+        11
+      ],
+      "invalid_yes_voters": [],
+      "valid_for_training": true,
+      "warnings": []
+    },
+    {
+      "event_id": 68,
+      "round_number": 4,
+      "nominee": 8,
+      "yes_voters": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "known_eligible_voters": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15
+      ],
+      "uncertain_eligibility": [],
+      "known_ineligible_voters": [
+        1,
+        11
+      ],
+      "invalid_yes_voters": [],
+      "valid_for_training": true,
+      "warnings": []
+    },
+    {
+      "event_id": 73,
+      "round_number": 5,
+      "nominee": 6,
+      "yes_voters": [
+        4,
+        5,
+        7,
+        10,
+        12
+      ],
+      "known_eligible_voters": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15
+      ],
+      "uncertain_eligibility": [],
+      "known_ineligible_voters": [
+        1,
+        11
+      ],
+      "invalid_yes_voters": [],
+      "valid_for_training": true,
+      "warnings": []
+    },
+    {
+      "event_id": 78,
+      "round_number": 6,
+      "nominee": 4,
+      "yes_voters": [
+        6,
+        10,
+        12
+      ],
+      "known_eligible_voters": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15
+      ],
+      "uncertain_eligibility": [],
+      "known_ineligible_voters": [
+        1,
+        11
+      ],
+      "invalid_yes_voters": [],
+      "valid_for_training": true,
+      "warnings": []
+    },
+    {
+      "event_id": 80,
+      "round_number": 6,
+      "nominee": 10,
+      "yes_voters": [
+        3,
+        4
+      ],
+      "known_eligible_voters": [
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15
+      ],
+      "uncertain_eligibility": [],
+      "known_ineligible_voters": [
+        1,
+        6,
+        11
+      ],
+      "invalid_yes_voters": [],
+      "valid_for_training": true,
+      "warnings": []
+    }
+  ],
+  "warnings": []
+}

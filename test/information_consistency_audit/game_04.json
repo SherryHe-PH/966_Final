@@ -1,0 +1,195 @@
+{
+  "game_id": "game_04",
+  "purpose": "answer-key-world checker audit only; not inference",
+  "setup_validation": "Valid Trouble Brewing setup.",
+  "poison_targets_used": {},
+  "checked_report_count": 14,
+  "status_counts": {
+    "consistent": 8,
+    "inconsistent": 0,
+    "unknown": 6
+  },
+  "inconsistent_reports": [],
+  "results": [
+    {
+      "status": "unknown",
+      "event_id": 1,
+      "reporter": 4,
+      "ability": "Chef",
+      "reported_value": 0,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Spy, not Chef; this may be a bluff."
+    },
+    {
+      "status": "consistent",
+      "event_id": 3,
+      "reporter": 5,
+      "ability": "Investigator",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [
+        1
+      ],
+      "reason": "Reported value 1 is possible. Information attributed to night 1 using first_night_only. No active Poisoner in the candidate on night 1."
+    },
+    {
+      "status": "consistent",
+      "event_id": 6,
+      "reporter": 6,
+      "ability": "Washerwoman",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [
+        1
+      ],
+      "reason": "Reported value 1 is possible. Information attributed to night 1 using first_night_only. No active Poisoner in the candidate on night 1."
+    },
+    {
+      "status": "unknown",
+      "event_id": 8,
+      "reporter": 1,
+      "ability": "Librarian",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "first_night_only",
+      "possible_values": [],
+      "reason": "Reporter is the Drunk and believes they are this Townsfolk role; their information may be false."
+    },
+    {
+      "status": "consistent",
+      "event_id": 16,
+      "reporter": 9,
+      "ability": "Fortune Teller",
+      "reported_value": 0,
+      "information_night": 1,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [
+        0,
+        1
+      ],
+      "reason": "Reported value 0 is possible. Information attributed to night 1 using ordered_same_ability_reports. No active Poisoner in the candidate on night 1."
+    },
+    {
+      "status": "consistent",
+      "event_id": 17,
+      "reporter": 9,
+      "ability": "Fortune Teller",
+      "reported_value": 0,
+      "information_night": 2,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [
+        0,
+        1
+      ],
+      "reason": "Reported value 0 is possible. Information attributed to night 2 using ordered_same_ability_reports. No active Poisoner in the candidate on night 2."
+    },
+    {
+      "status": "unknown",
+      "event_id": 18,
+      "reporter": 7,
+      "ability": "Slayer",
+      "reported_value": null,
+      "information_night": null,
+      "attribution_method": null,
+      "possible_values": [],
+      "reason": "No automatic timing rule for Slayer."
+    },
+    {
+      "status": "unknown",
+      "event_id": 28,
+      "reporter": 11,
+      "ability": "Undertaker",
+      "reported_value": null,
+      "information_night": 2,
+      "attribution_method": "undertaker_executed_player",
+      "possible_values": [],
+      "reason": "Candidate gives reporter Imp, not Undertaker; this may be a bluff."
+    },
+    {
+      "status": "unknown",
+      "event_id": 29,
+      "reporter": 9,
+      "ability": "Fortune Teller",
+      "reported_value": 0,
+      "information_night": 3,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Could not calculate possible information values."
+    },
+    {
+      "status": "consistent",
+      "event_id": 31,
+      "reporter": 3,
+      "ability": "Empath",
+      "reported_value": 1,
+      "information_night": 1,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [
+        0,
+        1,
+        2
+      ],
+      "reason": "Reported value 1 is possible. Information attributed to night 1 using ordered_same_ability_reports. No active Poisoner in the candidate on night 1."
+    },
+    {
+      "status": "consistent",
+      "event_id": 32,
+      "reporter": 3,
+      "ability": "Empath",
+      "reported_value": 0,
+      "information_night": 2,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [
+        0,
+        1,
+        2
+      ],
+      "reason": "Reported value 0 is possible. Information attributed to night 2 using ordered_same_ability_reports. No active Poisoner in the candidate on night 2."
+    },
+    {
+      "status": "consistent",
+      "event_id": 33,
+      "reporter": 3,
+      "ability": "Empath",
+      "reported_value": 1,
+      "information_night": 3,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [
+        0,
+        1,
+        2
+      ],
+      "reason": "Reported value 1 is possible. Information attributed to night 3 using ordered_same_ability_reports. No active Poisoner in the candidate on night 3."
+    },
+    {
+      "status": "consistent",
+      "event_id": 39,
+      "reporter": 3,
+      "ability": "Empath",
+      "reported_value": 1,
+      "information_night": 4,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [
+        0,
+        1,
+        2
+      ],
+      "reason": "Reported value 1 is possible. Information attributed to night 4 using ordered_same_ability_reports. No active Poisoner in the candidate on night 4."
+    },
+    {
+      "status": "unknown",
+      "event_id": 40,
+      "reporter": 9,
+      "ability": "Fortune Teller",
+      "reported_value": 1,
+      "information_night": 4,
+      "attribution_method": "ordered_same_ability_reports",
+      "possible_values": [],
+      "reason": "Could not calculate possible information values."
+    }
+  ]
+}
