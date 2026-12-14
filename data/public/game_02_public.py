@@ -1,372 +1,594 @@
-# Publicly reported history only.
-# Do not add actual roles or hidden Storyteller information here.
-
-def make_event(event_id, round_number, phase, kind,
-               actor=None, target=None, data=None):
-    return {
-        "event_id": event_id,
-        "round_number": round_number,
-        "phase": phase,
-        "kind": kind,
-        "actor": actor,
-        "target": target,
-        "data": data or {},
-    }
-
-
-events = []
-
-
-def add(round_number, phase, kind, actor=None, target=None, **data):
-    events.append(
-        make_event(
-            event_id=len(events),
-            round_number=round_number,
-            phase=phase,
-            kind=kind,
-            actor=actor,
-            target=target,
-            data=data,
-        )
-    )
-
-
-# ---------------------------------------------------------------------
-# Day 1
-# ---------------------------------------------------------------------
-
-add(1, "day", "claim", actor=1, character="Fortune Teller")
-
-add(
-    1, "day", "information_claim", actor=1,
-    ability="Fortune Teller",
-    reported_result={
-        "players": [4, 5],
-        "demon_detected": True,
-    },
-)
-
-add(
-    1, "day", "reported_claim", actor=7,
-    source_player=None,
-    character="Monk",
-)
-
-add(1, "day", "claim", actor=7, character="Outsider")
-add(1, "day", "claim", actor=8, character="Outsider")
-add(1, "day", "claim", actor=4, character="Outsider")
-add(1, "day", "claim", actor=10, character="Outsider")
-
-add(1, "day", "claim", actor=7, character="Saint")
-add(1, "day", "claim", actor=8, character="Butler")
-add(1, "day", "claim", actor=5, character="Recluse")
-
-add(
-    1, "day", "reported_claim", actor=5,
-    source_player=4,
-    character="Saint",
-)
-
-add(1, "day", "nomination", actor=4, target=7)
-add(1, "day", "claim", actor=4, character="Saint")
-add(
-    1, "day", "vote", actor=None,
-    nominee=7,
-    voters=[4],
-    source_reported_execution_marker=False,
-)
-
-add(1, "day", "nomination", actor=5, target=8)
-add(
-    1, "day", "reported_information", actor=8,
-    source_player=9,
-    ability="Librarian",
-    reported_result={
-        "players": [8],
-        "outsider_character": "Butler",
-    },
-)
-
-add(
-    1, "day", "vote", actor=None,
-    nominee=8,
-    voters=[1, 2, 3, 4, 5, 6, 9, 10, 11],
-    source_reported_execution_marker=True,
-)
-
-
-
-add(1, "day", "nomination", actor=12, target=5)
-add(1, "day", "claim", actor=12, character="Undertaker")
-add(
-    1, "day", "vote", actor=None,
-    nominee=5,
-    voters=[4, 6, 7, 8, 9, 10, 12],
-    source_reported_execution_marker=False,
-)
-
-add(1, "day", "nomination", actor=7, target=9)
-add(1, "day", "claim", actor=9, character="Librarian")
-add(
-    1, "day", "information_claim", actor=9,
-    ability="Librarian",
-    reported_result={
-        "players": [4, 7],
-        "outsider_character": "Saint",
-    },
-)
-add(
-    1, "day", "vote", actor=None,
-    nominee=9,
-    voters=[7, 9],
-    source_reported_execution_marker=False,
-)
-add(1, "day", "execution", target=8)
-add(1, "day", "death", target=8, cause="execution")
-
-# ---------------------------------------------------------------------
-# Day 2
-# ---------------------------------------------------------------------
-
-add(2, "day", "death", target=10, cause="night death")
-
-add(
-    2, "day", "information_claim", actor=1,
-    ability="Fortune Teller",
-    reported_result={
-        "players": [6, 9],
-        "demon_detected": True,
-    },
-)
-
-add(2, "day", "claim", actor=6, character="Empath")
-add(
-    2, "day", "information_claim", actor=6,
-    ability="Empath",
-    reported_result={
-        "reported_night_results": [
-            {
-                "night": 1,
-                "checked_players": [5, 7],
-                "evil_neighbors": 1,
-            },
-            {
-                "night": 2,
-                "checked_players": [5, 7],
-                "evil_neighbors": 1,
-            },
-        ],
-    },
-)
-
-add(2, "day", "claim", actor=2, character="Fortune Teller")
-add(
-    2, "day", "information_claim", actor=2,
-    ability="Fortune Teller",
-    reported_result={
-        "reported_night_results": [
-            {
-                "night": 1,
-                "players": [4, 10],
-                "demon_detected": False,
-            },
-            {
-                "night": 2,
-                "players": [6, 11],
-                "demon_detected": False,
-            },
-        ],
-    },
-)
-
-add(2, "day", "nomination", actor=5, target=5)
-add(
-    2, "day", "vote", actor=None,
-    nominee=5,
-    voters=[11, 12, 1],
-    source_reported_execution_marker=False,
-)
-
-add(2, "day", "nomination", actor=4, target=12)
-add(
-    2, "day", "reported_information", actor=12,
-    source_player=None,
-    ability="Chef",
-    reported_result={"evil_neighbor_pairs": 0},
-)
-add(
-    2, "day", "vote", actor=None,
-    nominee=12,
-    voters=[4, 5, 11],
-    source_reported_execution_marker=False,
-)
-
-add(2, "day", "nomination", actor=1, target=6)
-add(
-    2, "day", "vote", actor=None,
-    nominee=6,
-    voters=[1, 3, 4, 6, 12],
-    source_reported_execution_marker=True,
-)
-
-add(2, "day", "nomination", actor=12, target=11)
-add(
-    2, "day", "reported_information", actor=12,
-    source_player=10,
-    ability="Chef",
-    reported_result={"evil_neighbor_pairs": 0},
-)
-add(
-    2, "day", "vote", actor=None,
-    nominee=11,
-    voters=[5, 7],
-    source_reported_execution_marker=False,
-)
-add(2, "day", "execution", target=6)
-add(2, "day", "death", target=6, cause="execution")
-
-# ---------------------------------------------------------------------
-# Day 3
-# ---------------------------------------------------------------------
-
-add(3, "day", "death", target=9, cause="night death")
-
-add(
-    3, "day", "information_claim", actor=2,
-    ability="Fortune Teller",
-    reported_result={
-        "players": [3, 7],
-        "demon_detected": True,
-    },
-)
-
-add(
-    3, "day", "information_claim", actor=11,
-    ability="Undertaker",
-    reported_result={
-        "executed_player": 6,
-        "character": "Empath",
-    },
-)
-
-add(3, "day", "nomination", actor=1, target=7)
-
-
-add(
-    3, "day", "vote", actor=None,
-    nominee=7,
-    voters=[1, 2, 3, 4, 5, 11],
-    source_reported_execution_marker=True,
-)
-
-add(3, "day", "nomination", actor=12, target=5)
-add(3, "day", "claim", actor=3, character="Monk")
-add(
-    3, "day", "claim", actor=12,
-    character="Slayer",
-    additional_claimed_action={
-        "chosen_player": 5,
-        "reported_effect": "No effect",
-    },
-)
-
-add(3, "day", "execution", target=7)
-add(3, "day", "death", target=7, cause="execution")
-
-
-# ---------------------------------------------------------------------
-# Day 4
-# ---------------------------------------------------------------------
-
-add(4, "day", "death", target=3, cause="night death")
-
-add(
-    4, "day", "information_claim", actor=11,
-    ability="Undertaker",
-    reported_result={
-        "executed_player": 7,
-        "character": "Poisoner",
-    },
-)
-
-add(4, "day", "claim", actor=1, character="Ravenkeeper")
-
-add(
-    4, "day", "information_claim", actor=3,
-    ability="Monk",
-    reported_result={
-        "protected_players_by_night": {
-            2: 1,
-            3: 4,
-            4: 5,
-        },
-    },
-)
-
-add(
-    4, "day", "information_claim", actor=2,
-    ability="Fortune Teller",
-    reported_result={
-        "players": [1, 12],
-        "demon_detected": False,
-    },
-)
-
-add(4, "day", "nomination", actor=12, target=5)
-add(
-    4, "day", "vote", actor=None,
-    nominee=5,
-    voters=[1, 2, 10, 12],
-    source_reported_execution_marker=True,
-)
-add(4, "day", "execution", target=5)
-add(4, "day", "death", target=5, cause="execution")
-
-
-# ---------------------------------------------------------------------
-# Day 5
-# ---------------------------------------------------------------------
-
-add(5, "day", "death", target=11, cause="night death")
-
-add(
-    5, "day", "information_claim", actor=2,
-    ability="Fortune Teller",
-    reported_result={
-        "players": [2, 11],
-        "demon_detected": False,
-    },
-)
-
-add(5, "day", "nomination", actor=1, target=2)
-add(
-    5, "day", "vote", actor=None,
-    nominee=2,
-    voters=[1, 3, 4],
-    source_reported_execution_marker=True,
-)
-
-add(5, "day", "nomination", actor=12, target=4)
-add(
-    5, "day", "vote", actor=None,
-    nominee=4,
-    voters=[12],
-    source_reported_execution_marker=False,
-)
-
-add(5, "day", "nomination", actor=4, target=12)
-
-
-add(
-    5, "day", "vote", actor=None,
-    nominee=12,
-    voters=[1, 2, 4, 5, 6, 8, 9, 11],
-    source_reported_execution_marker=True,
-)
-
-
-add(5, "day", "execution", target=12)
-add(5, "day", "death", target=12, cause="execution")
-add(5, "day", "game_end", winner="evil")
-
-
+# Public transcript: safe to give to inference.
+game_02_public = {'schema_version': 1,
+ 'game_id': 'game_02',
+ 'player_seats': [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+ 'events': [{'event_id': 0,
+             'round_number': 1,
+             'phase': 'day',
+             'kind': 'claim',
+             'actor': 1,
+             'target': None,
+             'data': {'character': 'Fortune Teller', 'claim_type': 'claim'}},
+            {'event_id': 1,
+             'round_number': 1,
+             'phase': 'day',
+             'kind': 'information_claim',
+             'actor': 1,
+             'target': None,
+             'data': {'ability': 'Fortune Teller',
+                      'reported_result': {'players': [4, 5], 'demon_detected': True}}},
+            {'event_id': 2,
+             'round_number': 1,
+             'phase': 'day',
+             'kind': 'reported_claim',
+             'actor': 7,
+             'target': None,
+             'data': {'source_player': None, 'character': 'Monk', 'claim_type': 'claim'}},
+            {'event_id': 3,
+             'round_number': 1,
+             'phase': 'day',
+             'kind': 'claim',
+             'actor': 7,
+             'target': None,
+             'data': {'character': 'Outsider', 'claim_type': 'claim'}},
+            {'event_id': 4,
+             'round_number': 1,
+             'phase': 'day',
+             'kind': 'claim',
+             'actor': 8,
+             'target': None,
+             'data': {'character': 'Outsider', 'claim_type': 'claim'}},
+            {'event_id': 5,
+             'round_number': 1,
+             'phase': 'day',
+             'kind': 'claim',
+             'actor': 4,
+             'target': None,
+             'data': {'character': 'Outsider', 'claim_type': 'claim'}},
+            {'event_id': 6,
+             'round_number': 1,
+             'phase': 'day',
+             'kind': 'claim',
+             'actor': 10,
+             'target': None,
+             'data': {'character': 'Outsider', 'claim_type': 'claim'}},
+            {'event_id': 7,
+             'round_number': 1,
+             'phase': 'day',
+             'kind': 'claim',
+             'actor': 7,
+             'target': None,
+             'data': {'character': 'Saint', 'claim_type': 'claim'}},
+            {'event_id': 8,
+             'round_number': 1,
+             'phase': 'day',
+             'kind': 'claim',
+             'actor': 8,
+             'target': None,
+             'data': {'character': 'Butler', 'claim_type': 'claim'}},
+            {'event_id': 9,
+             'round_number': 1,
+             'phase': 'day',
+             'kind': 'claim',
+             'actor': 5,
+             'target': None,
+             'data': {'character': 'Recluse', 'claim_type': 'claim'}},
+            {'event_id': 10,
+             'round_number': 1,
+             'phase': 'day',
+             'kind': 'reported_claim',
+             'actor': 5,
+             'target': None,
+             'data': {'source_player': 4, 'character': 'Saint', 'claim_type': 'claim'}},
+            {'event_id': 11,
+             'round_number': 1,
+             'phase': 'day',
+             'kind': 'nomination',
+             'actor': 4,
+             'target': 7,
+             'data': {}},
+            {'event_id': 12,
+             'round_number': 1,
+             'phase': 'day',
+             'kind': 'claim',
+             'actor': 4,
+             'target': None,
+             'data': {'character': 'Saint', 'claim_type': 'claim'}},
+            {'event_id': 13,
+             'round_number': 1,
+             'phase': 'day',
+             'kind': 'vote',
+             'actor': None,
+             'target': None,
+             'data': {'nominee': 7, 'voters': [4], 'source_reported_execution_marker': False}},
+            {'event_id': 14,
+             'round_number': 1,
+             'phase': 'day',
+             'kind': 'nomination',
+             'actor': 5,
+             'target': 8,
+             'data': {}},
+            {'event_id': 15,
+             'round_number': 1,
+             'phase': 'day',
+             'kind': 'reported_information',
+             'actor': 8,
+             'target': None,
+             'data': {'source_player': 9,
+                      'ability': 'Librarian',
+                      'reported_result': {'players': [8], 'outsider_character': 'Butler'}}},
+            {'event_id': 16,
+             'round_number': 1,
+             'phase': 'day',
+             'kind': 'vote',
+             'actor': None,
+             'target': None,
+             'data': {'nominee': 8,
+                      'voters': [1, 2, 3, 4, 5, 6, 9, 10, 11],
+                      'source_reported_execution_marker': True}},
+            {'event_id': 17,
+             'round_number': 1,
+             'phase': 'day',
+             'kind': 'nomination',
+             'actor': 12,
+             'target': 5,
+             'data': {}},
+            {'event_id': 18,
+             'round_number': 1,
+             'phase': 'day',
+             'kind': 'claim',
+             'actor': 12,
+             'target': None,
+             'data': {'character': 'Undertaker', 'claim_type': 'claim'}},
+            {'event_id': 19,
+             'round_number': 1,
+             'phase': 'day',
+             'kind': 'vote',
+             'actor': None,
+             'target': None,
+             'data': {'nominee': 5,
+                      'voters': [4, 6, 7, 8, 9, 10, 12],
+                      'source_reported_execution_marker': False}},
+            {'event_id': 20,
+             'round_number': 1,
+             'phase': 'day',
+             'kind': 'nomination',
+             'actor': 7,
+             'target': 9,
+             'data': {}},
+            {'event_id': 21,
+             'round_number': 1,
+             'phase': 'day',
+             'kind': 'claim',
+             'actor': 9,
+             'target': None,
+             'data': {'character': 'Librarian', 'claim_type': 'claim'}},
+            {'event_id': 22,
+             'round_number': 1,
+             'phase': 'day',
+             'kind': 'information_claim',
+             'actor': 9,
+             'target': None,
+             'data': {'ability': 'Librarian',
+                      'reported_result': {'players': [4, 7], 'outsider_character': 'Saint'}}},
+            {'event_id': 23,
+             'round_number': 1,
+             'phase': 'day',
+             'kind': 'vote',
+             'actor': None,
+             'target': None,
+             'data': {'nominee': 9, 'voters': [7, 9], 'source_reported_execution_marker': False}},
+            {'event_id': 24,
+             'round_number': 1,
+             'phase': 'day',
+             'kind': 'execution',
+             'actor': None,
+             'target': 8,
+             'data': {}},
+            {'event_id': 25,
+             'round_number': 1,
+             'phase': 'day',
+             'kind': 'death',
+             'actor': None,
+             'target': 8,
+             'data': {'cause': 'execution'}},
+            {'event_id': 26,
+             'round_number': 2,
+             'phase': 'day',
+             'kind': 'death',
+             'actor': None,
+             'target': 10,
+             'data': {'cause': 'night kill'}},
+            {'event_id': 27,
+             'round_number': 2,
+             'phase': 'day',
+             'kind': 'information_claim',
+             'actor': 1,
+             'target': None,
+             'data': {'ability': 'Fortune Teller',
+                      'reported_result': {'players': [6, 9], 'demon_detected': True}}},
+            {'event_id': 28,
+             'round_number': 2,
+             'phase': 'day',
+             'kind': 'claim',
+             'actor': 6,
+             'target': None,
+             'data': {'character': 'Empath', 'claim_type': 'claim'}},
+            {'event_id': 29,
+             'round_number': 2,
+             'phase': 'day',
+             'kind': 'information_claim',
+             'actor': 6,
+             'target': None,
+             'data': {'ability': 'Empath',
+                      'checked_players': [5, 7],
+                      'reported_result': {'evil_neighbors': 1}}},
+            {'event_id': 30,
+             'round_number': 2,
+             'phase': 'day',
+             'kind': 'information_claim',
+             'actor': 6,
+             'target': None,
+             'data': {'ability': 'Empath',
+                      'checked_players': [5, 7],
+                      'reported_result': {'evil_neighbors': 1}}},
+            {'event_id': 31,
+             'round_number': 2,
+             'phase': 'day',
+             'kind': 'claim',
+             'actor': 2,
+             'target': None,
+             'data': {'character': 'Fortune Teller', 'claim_type': 'claim'}},
+            {'event_id': 32,
+             'round_number': 2,
+             'phase': 'day',
+             'kind': 'information_claim',
+             'actor': 2,
+             'target': None,
+             'data': {'ability': 'Fortune Teller',
+                      'reported_result': {'players': [4, 10], 'demon_detected': False}}},
+            {'event_id': 33,
+             'round_number': 2,
+             'phase': 'day',
+             'kind': 'information_claim',
+             'actor': 2,
+             'target': None,
+             'data': {'ability': 'Fortune Teller',
+                      'reported_result': {'players': [6, 11], 'demon_detected': False}}},
+            {'event_id': 34,
+             'round_number': 2,
+             'phase': 'day',
+             'kind': 'nomination',
+             'actor': 5,
+             'target': 5,
+             'data': {}},
+            {'event_id': 35,
+             'round_number': 2,
+             'phase': 'day',
+             'kind': 'vote',
+             'actor': None,
+             'target': None,
+             'data': {'nominee': 5,
+                      'voters': [11, 12, 1],
+                      'source_reported_execution_marker': False}},
+            {'event_id': 36,
+             'round_number': 2,
+             'phase': 'day',
+             'kind': 'nomination',
+             'actor': 4,
+             'target': 12,
+             'data': {}},
+            {'event_id': 37,
+             'round_number': 2,
+             'phase': 'day',
+             'kind': 'reported_information',
+             'actor': 12,
+             'target': None,
+             'data': {'source_player': None,
+                      'ability': 'Chef',
+                      'reported_result': {'evil_neighbor_pairs': 0}}},
+            {'event_id': 38,
+             'round_number': 2,
+             'phase': 'day',
+             'kind': 'vote',
+             'actor': None,
+             'target': None,
+             'data': {'nominee': 12,
+                      'voters': [4, 5, 11],
+                      'source_reported_execution_marker': False}},
+            {'event_id': 39,
+             'round_number': 2,
+             'phase': 'day',
+             'kind': 'nomination',
+             'actor': 1,
+             'target': 6,
+             'data': {}},
+            {'event_id': 40,
+             'round_number': 2,
+             'phase': 'day',
+             'kind': 'vote',
+             'actor': None,
+             'target': None,
+             'data': {'nominee': 6,
+                      'voters': [1, 3, 4, 6, 12],
+                      'source_reported_execution_marker': True}},
+            {'event_id': 41,
+             'round_number': 2,
+             'phase': 'day',
+             'kind': 'nomination',
+             'actor': 12,
+             'target': 11,
+             'data': {}},
+            {'event_id': 42,
+             'round_number': 2,
+             'phase': 'day',
+             'kind': 'reported_information',
+             'actor': 12,
+             'target': None,
+             'data': {'source_player': 10,
+                      'ability': 'Chef',
+                      'reported_result': {'evil_neighbor_pairs': 0}}},
+            {'event_id': 43,
+             'round_number': 2,
+             'phase': 'day',
+             'kind': 'vote',
+             'actor': None,
+             'target': None,
+             'data': {'nominee': 11, 'voters': [5, 7], 'source_reported_execution_marker': False}},
+            {'event_id': 44,
+             'round_number': 2,
+             'phase': 'day',
+             'kind': 'execution',
+             'actor': None,
+             'target': 6,
+             'data': {}},
+            {'event_id': 45,
+             'round_number': 2,
+             'phase': 'day',
+             'kind': 'death',
+             'actor': None,
+             'target': 6,
+             'data': {'cause': 'execution'}},
+            {'event_id': 46,
+             'round_number': 3,
+             'phase': 'day',
+             'kind': 'death',
+             'actor': None,
+             'target': 9,
+             'data': {'cause': 'night kill'}},
+            {'event_id': 47,
+             'round_number': 3,
+             'phase': 'day',
+             'kind': 'information_claim',
+             'actor': 2,
+             'target': None,
+             'data': {'ability': 'Fortune Teller',
+                      'reported_result': {'players': [3, 7], 'demon_detected': True}}},
+            {'event_id': 48,
+             'round_number': 3,
+             'phase': 'day',
+             'kind': 'information_claim',
+             'actor': 11,
+             'target': None,
+             'data': {'ability': 'Undertaker',
+                      'reported_result': {'executed_player': 6, 'character': 'Empath'}}},
+            {'event_id': 49,
+             'round_number': 3,
+             'phase': 'day',
+             'kind': 'nomination',
+             'actor': 1,
+             'target': 7,
+             'data': {}},
+            {'event_id': 50,
+             'round_number': 3,
+             'phase': 'day',
+             'kind': 'vote',
+             'actor': None,
+             'target': None,
+             'data': {'nominee': 7,
+                      'voters': [1, 2, 3, 4, 5, 11],
+                      'source_reported_execution_marker': True}},
+            {'event_id': 51,
+             'round_number': 3,
+             'phase': 'day',
+             'kind': 'nomination',
+             'actor': 12,
+             'target': 5,
+             'data': {}},
+            {'event_id': 52,
+             'round_number': 3,
+             'phase': 'day',
+             'kind': 'claim',
+             'actor': 3,
+             'target': None,
+             'data': {'character': 'Monk', 'claim_type': 'claim'}},
+            {'event_id': 53,
+             'round_number': 3,
+             'phase': 'day',
+             'kind': 'claim',
+             'actor': 12,
+             'target': None,
+             'data': {'character': 'Slayer', 'claim_type': 'claim'}},
+            {'event_id': 54,
+             'round_number': 3,
+             'phase': 'day',
+             'kind': 'information_claim',
+             'actor': 12,
+             'target': None,
+             'data': {'ability': 'Slayer',
+                      'reported_result': {'chosen_player': 5, 'effect': 'No effect'}}},
+            {'event_id': 55,
+             'round_number': 3,
+             'phase': 'day',
+             'kind': 'execution',
+             'actor': None,
+             'target': 7,
+             'data': {}},
+            {'event_id': 56,
+             'round_number': 3,
+             'phase': 'day',
+             'kind': 'death',
+             'actor': None,
+             'target': 7,
+             'data': {'cause': 'execution'}},
+            {'event_id': 57,
+             'round_number': 4,
+             'phase': 'day',
+             'kind': 'death',
+             'actor': None,
+             'target': 3,
+             'data': {'cause': 'night kill'}},
+            {'event_id': 58,
+             'round_number': 4,
+             'phase': 'day',
+             'kind': 'information_claim',
+             'actor': 11,
+             'target': None,
+             'data': {'ability': 'Undertaker',
+                      'reported_result': {'executed_player': 7, 'character': 'Poisoner'}}},
+            {'event_id': 59,
+             'round_number': 4,
+             'phase': 'day',
+             'kind': 'claim',
+             'actor': 1,
+             'target': None,
+             'data': {'character': 'Ravenkeeper', 'claim_type': 'claim'}},
+            {'event_id': 60,
+             'round_number': 4,
+             'phase': 'day',
+             'kind': 'information_claim',
+             'actor': 3,
+             'target': None,
+             'data': {'ability': 'Monk', 'reported_result': {'protected_player': 1}}},
+            {'event_id': 61,
+             'round_number': 4,
+             'phase': 'day',
+             'kind': 'information_claim',
+             'actor': 3,
+             'target': None,
+             'data': {'ability': 'Monk', 'reported_result': {'protected_player': 4}}},
+            {'event_id': 62,
+             'round_number': 4,
+             'phase': 'day',
+             'kind': 'information_claim',
+             'actor': 3,
+             'target': None,
+             'data': {'ability': 'Monk', 'reported_result': {'protected_player': 5}}},
+            {'event_id': 63,
+             'round_number': 4,
+             'phase': 'day',
+             'kind': 'information_claim',
+             'actor': 2,
+             'target': None,
+             'data': {'ability': 'Fortune Teller',
+                      'reported_result': {'players': [1, 12], 'demon_detected': False}}},
+            {'event_id': 64,
+             'round_number': 4,
+             'phase': 'day',
+             'kind': 'nomination',
+             'actor': 12,
+             'target': 5,
+             'data': {}},
+            {'event_id': 65,
+             'round_number': 4,
+             'phase': 'day',
+             'kind': 'vote',
+             'actor': None,
+             'target': None,
+             'data': {'nominee': 5,
+                      'voters': [1, 2, 10, 12],
+                      'source_reported_execution_marker': True}},
+            {'event_id': 66,
+             'round_number': 4,
+             'phase': 'day',
+             'kind': 'execution',
+             'actor': None,
+             'target': 5,
+             'data': {}},
+            {'event_id': 67,
+             'round_number': 4,
+             'phase': 'day',
+             'kind': 'death',
+             'actor': None,
+             'target': 5,
+             'data': {'cause': 'execution'}},
+            {'event_id': 68,
+             'round_number': 5,
+             'phase': 'day',
+             'kind': 'death',
+             'actor': None,
+             'target': 11,
+             'data': {'cause': 'night kill'}},
+            {'event_id': 69,
+             'round_number': 5,
+             'phase': 'day',
+             'kind': 'information_claim',
+             'actor': 2,
+             'target': None,
+             'data': {'ability': 'Fortune Teller',
+                      'reported_result': {'players': [2, 11], 'demon_detected': False}}},
+            {'event_id': 70,
+             'round_number': 5,
+             'phase': 'day',
+             'kind': 'nomination',
+             'actor': 1,
+             'target': 2,
+             'data': {}},
+            {'event_id': 71,
+             'round_number': 5,
+             'phase': 'day',
+             'kind': 'vote',
+             'actor': None,
+             'target': None,
+             'data': {'nominee': 2, 'voters': [1, 3, 4], 'source_reported_execution_marker': True}},
+            {'event_id': 72,
+             'round_number': 5,
+             'phase': 'day',
+             'kind': 'nomination',
+             'actor': 12,
+             'target': 4,
+             'data': {}},
+            {'event_id': 73,
+             'round_number': 5,
+             'phase': 'day',
+             'kind': 'vote',
+             'actor': None,
+             'target': None,
+             'data': {'nominee': 4, 'voters': [12], 'source_reported_execution_marker': False}},
+            {'event_id': 74,
+             'round_number': 5,
+             'phase': 'day',
+             'kind': 'nomination',
+             'actor': 4,
+             'target': 12,
+             'data': {}},
+            {'event_id': 75,
+             'round_number': 5,
+             'phase': 'day',
+             'kind': 'vote',
+             'actor': None,
+             'target': None,
+             'data': {'nominee': 12,
+                      'voters': [1, 2, 4, 5, 6, 8, 9, 11],
+                      'source_reported_execution_marker': True}},
+            {'event_id': 76,
+             'round_number': 5,
+             'phase': 'day',
+             'kind': 'execution',
+             'actor': None,
+             'target': 12,
+             'data': {}},
+            {'event_id': 77,
+             'round_number': 5,
+             'phase': 'day',
+             'kind': 'death',
+             'actor': None,
+             'target': 12,
+             'data': {'cause': 'execution'}},
+            {'event_id': 78,
+             'round_number': 5,
+             'phase': 'day',
+             'kind': 'game_end',
+             'actor': None,
+             'target': None,
+             'data': {'winner': 'evil'}}]}

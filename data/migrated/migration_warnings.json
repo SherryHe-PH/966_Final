@@ -1,0 +1,15 @@
+{
+  "game_01": [
+    "game_01 event 14: converted ability_trigger to public_statement; inspect wording.",
+    "game_01 event 25: converted reported_result.for_day to night_number.",
+    "game_01 event 26: converted reported_result.for_day to night_number.",
+    "game_01 event 28: converted reported_result.for_day to night_number.",
+    "game_01 event 29: converted reported_result.for_day to night_number.",
+    "game_01 event 39: moved Empath checked seats to data.checked_players.",
+    "game_01 event 55: moved Empath checked seats to data.checked_players.",
+    "game_01 event 68: moved Empath checked seats to data.checked_players.",
+    "game_01: changed Player 7's round-2 Chef denial from night to day. It remains before the day-2 death event in event order; verify whether it should be moved.",
+    "game_01: normalized the final section beginning with Player 8's night death to round 6, day. This follows the source heading and answer-key night_deaths[6] entry."
+  ],
+  "game_02": []
+}

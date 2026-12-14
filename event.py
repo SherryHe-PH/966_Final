@@ -1,5 +1,6 @@
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from typing import Any, Literal
+
 
 
 Phase = Literal["night", "day"]
