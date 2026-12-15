@@ -6,7 +6,7 @@ This project aims to infer hidden roles for Blood on the Clocktower (BOTC): Trou
 There are 20 human-recorded games annotated manually from published videos, thus it varies in different game size, role assignment, and Player Expertise. (Future implementation may include how knowing the expertise of the player affects inferring roles)
 All data are in the data folder: seprated as public log and answer key. A botc_recorder is used to standardize the format of events and information. (Right now only Supplement Troubling Brewing, may be edited for more editions later) Games_01 and Game_02 were made when botc_recorder hadn't been built yet; thus, there are 3 versions: the original one, the transformed one with some issues, and revised ones.
 
-# Game setup
+# Game setup 
 roles.py and setup.py are made for the basic setup of the game. roles_feature.py is intended to categorize roles into continuous information roles, one-time information roles, and function role. A real player acts differently when they have different abilities. e.g., a player with a continuous information role wants to live longer to get more information to find out Demon, while evil player wants to find and kill this player earlier. Thus, the player tends to disguise as other roles, and other good player tends to disguised as continuous information role to cheat evil player. Unfortunately, at the deadline for paper submission, this idea has not been implemented yet. 
 
 # Extract Data
@@ -41,12 +41,12 @@ Those two hard constraints are not applied yet, as neither of them happened in t
 
 
 # Information Consistency Check
-
+information_consistency.py. The information checker compares the public information and private information for each candidate, giving reports of consistent, inconsistent, or unknown. It currently checks selected Trouble Brewing informational and protection abilities, including Chef, Empathy, Fortune Teller, Washerwoman, Librarian, Investigator, Undertaker, Monk, and Ravenkeeper. For Empathy, when checking the number of evil players in alive neighbors, the checked seats are taken from the recorded values rather than recomputed. If the information involves misinformation by Poisoner, registration ambiguity of Spy and Recluse, misperception of the role of Drunk, missing timing, unsupported abilities, and possible bluffs, the checker conservatively marks it as unknown. If the report information is inconsistent with the candidate world, a penalty is applied. Whether the consistent report may receive a reward depends on the tested scoring variant. These adjustments are ranking scores, not calibrated posterior probabilities. The future goal is using hypotheses rather than candidate worlds to distinguish unknown information (as mentioned in next section)
 
 # Memo
 The idea is still not fully implemented yet.
 A simple smoke test shows it is theoretically workable as it finds is claim doesn't match with candidate, the player are more likely to be evil.
-Another smoke test (evaluate_memo_claim) tested if assign Agent a role, if it can infer other player's alignments and role. (This may be more advantaged, as the Agent should trust its information before it doubts its information is poisoned or it is drunk)
+Another smoke test (evaluate_memo_claim) tested if assign Agent a role, if it can infer other player's alignments and role. (This may be more advantageous, as the Agent should trust its information before it doubts its information is poisoned or it is drunk)
 Future application wants to involve hypothesis thinking, rather than candidate_world as a tool for inference. The initial idea is to assume information x is true, player x, y is ? roles. and then iteratively test with other information based on the role implied by this information. A guess is that this will help better distinguish the unknown information. As with more roles hypothesised to be true, it may reveal who can't be Drunk with much consistent information, in may also reveal if there is a Poisoner, and who it might be. Hypothesis some information is true may also allows to distinguish registration ambiguity. The first version of report likelihood may support it, which shows that a good player tends to report the exact information they get (information can be wrong to actual role due to different effects, but it's the true information this player received as their role under hidden states). 
 
 
