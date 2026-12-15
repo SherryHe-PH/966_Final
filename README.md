@@ -52,5 +52,5 @@ Future application wants to involve hypothesis thinking, rather than candidate_w
 
 
 By Dec 14th, claim are the only relatively complete predictor, thus, all ablation kind based on claim likelihood. But we did try different scoring systems, like last-claim scorer, information consistency reward, memo-weighted. 
-But since claims are the only relatively complete predictor, and memo at that time is also based on it, which make it kind of using same evidence twice.
+But since claims are the only relatively complete predictor, and memo at that time is also based on it, which make memo ablation kind of using same evidence twice.
 
